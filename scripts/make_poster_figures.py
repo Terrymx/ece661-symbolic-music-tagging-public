@@ -6,6 +6,11 @@ Usage (from the project root, on the copied-back result files; needs numpy and m
 Reads results/ only (per-run metrics.json and the test files under results/diagnostics/).
 Writes one PNG (300 dpi) and one PDF per figure. Every figure is 9.5 in wide, the width of a
 column of the course poster template (35 in x 19.7 in, three columns), so it is placed at 100%.
+For the 48 in x 36 in poster (build_poster.py --size 48x36) the figures are drawn narrower (--scale, so
+they are enlarged when placed) and taller (--taller), into poster/figures_48x36:
+    python scripts/make_poster_figures.py --out poster/figures_48x36 --scale 1.15 --taller 1.1 --only sharing labels parts
+    python scripts/make_poster_figures.py --out poster/figures_48x36 --scale 1.15 --taller 1.4 --only why_a
+    python scripts/make_poster_figures.py --out poster/figures_48x36 --scale 1.05 --taller 1.4 --only example_real models
 
     fig0_example    the task: the notes of a score in, two sets of tags out (schematic, no data)
     fig0_example_real   the same with the first bars of one PDMX test score (notes copied into this file)
@@ -40,6 +45,7 @@ R = "results"
 INK, INK2, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"   # B1, shared with flat pooling (B2 / B3), B4
 W = 9.5
+HT = 1.0                                                # height factor (--taller)
 FS = 14
 SEEDS = range(5)
 
@@ -141,7 +147,7 @@ REAL = [[0, 63, 12, 0, 0], [12, 65, 12, 0, 0], [24, 67, 3, 0, 1], [24, 55, 6, 1,
 
 def fig_example(out, real=False):
     """Piano roll of a few bars for three parts, and the tags to predict. Schematic (invented notes) or REAL."""
-    fig = plt.figure(figsize=(W, 2.3))
+    fig = plt.figure(figsize=(W, 2.3 * HT))
     PARTS = ["#7b5ea7", "#b98a00", "#5d6d7e"]             # anonymous parts; not the colours of the models
     ax = fig.add_axes([0.085, 0.15, 0.47, 0.7])
     if real:
@@ -194,7 +200,7 @@ def fig_example_real(out):
 
 
 def fig_models(out):
-    fig = plt.figure(figsize=(W, 3.9))
+    fig = plt.figure(figsize=(W, 3.9 * HT))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 39.5)
@@ -261,7 +267,7 @@ def fig_sharing(out):
     b4_holm = {(c, m): q for (c, m, _), q in zip(b4, holm([p for _, _, p in b4]))}
 
     metrics = [("Instrument macro-AP", "Instrument families"), ("Genre macro-AP (top 5)", "Genre (top 5)")]
-    fig, axes = plt.subplots(1, 2, figsize=(W, 3.9), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(W, 3.9 * HT), sharex=True, sharey=True)
     fig.subplots_adjust(left=0.215, right=0.985, top=0.88, bottom=0.19, wspace=0.07)
     ys = {("v2", "B2"): 6, ("v2", "B3"): 5, ("v2", "B4"): 4, ("v3", "B2"): 2, ("v3", "B3"): 1, ("v3", "B4"): 0}
     for ax, (metric, title) in zip(axes, metrics):
@@ -305,7 +311,7 @@ def fig_labels(out):
                      "genre", "macro_ap_top5") for f in fracs]
         return np.array([v.mean() for v in vals]), np.array([v.std(ddof=1) for v in vals])
 
-    fig, axes = plt.subplots(1, 2, figsize=(W, 3.5), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(W, 3.5 * HT), sharey=True)
     fig.subplots_adjust(left=0.085, right=0.9, top=0.89, bottom=0.19, wspace=0.3)
     ref, _ = curve("v2", "b1_genre")
     for ax, version, title in zip(axes, ("v2", "v3"), ("No pretraining", "Pretrained")):
@@ -363,7 +369,7 @@ def fig_parts(out):
     tests = {2: ("controls/b4nopre_vs_b3", "b4", "b4nopre_vs_b3", "vs B3"),
              3: ("mechanism/tests/split_shufbars_vs_b4", "split", "split_shufbars_vs_b4", "vs B4"),
              4: ("mechanism/tests/split_shufparts_vs_b4", "split", "split_shufparts_vs_b4", "vs B4")}
-    fig, ax = plt.subplots(figsize=(W, 2.7))
+    fig, ax = plt.subplots(figsize=(W, 2.7 * HT))
     fig.subplots_adjust(left=0.30, right=0.77, top=0.915, bottom=0.21)
     frame(ax)
     b1 = rows[0][1].mean()
@@ -392,7 +398,7 @@ def fig_parts(out):
 def fig_why(out):
     A = "v6_attr_nopre"
     b1, b3, b4 = runs("v2_sweep_main/b1_inst"), runs("v2_sweep_main/b3"), runs("v4_sweep_nopre/b4")
-    fig = plt.figure(figsize=(W, 5.6))
+    fig = plt.figure(figsize=(W, 5.6 * HT))
 
     # (a) the genre gradient kept out of all / one third of the shared encoder
     ax = fig.add_axes([0.33, 0.615, 0.645, 0.27])
@@ -477,7 +483,7 @@ def fig_why_a(out):
     """Panel (a) of fig5_why on its own, for the poster: the genre gradient kept out of all / one third of the encoder."""
     A = "v6_attr_nopre"
     b1, b3 = runs("v2_sweep_main/b1_inst"), runs("v2_sweep_main/b3")
-    fig, ax = plt.subplots(figsize=(W, 3.9))
+    fig, ax = plt.subplots(figsize=(W, 3.9 * HT))
     fig.subplots_adjust(left=0.27, right=0.70, top=0.87, bottom=0.16)
     frame(ax)
     blocks = [("whole encoder", "all"), ("bottom (emb. + L1–2)", "bottom"), ("middle (L3–4)", "middle"), ("top (L5–6)", "top")]
@@ -511,7 +517,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="poster/figures")
     ap.add_argument("--only", nargs="*", choices=list(FIGS), default=list(FIGS))
+    ap.add_argument("--scale", type=float, default=1.0,
+                    help="draw each figure 1 / scale as wide (same heights and font sizes), so that it is enlarged "
+                         "this much when placed at the column width; 48 x 36 in poster: poster/figures_48x36")
+    ap.add_argument("--taller", type=float, default=1.0, help="all figure heights times this")
     a = ap.parse_args()
+    global W, HT
+    W, HT = 9.5 / a.scale, a.taller
     for k in a.only:
         FIGS[k](a.out)
 

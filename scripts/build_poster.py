@@ -16,6 +16,12 @@ its example content is removed, the logo in the top right corner is kept, and th
 exactly the template's 14 / 9 / 6 / 4 pt, for pasting into a Google Slides copy of the template).
 Without --template an empty 35 in page is used (no logo).
 
+--size 48x36 makes the 4:3 academic poster (48 in x 36 in). The same layout, in 35-inch units, is scaled
+by 48 / 35 and gets 36 / (48 / 35) = 26.25 units of height; the text is made --text-scale times larger
+(1.3: body 37 pt, headers 56 pt, title 87 pt) and the figures come from poster/figures_48x36, drawn
+wider-looking and taller so that the columns fill (commands in make_poster_figures.py):
+    python scripts/build_poster.py --template poster/template/ECE661_Poster_Template.pptx --size 48x36         --text-scale 1.3 --figures poster/figures_48x36 --out poster/ECE661_poster_group34_48x36.pptx
+
 Numbers in the score table are read from results/ (mean of 5 seeds); the text of the poster is in
 this file. Heights of the text boxes are estimated with the Arial font files of the machine, so
 that the sections can be stacked; the script prints where each column ends.
@@ -41,6 +47,7 @@ TOP, BOTTOM = 3.22, 19.14
 INK, BODY, MUTED, RULE = "000000", "344854", "677B8C", "C2C2C2"  # the template's black, body colour and reference colour
 T_TITLE, T_HEAD, T_BODY, T_SMALL = 49, 31.5, 21, 14              # the template's 14 / 9 / 6 / 4 pt, times 3.5
 K = 1.0                                                         # 1 for the print-size page, 1 / 3.5 with --native
+TS = 1.0                                                        # text size relative to the layout (> 1: larger text, --size 48x36)
 
 
 def In(v):
@@ -48,7 +55,7 @@ def In(v):
 
 
 def P(v):
-    return Pt(v * K)
+    return Pt(v * K * TS)
 FONT_DIR = os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts")
 FONTS = {}
 
@@ -67,7 +74,7 @@ def runs_of(text):
 
 def n_lines(text, size, width_in):
     """Greedy word wrap with the real font metrics; width in inches, font size in points."""
-    limit = width_in * 72 * 0.975
+    limit = width_in * 72 * 0.975 / TS
     lines, x = 1, 0.0
     for chunk, bold in runs_of(text):
         for word in re.findall(r"\S+\s*", chunk):
@@ -94,7 +101,7 @@ class Column:
         x, w = self.x if x is None else x, self.w if w is None else w
         indent = 0.3 if bullet else 0.0
         lines = [n_lines(p, size, w - indent) for p in paragraphs]
-        h = (sum(lines) * pitch + (len(paragraphs) - 1) * after) / 72
+        h = (sum(lines) * pitch + (len(paragraphs) - 1) * after) * TS / 72
         tb = self.s.shapes.add_textbox(In(x), In(self.y), In(w), In(h))
         tf = tb.text_frame
         tf.word_wrap, tf.auto_size, tf.vertical_anchor = True, MSO_AUTO_SIZE.NONE, MSO_ANCHOR.TOP
@@ -140,7 +147,7 @@ class Column:
         for r in range(0, len(items), ncols):
             row = items[r:r + ncols]
             h = max(n_lines(big, T_BODY, cw - 2 * pad) * T_BODY * 1.2 + n_lines(sm, T_SMALL + 1.75, cw - 2 * pad) * (T_SMALL + 1.75) * 1.2
-                    for big, sm in row) / 72 + 2 * pad
+                    for big, sm in row) * TS / 72 + 2 * pad
             for j, (big, sm) in enumerate(row):
                 x = self.x + j * (cw + gap)
                 box = self.s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, In(x), In(self.y), In(cw), In(h))
@@ -158,7 +165,7 @@ class Column:
 
     def checks(self, items, size=T_BODY, after=9):
         """Lines with a round mark in front: items = [(True for a supported finding / False, text), ...]."""
-        d = size / 72 * 0.95
+        d = size * TS / 72 * 0.95
         for i, (ok, text) in enumerate(items):
             mark = self.s.shapes.add_shape(MSO_SHAPE.OVAL, In(self.x), In(self.y + 0.03), In(d), In(d))
             mark.fill.solid()
@@ -176,14 +183,14 @@ class Column:
             r.font.color.rgb = RGBColor.from_string("FFFFFF")
             self._box([text], size, BODY, size * 1.2, x=self.x + d + 0.15, w=self.w - d - 0.15)
             if i < len(items) - 1:
-                self.gap(after / 72)
+                self.gap(after * TS / 72)
 
     def takeaways(self, rows, pad=0.3):
         """The Takeaways as a dark box (Duke navy) with white text: rows = [(situation, advice), ...]."""
-        lw, size = 0.43, T_BODY
+        lw, size = (0.43 if TS <= 1 else 0.48), T_BODY
         h_rows = [max(n_lines(f"**{a}**", size, (self.w - 2 * pad) * lw), n_lines(b, size, (self.w - 2 * pad) * (1 - lw)))
-                  * size * 1.2 / 72 for a, b in rows]
-        h = 2 * pad + T_HEAD * 1.15 / 72 + 0.2 + sum(h_rows) + 0.16 * (len(rows) - 1)
+                  * size * 1.2 * TS / 72 for a, b in rows]
+        h = 2 * pad + T_HEAD * 1.15 * TS / 72 + 0.2 + sum(h_rows) + 0.16 * (len(rows) - 1)
         box = self.s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, In(self.x), In(self.y), In(self.w), In(h))
         box.adjustments[0] = 0.04
         box.fill.solid()
@@ -211,7 +218,7 @@ class Column:
     def table(self, rows, widths, size=18, row_h=0.37, header_rows=1, align=None, bold_first_col=False):
         """rows: list of lists of strings; widths: fractions of the column width."""
         n, m = len(rows), len(rows[0])
-        heights = [max(n_lines(c, size, self.w * widths[j] - 0.16) for j, c in enumerate(r)) * size * 1.2 / 72 + 0.09
+        heights = [max(n_lines(c, size, self.w * widths[j] - 0.16) for j, c in enumerate(r)) * size * 1.2 * TS / 72 + 0.09
                    for r in rows]
         heights = [max(h, row_h) for h in heights]
         shape = self.s.shapes.add_table(n, m, In(self.x), In(self.y), In(self.w), In(sum(heights)))
@@ -297,7 +304,11 @@ def build(slide, figs, example="fig0_example_real", extra=(0.0, 0.0, 0.0)):
     c.figure(f("fig1_models"))
     c.flex(0.2)
     rows, chance = score_rows()
-    c.table(rows, [0.36, 0.17, 0.15, 0.17, 0.15], size=15.75, row_h=0.285, align=[PP_ALIGN.LEFT] + [PP_ALIGN.CENTER] * 4)
+    if TS <= 1:
+        c.table(rows, [0.36, 0.17, 0.15, 0.17, 0.15], size=15.75, row_h=0.285, align=[PP_ALIGN.LEFT] + [PP_ALIGN.CENTER] * 4)
+    else:                                                           # larger text: the table grows less, so that its headers fit
+        c.table(rows, [0.31, 0.18, 0.17, 0.18, 0.16], size=15.75 * 1.05 / TS, row_h=0.285,
+                align=[PP_ALIGN.LEFT] + [PP_ALIGN.CENTER] * 4)
     c.gap(0.08)
     c.small(f"Means of 5 seeds; each task at its own best validation epoch. Chance: {chance[0]} / {chance[1]}.")
     ends = [c.y]
@@ -352,14 +363,23 @@ def build(slide, figs, example="fig0_example_real", extra=(0.0, 0.0, 0.0)):
 
 
 def main():
-    global K
+    global K, TS, BOTTOM
     ap = argparse.ArgumentParser()
+    ap.add_argument("--size", default="35x19.69", choices=["35x19.69", "48x36"],
+                    help="print size in inches: the template's 16:9 page times 3.5, or the 4:3 academic poster")
+    ap.add_argument("--text-scale", type=float, default=1.3, help="with --size 48x36: text size relative to the layout")
     ap.add_argument("--template", default="")
     ap.add_argument("--native", action="store_true", help="keep the template's own page size (everything divided by 3.5)")
     ap.add_argument("--figures", default="poster/figures")
     ap.add_argument("--example", default="fig0_example_real", help="figure of the task: fig0_example_real (a PDMX test score) or fig0_example (schematic)")
     ap.add_argument("--out", default="poster/ECE661_poster_group34_draft.pptx")
     a = ap.parse_args()
+    page_w, page_h = PAGE_W, PAGE_H                                 # print size in inches
+    if a.size == "48x36":
+        assert not a.native, "--native keeps the template's 16:9 page"
+        K, TS = 48.0 / PAGE_W, a.text_scale                          # the layout is drawn in 35-inch units, then scaled
+        page_w, page_h = 48.0, 36.0
+        BOTTOM = page_h / K - (PAGE_H - BOTTOM)                     # same bottom margin as the 16:9 page
     if a.template:
         prs = Presentation(a.template)
         slide = prs.slides[0]
@@ -377,15 +397,15 @@ def main():
         assert kept == 1, f"template: {kept} shapes kept as the logo, expected 1"
         if a.native:
             K = (w0 / 914400) / PAGE_W
-        else:                                                       # enlarge the page and the logo 3.5 times
-            f = PAGE_W / (w0 / 914400)
-            prs.slide_width, prs.slide_height = Inches(PAGE_W), Emu(int(round(h0 * f)))
+        else:                                                       # enlarge the page and the logo (3.5 times at 35 in)
+            f = page_w / (w0 / 914400)
+            prs.slide_width, prs.slide_height = Inches(page_w), Inches(page_h)
             for sh in slide.shapes:
                 sh.left, sh.top, sh.width, sh.height = (int(round(v * f)) for v in (sh.left, sh.top, sh.width, sh.height))
     else:
         assert not a.native, "--native needs --template"
         prs = Presentation()
-        prs.slide_width, prs.slide_height = Inches(PAGE_W), Emu(int(PAGE_H * 914400))
+        prs.slide_width, prs.slide_height = Inches(page_w), Emu(int(page_h * 914400))
         slide = prs.slides.add_slide(prs.slide_layouts[6])
     # dry run on a blank page: where would the columns end? Then share the free space among the flexible gaps
     probe = Presentation()
@@ -396,9 +416,10 @@ def main():
     ends = build(slide, a.figures, a.example, extra)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     prs.save(a.out)
-    print(f"page {prs.slide_width / 914400:.3f} x {prs.slide_height / 914400:.4f} in, scale {K:.4f}")
+    print(f"page {prs.slide_width / 914400:.3f} x {prs.slide_height / 914400:.4f} in, scale {K:.4f}, text {TS:.2f}")
     for i, y in enumerate(ends):
-        print(f"column {i + 1} ends at {y:.2f} in (limit {BOTTOM}){'  <-- TOO LONG' if y > BOTTOM else ''}")
+        print(f"column {i + 1} ends at {y * K:.2f} in (limit {BOTTOM * K:.2f}), before spreading {ends0[i] * K:.2f}"
+              f"{'  <-- TOO LONG' if y > BOTTOM else ''}")
     print("wrote", a.out)
 
 

@@ -3,7 +3,9 @@
 > **About this copy.** This is the public copy of our working repository: code, result files and this
 > README. The absolute paths and the host and user names of our training server are replaced by
 > placeholders (`/path/to/...`, `user@gpu-server`), so a script that names such a path needs it set to
-> your own. The report draft, the poster drafts and our internal notes are not included.
+> your own. The poster in `poster/` is the one we presented; the repository address printed on it is
+> that of the working repository, which is private. The report draft, the earlier poster drafts and
+> our internal notes are not included.
 
 ECE661 Fall 2026 course project, Group 34. We predict **instrument families** and
 **genre** from symbolic scores (PDMX) and compare how much of the model the two tasks
@@ -26,7 +28,7 @@ results are over 5 training seeds unless a table says otherwise.
 ```
 scripts/      all code (copied to code/ on the training server)
 results/      small logs, metrics and summary tables copied back from the server
-poster/       figures, poster draft, talk script and Q&A notes for the poster session
+poster/       the poster as presented, its figures, an earlier draft, talk script and Q&A notes
 proposal_v*/  proposal drafts; v3 is the submitted one
 ```
 
@@ -2444,8 +2446,8 @@ bottleneck"; check failed: no reading.
 *9i, which part of the genre labels: the classical column or the other nine? (24 runs; no
 pretraining; new folds 2–7, two seeds per fold; baselines: B1 and B3 of the seventh round.)*
 In 9h most of the cost went away when the genre labels said nothing about the score. 9i
-asks which part of the real labels brings it. About 86% of the scores with a genre label
-carry the tag classical; the other nine tags are small (soundtrack, folk, rock, pop,
+asks which part of the real labels brings it. About 77% of the scores with a genre label
+carry the tag classical (24,553 of 32,038); the other nine tags are small (soundtrack, folk, rock, pop,
 electronic, jazz, rbfunksoul, worldmusic, religiousmusic). Two configurations of B3: the
 genre loss covers the classical column only, or the nine other columns only
 (`--genre-keep` / `--genre-drop`: the other columns are taken out of the training mask;
@@ -2488,8 +2490,8 @@ relative to the instrument gradient, as in B3.
   a cost of 0.003 (not established); real labels of either part bring it in full.
 - The manipulations worked. With the loss on classical only, the test AP of classical is
   0.971 (B3 0.969) and the mean AP of the other nine 0.057 (B3 0.214; outputs of an
-  untrained head); without classical the other nine reach 0.208 and classical 0.856, which
-  is about its share among the labelled scores.
+  untrained head); without classical the other nine reach 0.208 and classical 0.856 (an
+  output that was not trained; classical is 79% of the labelled test scores of these folds).
 - Size and direction of the genre gradient on the shared encoder (norm relative to the
   instrument gradient; B3: its three runs on the stored split): 1.26 for B3, 1.29 without
   classical, 2.33 on classical only, so the rule on the size of the gradient does not come
@@ -2592,7 +2594,7 @@ relative to the instrument gradient, as in B3.
   exploratory):** a head that makes every note state predict four statistics of its part
   (register, rhythm; computed from the input, used in training only) lifts instrument
   macro-AP by 0.033 for B1 and 0.034 for B3 (both hold) and leaves the cost of sharing
-  where it was (change +0.001, [−0.005, +0.006]): by its rule a general improvement, not a
+  where it was (change +0.0006, [−0.0045, +0.0057]): by its rule a general improvement, not a
   repair of what sharing costs. B3 with that target is 0.021 above the plain B1 (holds)
   with no change of the genre score detected, and 0.011 above B4 (post hoc, uncorrected).
   One weight of the auxiliary loss, not tuned, and not tried with pretraining.
@@ -2720,6 +2722,12 @@ Figures: [`poster/figures/`](poster/figures/), drawn from `results/` by
 scripts/build_poster.py --template <course template>.pptx` puts them on the course poster
 template (python-pptx, Pillow; the template is a course hand-out and not in git). The
 poster covers the results up to part 10 of the mechanism subsection.
+
+The poster as presented (48 × 36 in) is
+[`poster/ECE661_poster_group34_48x36.pdf`](poster/ECE661_poster_group34_48x36.pdf), with
+the same page as `.png` and `.pptx`; its figures are in
+[`poster/figures_48x36/`](poster/figures_48x36/). The commands that make the figures and
+the page in this size are at the top of the two scripts.
 
 ## AI assistance
 
