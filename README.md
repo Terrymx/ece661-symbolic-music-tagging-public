@@ -2736,3 +2736,10 @@ writing and running the code in this repository. In the genre-label audit an AI 
 looked up the background of the pieces and drafted the reasons for one of the two raters;
 the verdicts are the rater's, made after listening. Team members review the code and
 results; the final report carries the full disclosure required by the course.
+
+## License
+
+Our code and result files are released under the MIT License ([`LICENSE`](LICENSE)). Not
+covered: the course's poster template, on which the poster is laid out, and PDMX, the
+data set, which is not in this repository and is distributed by its authors under its own
+terms.
