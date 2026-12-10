@@ -1,0 +1,86 @@
+# Chains 7c and 7d for the report (run_queue.sh / run_hold2.sh list): on the six confirmatory folds of
+# the seventh round, (7c) two more seeds of the pair with 3% of the genre labels, and (7d) the other
+# models behind sentences of the poster: B2, B4 with shuffled parts or bars, B3 with the genre gradient
+# kept out of the shared encoder, and the instrument model of a size-matched B1 pair.
+# No pretraining, recipe of the main table, the training code of the seventh round (code_v18,
+# train_neural.py --fold). The questions, the predictions and the decision rules were written down
+# before this list existed and before any result on the new folds had been looked at (PROJECT_LOG.md,
+# entry of 12-07 03:36; the README reports them with the results). Tests: crossfit_more_tests.py.
+# The runs of b1_inst, b1_genre, b3, b4 and seed 0 of the 3% pair are those of xfit_runs.txt.
+# The list is in the order of priority.
+
+# 7d: B2, seed 0
+runs/v14_xfit_more/f2/b2_s0|code_v18|--model b2 --seed 0 --fold 2
+runs/v14_xfit_more/f3/b2_s0|code_v18|--model b2 --seed 0 --fold 3
+runs/v14_xfit_more/f4/b2_s0|code_v18|--model b2 --seed 0 --fold 4
+runs/v14_xfit_more/f5/b2_s0|code_v18|--model b2 --seed 0 --fold 5
+runs/v14_xfit_more/f6/b2_s0|code_v18|--model b2 --seed 0 --fold 6
+runs/v14_xfit_more/f7/b2_s0|code_v18|--model b2 --seed 0 --fold 7
+
+# 7c: the pair with 3% of the genre labels, seed 1
+runs/v14_xfit_more/f2/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 2
+runs/v14_xfit_more/f2/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 2
+runs/v14_xfit_more/f3/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 3
+runs/v14_xfit_more/f3/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 3
+runs/v14_xfit_more/f4/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 4
+runs/v14_xfit_more/f4/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 4
+runs/v14_xfit_more/f5/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 5
+runs/v14_xfit_more/f5/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 5
+runs/v14_xfit_more/f6/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 6
+runs/v14_xfit_more/f6/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 6
+runs/v14_xfit_more/f7/b1_genre_g0.03_s1|code_v18|--model b1_genre --genre-frac 0.03 --seed 1 --fold 7
+runs/v14_xfit_more/f7/b3_g0.03_s1|code_v18|--model b3 --genre-frac 0.03 --seed 1 --fold 7
+
+# 7d: B3 with the genre gradient kept out of the shared encoder, seed 0
+runs/v14_xfit_more/f2/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 2
+runs/v14_xfit_more/f3/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 3
+runs/v14_xfit_more/f4/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 4
+runs/v14_xfit_more/f5/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 5
+runs/v14_xfit_more/f6/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 6
+runs/v14_xfit_more/f7/b3_routeall_s0|code_v18|--model b3 --genre-grad-groups all --seed 0 --fold 7
+
+# 7d: B4 with shuffled parts, seed 0
+runs/v14_xfit_more/f2/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 2
+runs/v14_xfit_more/f3/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 3
+runs/v14_xfit_more/f4/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 4
+runs/v14_xfit_more/f5/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 5
+runs/v14_xfit_more/f6/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 6
+runs/v14_xfit_more/f7/b4_shufparts_s0|code_v18|--model b4 --shuffle-parts --seed 0 --fold 7
+
+# 7d: the instrument model with d = 180 (half of a size-matched B1 pair), seed 0
+runs/v14_xfit_more/f2/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 2
+runs/v14_xfit_more/f3/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 3
+runs/v14_xfit_more/f4/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 4
+runs/v14_xfit_more/f5/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 5
+runs/v14_xfit_more/f6/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 6
+runs/v14_xfit_more/f7/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 7
+
+# 7c: the pair with 3% of the genre labels, seed 2
+runs/v14_xfit_more/f2/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 2
+runs/v14_xfit_more/f2/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 2
+runs/v14_xfit_more/f3/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 3
+runs/v14_xfit_more/f3/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 3
+runs/v14_xfit_more/f4/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 4
+runs/v14_xfit_more/f4/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 4
+runs/v14_xfit_more/f5/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 5
+runs/v14_xfit_more/f5/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 5
+runs/v14_xfit_more/f6/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 6
+runs/v14_xfit_more/f6/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 6
+runs/v14_xfit_more/f7/b1_genre_g0.03_s2|code_v18|--model b1_genre --genre-frac 0.03 --seed 2 --fold 7
+runs/v14_xfit_more/f7/b3_g0.03_s2|code_v18|--model b3 --genre-frac 0.03 --seed 2 --fold 7
+
+# 7d: B2, seed 1
+runs/v14_xfit_more/f2/b2_s1|code_v18|--model b2 --seed 1 --fold 2
+runs/v14_xfit_more/f3/b2_s1|code_v18|--model b2 --seed 1 --fold 3
+runs/v14_xfit_more/f4/b2_s1|code_v18|--model b2 --seed 1 --fold 4
+runs/v14_xfit_more/f5/b2_s1|code_v18|--model b2 --seed 1 --fold 5
+runs/v14_xfit_more/f6/b2_s1|code_v18|--model b2 --seed 1 --fold 6
+runs/v14_xfit_more/f7/b2_s1|code_v18|--model b2 --seed 1 --fold 7
+
+# 7d: B4 with shuffled bars, seed 0
+runs/v14_xfit_more/f2/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 2
+runs/v14_xfit_more/f3/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 3
+runs/v14_xfit_more/f4/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 4
+runs/v14_xfit_more/f5/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 5
+runs/v14_xfit_more/f6/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 6
+runs/v14_xfit_more/f7/b4_shufbars_s0|code_v18|--model b4 --shuffle-bars --seed 0 --fold 7

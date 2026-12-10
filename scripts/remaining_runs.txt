@@ -1,0 +1,54 @@
+# Remaining controls, 2026-12-03. Lines: <output folder>|<code folder>|<train_neural.py arguments>
+# 1. update-matched genre-only B1 at the other label fractions (3% is in optional_runs.txt): batch size chosen so that
+#    the number of updates per epoch matches B2 / B3 (64 * 25,582 / examples per epoch of B2: 25, 26, 28)
+runs/v2_sweep_stepmatch/b1_genre_g0.01_s0|code_v2|--model b1_genre --genre-frac 0.01 --bs 25 --seed 0
+runs/v3_sweep_stepmatch/b1_genre_g0.01_s0|code_v3|--model b1_genre --genre-frac 0.01 --bs 25 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.01_s1|code_v2|--model b1_genre --genre-frac 0.01 --bs 25 --seed 1
+runs/v3_sweep_stepmatch/b1_genre_g0.01_s1|code_v3|--model b1_genre --genre-frac 0.01 --bs 25 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.01_s2|code_v2|--model b1_genre --genre-frac 0.01 --bs 25 --seed 2
+runs/v3_sweep_stepmatch/b1_genre_g0.01_s2|code_v3|--model b1_genre --genre-frac 0.01 --bs 25 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.01_s3|code_v2|--model b1_genre --genre-frac 0.01 --bs 25 --seed 3
+runs/v3_sweep_stepmatch/b1_genre_g0.01_s3|code_v3|--model b1_genre --genre-frac 0.01 --bs 25 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.01_s4|code_v2|--model b1_genre --genre-frac 0.01 --bs 25 --seed 4
+runs/v3_sweep_stepmatch/b1_genre_g0.01_s4|code_v3|--model b1_genre --genre-frac 0.01 --bs 25 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.1_s0|code_v2|--model b1_genre --genre-frac 0.1 --bs 26 --seed 0
+runs/v3_sweep_stepmatch/b1_genre_g0.1_s0|code_v3|--model b1_genre --genre-frac 0.1 --bs 26 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.1_s1|code_v2|--model b1_genre --genre-frac 0.1 --bs 26 --seed 1
+runs/v3_sweep_stepmatch/b1_genre_g0.1_s1|code_v3|--model b1_genre --genre-frac 0.1 --bs 26 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.1_s2|code_v2|--model b1_genre --genre-frac 0.1 --bs 26 --seed 2
+runs/v3_sweep_stepmatch/b1_genre_g0.1_s2|code_v3|--model b1_genre --genre-frac 0.1 --bs 26 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.1_s3|code_v2|--model b1_genre --genre-frac 0.1 --bs 26 --seed 3
+runs/v3_sweep_stepmatch/b1_genre_g0.1_s3|code_v3|--model b1_genre --genre-frac 0.1 --bs 26 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.1_s4|code_v2|--model b1_genre --genre-frac 0.1 --bs 26 --seed 4
+runs/v3_sweep_stepmatch/b1_genre_g0.1_s4|code_v3|--model b1_genre --genre-frac 0.1 --bs 26 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.3_s0|code_v2|--model b1_genre --genre-frac 0.3 --bs 28 --seed 0
+runs/v3_sweep_stepmatch/b1_genre_g0.3_s0|code_v3|--model b1_genre --genre-frac 0.3 --bs 28 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.3_s1|code_v2|--model b1_genre --genre-frac 0.3 --bs 28 --seed 1
+runs/v3_sweep_stepmatch/b1_genre_g0.3_s1|code_v3|--model b1_genre --genre-frac 0.3 --bs 28 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.3_s2|code_v2|--model b1_genre --genre-frac 0.3 --bs 28 --seed 2
+runs/v3_sweep_stepmatch/b1_genre_g0.3_s2|code_v3|--model b1_genre --genre-frac 0.3 --bs 28 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.3_s3|code_v2|--model b1_genre --genre-frac 0.3 --bs 28 --seed 3
+runs/v3_sweep_stepmatch/b1_genre_g0.3_s3|code_v3|--model b1_genre --genre-frac 0.3 --bs 28 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.3_s4|code_v2|--model b1_genre --genre-frac 0.3 --bs 28 --seed 4
+runs/v3_sweep_stepmatch/b1_genre_g0.3_s4|code_v3|--model b1_genre --genre-frac 0.3 --bs 28 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+# 2. repetition control: instrument-only B1 trained on the example multiset a joint model sees at 3% / 10% of the genre labels
+runs/v2_sweep_repeat/b1_inst_m0.1_s0|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 0
+runs/v3_sweep_repeat/b1_inst_m0.1_s0|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.1_s1|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 1
+runs/v3_sweep_repeat/b1_inst_m0.1_s1|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.1_s2|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 2
+runs/v3_sweep_repeat/b1_inst_m0.1_s2|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.1_s3|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 3
+runs/v3_sweep_repeat/b1_inst_m0.1_s3|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.1_s4|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 4
+runs/v3_sweep_repeat/b1_inst_m0.1_s4|code_v6|--model b1_inst --mimic-genre-frac 0.1 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.03_s0|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 0
+runs/v3_sweep_repeat/b1_inst_m0.03_s0|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.03_s1|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 1
+runs/v3_sweep_repeat/b1_inst_m0.03_s1|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.03_s2|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 2
+runs/v3_sweep_repeat/b1_inst_m0.03_s2|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.03_s3|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 3
+runs/v3_sweep_repeat/b1_inst_m0.03_s3|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_inst_m0.03_s4|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 4
+runs/v3_sweep_repeat/b1_inst_m0.03_s4|code_v6|--model b1_inst --mimic-genre-frac 0.03 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4

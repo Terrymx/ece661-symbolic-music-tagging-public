@@ -1,0 +1,76 @@
+12-07 14:03:21 77 runs listed in code_v18/xfit_runs.txt
+12-07 14:04:51 start runs/v12_xfit/f2/b1_genre_s0 on gpu 2
+12-07 14:06:21 start runs/v12_xfit/f2/b3_s0 on gpu 4
+12-07 14:07:06 start runs/v12_xfit/f2/b1_inst_s0 on gpu 5
+12-07 14:08:36 start runs/v12_xfit/f3/b1_genre_s0 on gpu 7
+12-07 14:18:20 end   runs/v12_xfit/f2/b1_genre_s0 (exit 0)
+12-07 14:18:40 start runs/v12_xfit/f3/b3_s0 on gpu 2
+12-07 14:22:09 end   runs/v12_xfit/f3/b1_genre_s0 (exit 0)
+12-07 14:22:29 start runs/v12_xfit/f3/b1_inst_s0 on gpu 7
+12-07 14:28:39 end   runs/v12_xfit/f2/b3_s0 (exit 0)
+12-07 14:28:53 end   runs/v12_xfit/f2/b1_inst_s0 (exit 0)
+12-07 14:29:13 start runs/v12_xfit/f4/b1_genre_s0 on gpu 5
+12-07 14:41:33 end   runs/v12_xfit/f3/b3_s0 (exit 0)
+12-07 14:42:51 end   runs/v12_xfit/f4/b1_genre_s0 (exit 0)
+12-07 15:08:12 end   runs/v12_xfit/f3/b1_inst_s0 (exit 0)
+12-07 15:33:56 start runs/v12_xfit/f4/b3_s0 on gpu 2
+12-07 15:34:33 start runs/v12_xfit/f4/b1_inst_s0 on gpu 7
+12-07 15:38:10 start runs/v12_xfit/f5/b1_genre_s0 on gpu 1
+12-07 15:47:40 start runs/v12_xfit/f5/b3_s0 on gpu 3
+12-07 15:51:52 end   runs/v12_xfit/f5/b1_genre_s0 (exit 0)
+12-07 15:52:12 start runs/v12_xfit/f5/b1_inst_s0 on gpu 1
+12-07 15:56:12 end   runs/v12_xfit/f4/b1_inst_s0 (exit 0)
+12-07 15:57:21 end   runs/v12_xfit/f4/b3_s0 (exit 0)
+12-07 16:11:03 start runs/v12_xfit/f7/b1_inst_s0 on gpu 4
+12-07 16:12:52 end   runs/v12_xfit/f5/b3_s0 (exit 0)
+12-07 16:16:01 end   runs/v12_xfit/f5/b1_inst_s0 (exit 0)
+12-07 16:20:33 start runs/v12_xfit/f2/b1_genre_s1 on gpu 7
+12-07 16:27:16 start runs/v12_xfit/f2/b1_inst_s1 on gpu 5
+12-07 16:34:03 end   runs/v12_xfit/f2/b1_genre_s1 (exit 0)
+12-07 16:34:24 start runs/v12_xfit/f4/b1_genre_s1 on gpu 7
+12-07 16:35:21 end   runs/v12_xfit/f7/b1_inst_s0 (exit 0)
+12-07 16:47:54 end   runs/v12_xfit/f4/b1_genre_s1 (exit 0)
+12-07 16:48:14 start runs/v12_xfit/f5/b1_genre_s1 on gpu 7
+12-07 16:48:49 end   runs/v12_xfit/f2/b1_inst_s1 (exit 0)
+12-07 16:49:09 start runs/v12_xfit/f5/b3_s1 on gpu 5
+12-07 17:01:49 end   runs/v12_xfit/f5/b1_genre_s1 (exit 0)
+12-07 17:02:09 start runs/v12_xfit/f6/b3_s1 on gpu 7
+12-07 17:11:38 end   runs/v12_xfit/f5/b3_s1 (exit 0)
+12-07 17:11:58 start runs/v12_xfit/f7/b1_inst_s1 on gpu 5
+12-07 17:24:54 end   runs/v12_xfit/f6/b3_s1 (exit 0)
+12-07 17:25:14 start runs/v12_xfit/f3/b3_gs03_s0 on gpu 7
+12-07 17:33:33 end   runs/v12_xfit/f7/b1_inst_s1 (exit 0)
+12-07 17:33:54 start runs/v12_xfit/f4/b3_gs03_s0 on gpu 5
+12-07 18:00:37 end   runs/v12_xfit/f3/b3_gs03_s0 (exit 0)
+12-07 18:00:58 start runs/v12_xfit/f7/b4_s0 on gpu 7
+12-07 18:09:29 end   runs/v12_xfit/f4/b3_gs03_s0 (exit 0)
+12-07 18:09:50 start runs/v12_xfit/f2/b1_genre_g0.03_s0 on gpu 5
+12-07 18:23:04 end   runs/v12_xfit/f2/b1_genre_g0.03_s0 (exit 0)
+12-07 18:23:24 start runs/v12_xfit/f2/b3_g0.03_s0 on gpu 5
+12-07 18:26:03 end   runs/v12_xfit/f7/b4_s0 (exit 0)
+12-07 18:26:23 start runs/v12_xfit/f3/b1_genre_g0.03_s0 on gpu 7
+12-07 18:39:09 end   runs/v12_xfit/f3/b1_genre_g0.03_s0 (exit 0)
+12-07 18:39:29 start runs/v12_xfit/f4/b1_genre_g0.03_s0 on gpu 7
+12-07 18:52:41 end   runs/v12_xfit/f4/b1_genre_g0.03_s0 (exit 0)
+12-07 18:53:01 start runs/v12_xfit/f5/b1_genre_g0.03_s0 on gpu 7
+12-07 18:57:22 end   runs/v12_xfit/f2/b3_g0.03_s0 (exit 0)
+12-07 18:57:43 start runs/v12_xfit/f5/b3_g0.03_s0 on gpu 5
+12-07 19:06:13 end   runs/v12_xfit/f5/b1_genre_g0.03_s0 (exit 0)
+12-07 19:06:34 start runs/v12_xfit/f6/b1_genre_g0.03_s0 on gpu 7
+12-07 19:20:15 end   runs/v12_xfit/f6/b1_genre_g0.03_s0 (exit 0)
+12-07 19:20:35 start runs/v12_xfit/f7/b1_genre_g0.03_s0 on gpu 7
+12-07 19:31:03 end   runs/v12_xfit/f5/b3_g0.03_s0 (exit 0)
+12-07 19:31:24 start runs/v12_xfit/f7/b3_g0.03_s0 on gpu 5
+12-07 19:34:13 end   runs/v12_xfit/f7/b1_genre_g0.03_s0 (exit 0)
+12-07 19:34:34 start runs/v12_xfit/f2/b4_s1 on gpu 7
+12-07 19:59:49 end   runs/v12_xfit/f2/b4_s1 (exit 0)
+12-07 20:05:25 end   runs/v12_xfit/f7/b3_g0.03_s0 (exit 0)
+12-07 20:05:45 start runs/v12_xfit/f5/b4_s1 on gpu 5
+12-07 20:30:56 end   runs/v12_xfit/f5/b4_s1 (exit 0)
+12-07 20:31:17 start runs/v12_xfit/f1/b1_genre_s0 on gpu 5
+12-07 20:45:00 end   runs/v12_xfit/f1/b1_genre_s0 (exit 0)
+12-07 20:45:21 start runs/v12_xfit/f1/b1_inst_s0 on gpu 5
+12-07 21:07:09 end   runs/v12_xfit/f1/b1_inst_s0 (exit 0)
+12-07 21:07:29 start runs/v12_xfit/f1/b3_gs03_s0 on gpu 5
+12-07 21:43:01 end   runs/v12_xfit/f1/b3_gs03_s0 (exit 0)
+12-07 21:43:22 QUEUE FINISHED

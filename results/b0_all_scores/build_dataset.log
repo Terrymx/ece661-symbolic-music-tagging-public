@@ -1,0 +1,48 @@
+subset rows: 77321
+parsed with notes: 77308   dropped (unreadable / empty): 13
+
+features: 68 (expected 68)
+groups (best_path): 30930
+  train scores= 61926  with genre= 34360
+  val   scores=  7751  with genre=  4286
+  test  scores=  7631  with genre=  4292
+
+genre vocabulary (>= 200 scores), counts train/val/test among genre-labelled:
+  classical         25916    3301    3157
+  folk               3783     416     566
+  soundtrack         2274     244     258
+  rock               1153     115     146
+  pop                 981     163     118
+  electronic          362      78      44
+  jazz                402      26      34
+  rbfunksoul          312      50      55
+  religiousmusic      235      23      24
+  worldmusic          228      22      22
+  genre-labelled scores whose genres are all outside the vocabulary: 324
+
+instrument vocabulary (>= 500 scores), counts train/val/test and share:
+  piano             43835    5553    5643    71.2%
+  ensemble_voice     8335     935     887    13.1%
+  pipe               6859     803     809    11.0%
+  brass              5983     690     670     9.5%
+  strings            5889     762     608     9.4%
+  reed               5682     711     668     9.1%
+  drums              4417     562     531     7.1%
+  synth_pad          2807     348     314     4.5%
+  guitar             2494     305     335     4.1%
+  organ              2534     289     277     4.0%
+  bass               2351     302     280     3.8%
+  chromatic_perc     1581     205     211     2.6%
+  scores with >= 2 instrument labels: 19124 (24.7%)
+
+how trustworthy is the 'piano' label? (program 0 is also the default)
+  confirmed      28194   36.5%
+  absent         22277   28.8%
+  unverified     21736   28.1%
+  contradicted    5101    6.6%
+  most common non-piano names on program-0 tracks: [('tenor', 1137), ('alto', 997), ('bass', 990), ('soprano', 975), ('organ', 832), ('harp', 567), ('accomp.', 377), ('bc', 343), ('soprano i', 227), ('pipe organ', 217), ('harpsichord', 211), ('choir pad, bass', 180), ('voice', 171), ('marimba (grand staff)', 160), ('marimba', 118), ('tenor i', 117), ('accordion', 114), ('b.', 106), ('choir pad, unnamed-001', 101), ('organo', 92), ('baritone', 91), ('s.', 90), ('practice', 87), ('klavír', 84), ('orgel', 83)]
+  most common names of percussion-flagged tracks: [('drumset', 2040), ('snare drum', 843), ('bass drum', 474), ('cymbal', 458), ('bass drums', 377), ('tenor drums', 323), ('cymbals', 289), ('concert bass drum', 273), ('concert snare drum', 234), ('drumset 5 lines', 230), ('drums', 215), ('tambourine', 214), ('triangle', 204), ('batterie', 171), ('hand clap', 164), ('wood blocks', 129), ('schlagzeug', 128), ('percussion 1', 125), ('percussion', 122), ('set de percusión', 106)]
+
+real	0m17.130s
+user	2m18.524s
+sys	0m5.484s

@@ -1,0 +1,14 @@
+1. --fold 0 equals the stored split: True
+2. 49850 scores, 21511 work groups, none in two folds; always trained on: 9231; folds 0-7: [4988, 4993, 5107, 5106, 5107, 5108, 5104, 5106]
+   work groups per fold: [2737, 2551, 2721, 2670, 2655, 2646, 2688, 2842]
+3. rotation: train / validation / test scores (genre-labelled); smallest number of positives of a tag in validation and test: genre top 5, genre all 10, instruments
+   0: 39869 (25582) / 4993 (3250) / 4988 (3206); validation 80, 7, 150; test 94, 13, 148
+   1: 39750 (25347) / 5107 (3441) / 4993 (3250); validation 95, 15, 145; test 80, 7, 150
+   2: 39637 (25098) / 5106 (3499) / 5107 (3441); validation 85, 12, 129; test 95, 15, 145
+   3: 39637 (25262) / 5107 (3277) / 5106 (3499); validation 96, 16, 157; test 85, 12, 129
+   4: 39635 (25504) / 5108 (3257) / 5107 (3277); validation 121, 17, 151; test 96, 16, 157
+   5: 39638 (25486) / 5104 (3295) / 5108 (3257); validation 70, 15, 145; test 121, 17, 151
+   6: 39640 (25412) / 5106 (3331) / 5104 (3295); validation 93, 15, 160; test 70, 15, 145
+   7: 39756 (25501) / 4988 (3206) / 5106 (3331); validation 94, 13, 148; test 93, 15, 160
+md5 of the fold array: c343eb2f67ea9c13fe7825e5f594f3c1
+FOLDS OK

@@ -1,0 +1,11 @@
+# Size control at full depth with pretraining: d = 180 models from a d = 180 pretrained encoder (runs/v3_pretrain_d180)
+runs/v3_sweep_capacity/b1_inst_d180_s0|code_v3|--model b1_inst --d 180 --seed 0 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_d180_s0|code_v3|--model b1_genre --d 180 --seed 0 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_d180_s1|code_v3|--model b1_inst --d 180 --seed 1 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_d180_s1|code_v3|--model b1_genre --d 180 --seed 1 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_d180_s2|code_v3|--model b1_inst --d 180 --seed 2 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_d180_s2|code_v3|--model b1_genre --d 180 --seed 2 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_d180_s3|code_v3|--model b1_inst --d 180 --seed 3 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_d180_s3|code_v3|--model b1_genre --d 180 --seed 3 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_d180_s4|code_v3|--model b1_inst --d 180 --seed 4 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_d180_s4|code_v3|--model b1_genre --d 180 --seed 4 --init runs/v3_pretrain_d180/pretrain.pt --lr 3e-4

@@ -1,0 +1,91 @@
+# Attribution round (run_queue.sh list): why does sharing the encoder cost instrument macro-AP?
+# No pretraining, 5 seeds, instruments only. References: B1 0.729, B3 0.712 (runs/v2_sweep_main).
+# The predictions and decision rules were written down before any of these runs existed
+# (PROJECT_LOG.md, entry of 12-04; the README reports them with the results). In short:
+#   nopart      if the cost is carried by part information, B3 - B1 shrinks by more than half when neither
+#               model can see the parts; noduration is the negative control (the cost should stay).
+#   routeall    control: the genre loss does not train the shared encoder at all -> B1's score expected.
+#   route...    which block of the encoder must the genre loss train for the cost to appear?
+#   enc..._...  frozen encoder of B1 (instruments) or B3, a newly trained read-out: flat pooling, pooling
+#               over parts, pooling over shuffled parts. Does the gap between the two encoders close?
+# Order: the primary comparisons first.
+runs/v6_attr_nopre/b1_inst_nopart_s0|code_v13|--model b1_inst --drop-input part --seed 0
+runs/v6_attr_nopre/b1_inst_nopart_s1|code_v13|--model b1_inst --drop-input part --seed 1
+runs/v6_attr_nopre/b1_inst_nopart_s2|code_v13|--model b1_inst --drop-input part --seed 2
+runs/v6_attr_nopre/b1_inst_nopart_s3|code_v13|--model b1_inst --drop-input part --seed 3
+runs/v6_attr_nopre/b1_inst_nopart_s4|code_v13|--model b1_inst --drop-input part --seed 4
+runs/v6_attr_nopre/b3_nopart_s0|code_v13|--model b3 --drop-input part --seed 0
+runs/v6_attr_nopre/b3_nopart_s1|code_v13|--model b3 --drop-input part --seed 1
+runs/v6_attr_nopre/b3_nopart_s2|code_v13|--model b3 --drop-input part --seed 2
+runs/v6_attr_nopre/b3_nopart_s3|code_v13|--model b3 --drop-input part --seed 3
+runs/v6_attr_nopre/b3_nopart_s4|code_v13|--model b3 --drop-input part --seed 4
+runs/v6_attr_nopre/b3_routeall_s0|code_v13|--model b3 --genre-grad-groups all --seed 0
+runs/v6_attr_nopre/b3_routeall_s1|code_v13|--model b3 --genre-grad-groups all --seed 1
+runs/v6_attr_nopre/b3_routeall_s2|code_v13|--model b3 --genre-grad-groups all --seed 2
+runs/v6_attr_nopre/b3_routeall_s3|code_v13|--model b3 --genre-grad-groups all --seed 3
+runs/v6_attr_nopre/b3_routeall_s4|code_v13|--model b3 --genre-grad-groups all --seed 4
+runs/v6_attr_nopre/encb1_flat_s0|code_v13|--model b1_inst --init runs/v2_sweep_main/b1_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb1_flat_s1|code_v13|--model b1_inst --init runs/v2_sweep_main/b1_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb1_flat_s2|code_v13|--model b1_inst --init runs/v2_sweep_main/b1_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb1_flat_s3|code_v13|--model b1_inst --init runs/v2_sweep_main/b1_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb1_flat_s4|code_v13|--model b1_inst --init runs/v2_sweep_main/b1_inst_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/encb1_part_s0|code_v13|--model b4_inst --init runs/v2_sweep_main/b1_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb1_part_s1|code_v13|--model b4_inst --init runs/v2_sweep_main/b1_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb1_part_s2|code_v13|--model b4_inst --init runs/v2_sweep_main/b1_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb1_part_s3|code_v13|--model b4_inst --init runs/v2_sweep_main/b1_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb1_part_s4|code_v13|--model b4_inst --init runs/v2_sweep_main/b1_inst_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/encb1_shuf_s0|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b1_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb1_shuf_s1|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b1_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb1_shuf_s2|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b1_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb1_shuf_s3|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b1_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb1_shuf_s4|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b1_inst_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/encb3_flat_s0|code_v13|--model b1_inst --init runs/v2_sweep_main/b3_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb3_flat_s1|code_v13|--model b1_inst --init runs/v2_sweep_main/b3_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb3_flat_s2|code_v13|--model b1_inst --init runs/v2_sweep_main/b3_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb3_flat_s3|code_v13|--model b1_inst --init runs/v2_sweep_main/b3_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb3_flat_s4|code_v13|--model b1_inst --init runs/v2_sweep_main/b3_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/encb3_part_s0|code_v13|--model b4_inst --init runs/v2_sweep_main/b3_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb3_part_s1|code_v13|--model b4_inst --init runs/v2_sweep_main/b3_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb3_part_s2|code_v13|--model b4_inst --init runs/v2_sweep_main/b3_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb3_part_s3|code_v13|--model b4_inst --init runs/v2_sweep_main/b3_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb3_part_s4|code_v13|--model b4_inst --init runs/v2_sweep_main/b3_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/encb3_shuf_s0|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b3_s0/best.pt --freeze-encoder --seed 0
+runs/v6_attr_nopre/encb3_shuf_s1|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b3_s1/best.pt --freeze-encoder --seed 1
+runs/v6_attr_nopre/encb3_shuf_s2|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b3_s2/best.pt --freeze-encoder --seed 2
+runs/v6_attr_nopre/encb3_shuf_s3|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b3_s3/best.pt --freeze-encoder --seed 3
+runs/v6_attr_nopre/encb3_shuf_s4|code_v13|--model b4_inst --shuffle-parts --init runs/v2_sweep_main/b3_s4/best.pt --freeze-encoder --seed 4
+runs/v6_attr_nopre/b3_routebottom_s0|code_v13|--model b3 --genre-grad-groups emb,1,2 --seed 0
+runs/v6_attr_nopre/b3_routebottom_s1|code_v13|--model b3 --genre-grad-groups emb,1,2 --seed 1
+runs/v6_attr_nopre/b3_routebottom_s2|code_v13|--model b3 --genre-grad-groups emb,1,2 --seed 2
+runs/v6_attr_nopre/b3_routebottom_s3|code_v13|--model b3 --genre-grad-groups emb,1,2 --seed 3
+runs/v6_attr_nopre/b3_routebottom_s4|code_v13|--model b3 --genre-grad-groups emb,1,2 --seed 4
+runs/v6_attr_nopre/b3_routemiddle_s0|code_v13|--model b3 --genre-grad-groups 3,4 --seed 0
+runs/v6_attr_nopre/b3_routemiddle_s1|code_v13|--model b3 --genre-grad-groups 3,4 --seed 1
+runs/v6_attr_nopre/b3_routemiddle_s2|code_v13|--model b3 --genre-grad-groups 3,4 --seed 2
+runs/v6_attr_nopre/b3_routemiddle_s3|code_v13|--model b3 --genre-grad-groups 3,4 --seed 3
+runs/v6_attr_nopre/b3_routemiddle_s4|code_v13|--model b3 --genre-grad-groups 3,4 --seed 4
+runs/v6_attr_nopre/b3_routetop_s0|code_v13|--model b3 --genre-grad-groups 5,6,norm --seed 0
+runs/v6_attr_nopre/b3_routetop_s1|code_v13|--model b3 --genre-grad-groups 5,6,norm --seed 1
+runs/v6_attr_nopre/b3_routetop_s2|code_v13|--model b3 --genre-grad-groups 5,6,norm --seed 2
+runs/v6_attr_nopre/b3_routetop_s3|code_v13|--model b3 --genre-grad-groups 5,6,norm --seed 3
+runs/v6_attr_nopre/b3_routetop_s4|code_v13|--model b3 --genre-grad-groups 5,6,norm --seed 4
+runs/v6_attr_nopre/b1_inst_noduration_s0|code_v13|--model b1_inst --drop-input duration --seed 0
+runs/v6_attr_nopre/b1_inst_noduration_s1|code_v13|--model b1_inst --drop-input duration --seed 1
+runs/v6_attr_nopre/b1_inst_noduration_s2|code_v13|--model b1_inst --drop-input duration --seed 2
+runs/v6_attr_nopre/b1_inst_noduration_s3|code_v13|--model b1_inst --drop-input duration --seed 3
+runs/v6_attr_nopre/b1_inst_noduration_s4|code_v13|--model b1_inst --drop-input duration --seed 4
+runs/v6_attr_nopre/b3_noduration_s0|code_v13|--model b3 --drop-input duration --seed 0
+runs/v6_attr_nopre/b3_noduration_s1|code_v13|--model b3 --drop-input duration --seed 1
+runs/v6_attr_nopre/b3_noduration_s2|code_v13|--model b3 --drop-input duration --seed 2
+runs/v6_attr_nopre/b3_noduration_s3|code_v13|--model b3 --drop-input duration --seed 3
+runs/v6_attr_nopre/b3_noduration_s4|code_v13|--model b3 --drop-input duration --seed 4
+runs/v6_attr_nopre/b1_inst_noregister_s0|code_v13|--model b1_inst --drop-input register --seed 0
+runs/v6_attr_nopre/b1_inst_noregister_s1|code_v13|--model b1_inst --drop-input register --seed 1
+runs/v6_attr_nopre/b1_inst_noregister_s2|code_v13|--model b1_inst --drop-input register --seed 2
+runs/v6_attr_nopre/b1_inst_noregister_s3|code_v13|--model b1_inst --drop-input register --seed 3
+runs/v6_attr_nopre/b1_inst_noregister_s4|code_v13|--model b1_inst --drop-input register --seed 4
+runs/v6_attr_nopre/b3_noregister_s0|code_v13|--model b3 --drop-input register --seed 0
+runs/v6_attr_nopre/b3_noregister_s1|code_v13|--model b3 --drop-input register --seed 1
+runs/v6_attr_nopre/b3_noregister_s2|code_v13|--model b3 --drop-input register --seed 2
+runs/v6_attr_nopre/b3_noregister_s3|code_v13|--model b3 --drop-input register --seed 3
+runs/v6_attr_nopre/b3_noregister_s4|code_v13|--model b3 --drop-input register --seed 4

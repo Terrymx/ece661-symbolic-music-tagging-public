@@ -1,0 +1,147 @@
+12-10 13:52:26 TRIALS ENDED: 9h passed=1, 9b/9c passed=1; 108 runs queued
+12-10 13:52:26 108 runs listed in runs/v17_attr9h.list; shared GPUs, limit 8500 MiB per run
+12-10 13:52:26 start runs/v17_attr9h/f2/b3_sepopt_s0 on gpu 0
+12-10 13:53:11 start runs/v17_attr9h/f2/b3_shufgenre_s0 on gpu 1
+12-10 13:53:56 start runs/v17_attr9h/f2/b1_inst_enc06_s0 on gpu 2
+12-10 13:54:41 start runs/v17_attr9h/f3/b3_sepopt_s0 on gpu 3
+12-10 13:55:26 start runs/v17_attr9h/f3/b3_shufgenre_s0 on gpu 4
+12-10 13:56:11 start runs/v17_attr9h/f3/b1_inst_enc06_s0 on gpu 5
+12-10 13:56:56 start runs/v17_attr9h/f4/b3_sepopt_s0 on gpu 6
+12-10 13:57:41 start runs/v17_attr9h/f4/b3_shufgenre_s0 on gpu 7
+12-10 14:40:56 end   runs/v17_attr9h/f2/b1_inst_enc06_s0 (exit 0)
+12-10 14:41:07 end   runs/v17_attr9h/f2/b3_shufgenre_s0 (exit 0)
+12-10 14:41:16 start runs/v17_attr9h/f4/b1_inst_enc06_s0 on gpu 2
+12-10 14:41:28 start runs/v17_attr9h/f5/b3_sepopt_s0 on gpu 1
+12-10 14:43:34 end   runs/v17_attr9h/f3/b1_inst_enc06_s0 (exit 0)
+12-10 14:43:42 end   runs/v17_attr9h/f3/b3_shufgenre_s0 (exit 0)
+12-10 14:43:54 start runs/v17_attr9h/f5/b3_shufgenre_s0 on gpu 5
+12-10 14:44:02 start runs/v17_attr9h/f5/b1_inst_enc06_s0 on gpu 4
+12-10 14:46:04 end   runs/v17_attr9h/f4/b3_shufgenre_s0 (exit 0)
+12-10 14:46:24 start runs/v17_attr9h/f6/b3_sepopt_s0 on gpu 7
+12-10 15:09:42 end   runs/v17_attr9h/f2/b3_sepopt_s0 (exit 0)
+12-10 15:10:02 start runs/v17_attr9h/f6/b3_shufgenre_s0 on gpu 0
+12-10 15:12:34 end   runs/v17_attr9h/f3/b3_sepopt_s0 (exit 0)
+12-10 15:12:54 end   runs/v17_attr9h/f4/b3_sepopt_s0 (exit 0)
+12-10 15:12:54 start runs/v17_attr9h/f6/b1_inst_enc06_s0 on gpu 3
+12-10 15:13:14 start runs/v17_attr9h/f7/b3_sepopt_s0 on gpu 6
+12-10 15:28:24 end   runs/v17_attr9h/f4/b1_inst_enc06_s0 (exit 0)
+12-10 15:28:44 start runs/v17_attr9h/f7/b3_shufgenre_s0 on gpu 2
+12-10 15:31:09 end   runs/v17_attr9h/f5/b1_inst_enc06_s0 (exit 0)
+12-10 15:31:30 start runs/v17_attr9h/f7/b1_inst_enc06_s0 on gpu 4
+12-10 15:32:16 end   runs/v17_attr9h/f5/b3_shufgenre_s0 (exit 0)
+12-10 15:32:36 start runs/v17_attr9h/f2/b3_sepopt_s1 on gpu 5
+12-10 15:58:19 end   runs/v17_attr9h/f5/b3_sepopt_s0 (exit 0)
+12-10 15:58:40 start runs/v17_attr9h/f2/b3_shufgenre_s1 on gpu 1
+12-10 15:58:43 end   runs/v17_attr9h/f6/b3_shufgenre_s0 (exit 0)
+12-10 15:59:03 start runs/v17_attr9h/f2/b1_inst_enc06_s1 on gpu 0
+12-10 16:00:41 end   runs/v17_attr9h/f6/b1_inst_enc06_s0 (exit 0)
+12-10 16:01:01 start runs/v17_attr9h/f3/b3_sepopt_s1 on gpu 3
+12-10 16:04:08 end   runs/v17_attr9h/f6/b3_sepopt_s0 (exit 0)
+12-10 16:04:28 start runs/v17_attr9h/f3/b3_shufgenre_s1 on gpu 7
+12-10 16:17:15 end   runs/v17_attr9h/f7/b3_shufgenre_s0 (exit 0)
+12-10 16:17:36 start runs/v17_attr9h/f3/b1_inst_enc06_s1 on gpu 2
+12-10 16:18:42 end   runs/v17_attr9h/f7/b1_inst_enc06_s0 (exit 0)
+12-10 16:19:02 start runs/v17_attr9h/f4/b3_sepopt_s1 on gpu 4
+12-10 16:30:02 end   runs/v17_attr9h/f7/b3_sepopt_s0 (exit 0)
+12-10 16:30:22 start runs/v17_attr9h/f4/b3_shufgenre_s1 on gpu 6
+12-10 16:46:09 end   runs/v17_attr9h/f2/b1_inst_enc06_s1 (exit 0)
+12-10 16:46:29 start runs/v17_attr9h/f4/b1_inst_enc06_s1 on gpu 0
+12-10 16:46:39 end   runs/v17_attr9h/f2/b3_shufgenre_s1 (exit 0)
+12-10 16:46:59 start runs/v17_attr9h/f5/b3_sepopt_s1 on gpu 1
+12-10 16:50:05 end   runs/v17_attr9h/f2/b3_sepopt_s1 (exit 0)
+12-10 16:50:26 start runs/v17_attr9h/f5/b3_shufgenre_s1 on gpu 5
+12-10 16:52:41 end   runs/v17_attr9h/f3/b3_shufgenre_s1 (exit 0)
+12-10 16:53:02 start runs/v17_attr9h/f5/b1_inst_enc06_s1 on gpu 7
+12-10 17:04:53 end   runs/v17_attr9h/f3/b1_inst_enc06_s1 (exit 0)
+12-10 17:05:13 start runs/v17_attr9h/f6/b3_sepopt_s1 on gpu 2
+12-10 17:18:25 end   runs/v17_attr9h/f3/b3_sepopt_s1 (exit 0)
+12-10 17:18:45 start runs/v17_attr9h/f6/b3_shufgenre_s1 on gpu 3
+12-10 17:19:31 end   runs/v17_attr9h/f4/b3_shufgenre_s1 (exit 0)
+12-10 17:19:51 start runs/v17_attr9h/f6/b1_inst_enc06_s1 on gpu 6
+12-10 17:34:06 end   runs/v17_attr9h/f4/b1_inst_enc06_s1 (exit 0)
+12-10 17:34:27 start runs/v17_attr9h/f7/b3_sepopt_s1 on gpu 0
+12-10 17:35:22 end   runs/v17_attr9h/f4/b3_sepopt_s1 (exit 0)
+12-10 17:35:43 start runs/v17_attr9h/f7/b3_shufgenre_s1 on gpu 4
+12-10 17:39:15 end   runs/v17_attr9h/f5/b3_shufgenre_s1 (exit 0)
+12-10 17:39:35 start runs/v17_attr9h/f7/b1_inst_enc06_s1 on gpu 5
+12-10 17:40:20 end   runs/v17_attr9h/f5/b1_inst_enc06_s1 (exit 0)
+12-10 17:40:40 start runs/v16_attr9/f2/b3_auxpart_s0 on gpu 7
+12-10 18:04:33 end   runs/v17_attr9h/f5/b3_sepopt_s1 (exit 0)
+12-10 18:04:54 start runs/v16_attr9/f3/b3_auxpart_s0 on gpu 1
+12-10 18:07:52 end   runs/v17_attr9h/f6/b3_shufgenre_s1 (exit 0)
+12-10 18:08:00 end   runs/v17_attr9h/f6/b1_inst_enc06_s1 (exit 0)
+12-10 18:08:12 start runs/v16_attr9/f4/b3_auxpart_s0 on gpu 3
+12-10 18:08:20 start runs/v16_attr9/f5/b3_auxpart_s0 on gpu 6
+12-10 18:23:05 end   runs/v17_attr9h/f6/b3_sepopt_s1 (exit 0)
+12-10 18:23:25 start runs/v16_attr9/f6/b3_auxpart_s0 on gpu 2
+12-10 18:24:17 end   runs/v17_attr9h/f7/b3_shufgenre_s1 (exit 0)
+12-10 18:24:38 start runs/v16_attr9/f7/b3_auxpart_s0 on gpu 4
+12-10 18:27:07 end   runs/v17_attr9h/f7/b1_inst_enc06_s1 (exit 0)
+12-10 18:27:28 start runs/v16_attr9/f2/b3_auxscore_s0 on gpu 5
+12-10 18:31:57 end   runs/v16_attr9/f2/b3_auxpart_s0 (exit 0)
+12-10 18:32:17 start runs/v16_attr9/f3/b3_auxscore_s0 on gpu 7
+12-10 18:52:05 end   runs/v17_attr9h/f7/b3_sepopt_s1 (exit 0)
+12-10 18:52:25 start runs/v16_attr9/f4/b3_auxscore_s0 on gpu 0
+12-10 18:56:18 end   runs/v16_attr9/f3/b3_auxpart_s0 (exit 0)
+12-10 18:56:38 start runs/v16_attr9/f5/b3_auxscore_s0 on gpu 1
+12-10 18:59:42 end   runs/v16_attr9/f5/b3_auxpart_s0 (exit 0)
+12-10 19:00:02 start runs/v16_attr9/f6/b3_auxscore_s0 on gpu 6
+12-10 19:00:04 end   runs/v16_attr9/f4/b3_auxpart_s0 (exit 0)
+12-10 19:00:24 start runs/v16_attr9/f7/b3_auxscore_s0 on gpu 3
+12-10 19:15:19 end   runs/v16_attr9/f6/b3_auxpart_s0 (exit 0)
+12-10 19:15:40 start runs/v16_attr9/f2/b1_inst_auxpart_s0 on gpu 2
+12-10 19:15:48 end   runs/v16_attr9/f7/b3_auxpart_s0 (exit 0)
+12-10 19:16:08 start runs/v16_attr9/f3/b1_inst_auxpart_s0 on gpu 4
+12-10 19:18:54 end   runs/v16_attr9/f2/b3_auxscore_s0 (exit 0)
+12-10 19:19:15 start runs/v16_attr9/f4/b1_inst_auxpart_s0 on gpu 5
+12-10 19:24:13 end   runs/v16_attr9/f3/b3_auxscore_s0 (exit 0)
+12-10 19:24:33 start runs/v16_attr9/f5/b1_inst_auxpart_s0 on gpu 7
+12-10 19:43:53 end   runs/v16_attr9/f4/b3_auxscore_s0 (exit 0)
+12-10 19:44:13 start runs/v16_attr9/f6/b1_inst_auxpart_s0 on gpu 0
+12-10 19:47:43 end   runs/v16_attr9/f5/b3_auxscore_s0 (exit 0)
+12-10 19:48:03 start runs/v16_attr9/f7/b1_inst_auxpart_s0 on gpu 1
+12-10 19:51:41 end   runs/v16_attr9/f6/b3_auxscore_s0 (exit 0)
+12-10 19:51:57 end   runs/v16_attr9/f7/b3_auxscore_s0 (exit 0)
+12-10 19:52:02 start runs/v16_attr9/f2/b3_auxpart_s1 on gpu 6
+12-10 19:52:18 start runs/v16_attr9/f3/b3_auxpart_s1 on gpu 3
+12-10 20:05:13 end   runs/v16_attr9/f2/b1_inst_auxpart_s0 (exit 0)
+12-10 20:05:23 end   runs/v16_attr9/f3/b1_inst_auxpart_s0 (exit 0)
+12-10 20:05:33 start runs/v16_attr9/f4/b3_auxpart_s1 on gpu 2
+12-10 20:05:44 start runs/v16_attr9/f5/b3_auxpart_s1 on gpu 4
+12-10 20:08:20 end   runs/v16_attr9/f4/b1_inst_auxpart_s0 (exit 0)
+12-10 20:08:41 start runs/v16_attr9/f6/b3_auxpart_s1 on gpu 5
+12-10 20:14:24 end   runs/v16_attr9/f5/b1_inst_auxpart_s0 (exit 0)
+12-10 20:14:44 start runs/v16_attr9/f7/b3_auxpart_s1 on gpu 7
+12-10 20:33:02 end   runs/v16_attr9/f6/b1_inst_auxpart_s0 (exit 0)
+12-10 20:33:22 start runs/v16_attr9/f2/b3_auxscore_s1 on gpu 0
+12-10 20:37:57 end   runs/v16_attr9/f7/b1_inst_auxpart_s0 (exit 0)
+12-10 20:38:18 start runs/v16_attr9/f3/b3_auxscore_s1 on gpu 1
+12-10 20:43:24 end   runs/v16_attr9/f2/b3_auxpart_s1 (exit 0)
+12-10 20:43:45 start runs/v16_attr9/f4/b3_auxscore_s1 on gpu 6
+12-10 20:43:51 end   runs/v16_attr9/f3/b3_auxpart_s1 (exit 0)
+12-10 20:44:11 start runs/v16_attr9/f5/b3_auxscore_s1 on gpu 3
+12-10 20:56:23 end   runs/v16_attr9/f5/b3_auxpart_s1 (exit 0)
+12-10 20:56:43 start runs/v16_attr9/f6/b3_auxscore_s1 on gpu 4
+12-10 20:56:51 end   runs/v16_attr9/f4/b3_auxpart_s1 (exit 0)
+12-10 20:57:11 start runs/v16_attr9/f7/b3_auxscore_s1 on gpu 2
+12-10 20:59:47 end   runs/v16_attr9/f6/b3_auxpart_s1 (exit 0)
+12-10 21:00:08 start runs/v16_attr9/f2/b1_inst_auxpart_s1 on gpu 5
+12-10 21:05:40 end   runs/v16_attr9/f7/b3_auxpart_s1 (exit 0)
+12-10 21:06:01 start runs/v16_attr9/f3/b1_inst_auxpart_s1 on gpu 7
+12-10 21:23:35 end   runs/v16_attr9/f2/b3_auxscore_s1 (exit 0)
+12-10 21:23:56 start runs/v16_attr9/f4/b1_inst_auxpart_s1 on gpu 0
+12-10 21:29:29 end   runs/v16_attr9/f3/b3_auxscore_s1 (exit 0)
+12-10 21:29:50 start runs/v16_attr9/f5/b1_inst_auxpart_s1 on gpu 1
+12-10 21:35:27 end   runs/v16_attr9/f5/b3_auxscore_s1 (exit 0)
+12-10 21:35:40 end   runs/v16_attr9/f4/b3_auxscore_s1 (exit 0)
+12-10 21:35:48 start runs/v16_attr9/f6/b1_inst_auxpart_s1 on gpu 3
+12-10 21:36:01 start runs/v16_attr9/f7/b1_inst_auxpart_s1 on gpu 6
+12-10 21:47:40 end   runs/v16_attr9/f6/b3_auxscore_s1 (exit 0)
+12-10 21:48:24 end   runs/v16_attr9/f7/b3_auxscore_s1 (exit 0)
+12-10 21:49:39 end   runs/v16_attr9/f2/b1_inst_auxpart_s1 (exit 0)
+12-10 21:55:44 end   runs/v16_attr9/f3/b1_inst_auxpart_s1 (exit 0)
+12-10 22:13:33 end   runs/v16_attr9/f4/b1_inst_auxpart_s1 (exit 0)
+12-10 22:19:12 end   runs/v16_attr9/f5/b1_inst_auxpart_s1 (exit 0)
+12-10 22:25:33 end   runs/v16_attr9/f6/b1_inst_auxpart_s1 (exit 0)
+12-10 22:25:48 end   runs/v16_attr9/f7/b1_inst_auxpart_s1 (exit 0)
+12-10 22:26:09 QUEUE FINISHED

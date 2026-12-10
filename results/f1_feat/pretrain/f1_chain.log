@@ -1,0 +1,11 @@
+12-07 07:44:09 free cards: 2 4 5 7; checks on card 2
+12-07 07:44:18 cuda ok: batch (128, 1024, 5)  peak memory 9161 MiB  step 0.34s  mlm 2.535 con 3.222 hit 0.508
+12-07 07:44:18 pretraining: con on card 2, ctl on card 4
+12-07 07:44:28 gate (a) runs/f1_pretrain_con.log: epoch 0 val loss 1.2537
+12-07 07:44:28 gate (a) runs/f1_pretrain_ctl.log: epoch 0 val loss 1.2537
+12-07 08:18:15 pretraining ended: con exit 0, ctl exit 0
+12-07 08:18:15 gate (b): other excerpt nearest in 0.9497500014305115 of the held-out cases (con, last epoch)
+12-07 08:18:15 queue: code_feat1/feat_runs.txt
+12-07 11:47:28 queue ended: 60 runs, 0 with a non-zero exit
+12-07 11:53:29 12-07 11:53:29 FEAT ROUND ANALYSED: 9 outputs
+12-07 11:53:29 CHAIN FINISHED

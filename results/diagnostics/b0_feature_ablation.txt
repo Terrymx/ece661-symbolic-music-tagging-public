@@ -1,0 +1,8 @@
+B0 instrument macro-AP on VALIDATION, all 68 features: 0.752
+  without velocity                   ( 2 features): 0.741  (-0.012)
+  without tempo/time-sig/key         ( 9 features): 0.732  (-0.021)
+  without per-track stats            (13 features): 0.726  (-0.026)
+  without n_tracks                   ( 1 features): 0.751  (-0.001)
+  without length (notes, quarters)   ( 3 features): 0.748  (-0.004)
+  without velocity AND tempo/time-sig/key (= what the Transformer input lacks): 0.709  (-0.043)
+  per-tag drop for that variant: {'piano': -0.004, 'ensemble_voice': -0.095, 'pipe': -0.071, 'brass': -0.034, 'reed': -0.056, 'strings': -0.016, 'drums': 0.003, 'synth_pad': -0.065, 'guitar': -0.019, 'bass': -0.001, 'organ': -0.154, 'chromatic_perc': -0.007}

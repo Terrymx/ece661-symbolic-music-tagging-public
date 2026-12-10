@@ -1,0 +1,54 @@
+fold 2: train 39637, validation 5106, test 5107 scores
+b1_inst seed=0 params=2.64M train=39637 labelled={'inst': 39637} distinct={'inst': 39637} steps/epoch=620 globals=True eval_windows=4
+Traceback (most recent call last):
+  File "/path/to/project/code_v18/train_neural.py", line 952, in <module>
+    main()
+  File "/path/to/project/code_v18/train_neural.py", line 870, in main
+    out = model(x, pad, g)
+          ^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/project/code_v18/train_neural.py", line 259, in forward
+    h, pad = self.encode(x, pad, g)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/project/code_v18/train_neural.py", line 237, in encode
+    return self.norm(self.enc(h, src_key_padding_mask=pad)), pad
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/transformer.py", line 511, in forward
+    output = mod(
+             ^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/transformer.py", line 897, in forward
+    x = x + self._sa_block(
+            ^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/transformer.py", line 918, in _sa_block
+    x = self.self_attn(
+        ^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/modules/activation.py", line 1368, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/nn/functional.py", line 6278, in multi_head_attention_forward
+    attn_output = scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.00 GiB. GPU 0 has a total capacity of 23.57 GiB of which 389.19 MiB is free. Process 3794528 has 8.80 GiB memory in use. Including non-PyTorch memory, this process has 14.37 GiB memory in use. Of the allocated memory 13.83 GiB is allocated by PyTorch, and 232.71 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

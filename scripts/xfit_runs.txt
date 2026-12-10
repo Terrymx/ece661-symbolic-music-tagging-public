@@ -1,0 +1,105 @@
+# Seventh round for the report (run_queue.sh list): the comparisons of the main table on folds that no
+# model had been evaluated on. No pretraining, recipe of the main table (learning rate 3e-4, 20 epochs).
+# The question, the design, the predictions and the decision rules were written down before any of
+# these runs existed and before train_neural.py had --fold (PROJECT_LOG.md, entry of 12-07 00:57; the
+# README reports them with the results). In short:
+#   --fold R  fold R is the test set, fold R + 1 the validation set (train_neural.fold_ids: fold 0 and
+#             fold 1 are the test and validation sets of the stored split, folds 2-7 are cut from its
+#             training set by work group, the very large work group stays in every training set).
+#   Rotations 2-7 are the confirmatory ones (66 runs, listed first); rotation 1 (11 runs, last) tests on
+#   the validation set of the stored split and only enters the estimate over all eight folds, with
+#   rotation 0 = the stored split, whose runs exist (v2_sweep_main, v4_sweep_nopre, v8_dose_nopre,
+#   v2_sweep_labeleff).
+#   Per rotation: b1_genre, b1_inst, b3, b4 with seeds 0 and 1; b3 with the genre gradient x 0.3 on the
+#   encoder, and the pair b1_genre / b3 with 3% of the genre labels, seed 0.
+# Primary test: b3 - b1_genre, genre macro-AP of the top 5 genres, paired t-test over the six folds.
+# The list is in the order of priority: the queue takes the runs from the top.
+
+# the pair of the primary test and the instrument model, seed 0
+runs/v12_xfit/f2/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 2
+runs/v12_xfit/f2/b3_s0|code_v18|--model b3 --seed 0 --fold 2
+runs/v12_xfit/f2/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 2
+runs/v12_xfit/f3/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 3
+runs/v12_xfit/f3/b3_s0|code_v18|--model b3 --seed 0 --fold 3
+runs/v12_xfit/f3/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 3
+runs/v12_xfit/f4/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 4
+runs/v12_xfit/f4/b3_s0|code_v18|--model b3 --seed 0 --fold 4
+runs/v12_xfit/f4/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 4
+runs/v12_xfit/f5/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 5
+runs/v12_xfit/f5/b3_s0|code_v18|--model b3 --seed 0 --fold 5
+runs/v12_xfit/f5/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 5
+runs/v12_xfit/f6/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 6
+runs/v12_xfit/f6/b3_s0|code_v18|--model b3 --seed 0 --fold 6
+runs/v12_xfit/f6/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 6
+runs/v12_xfit/f7/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 7
+runs/v12_xfit/f7/b3_s0|code_v18|--model b3 --seed 0 --fold 7
+runs/v12_xfit/f7/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 7
+
+# the same, seed 1
+runs/v12_xfit/f2/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 2
+runs/v12_xfit/f2/b3_s1|code_v18|--model b3 --seed 1 --fold 2
+runs/v12_xfit/f2/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 2
+runs/v12_xfit/f3/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 3
+runs/v12_xfit/f3/b3_s1|code_v18|--model b3 --seed 1 --fold 3
+runs/v12_xfit/f3/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 3
+runs/v12_xfit/f4/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 4
+runs/v12_xfit/f4/b3_s1|code_v18|--model b3 --seed 1 --fold 4
+runs/v12_xfit/f4/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 4
+runs/v12_xfit/f5/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 5
+runs/v12_xfit/f5/b3_s1|code_v18|--model b3 --seed 1 --fold 5
+runs/v12_xfit/f5/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 5
+runs/v12_xfit/f6/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 6
+runs/v12_xfit/f6/b3_s1|code_v18|--model b3 --seed 1 --fold 6
+runs/v12_xfit/f6/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 6
+runs/v12_xfit/f7/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 7
+runs/v12_xfit/f7/b3_s1|code_v18|--model b3 --seed 1 --fold 7
+runs/v12_xfit/f7/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 7
+
+# b4 and b3 with the genre gradient x 0.3, seed 0
+runs/v12_xfit/f2/b4_s0|code_v18|--model b4 --seed 0 --fold 2
+runs/v12_xfit/f2/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 2
+runs/v12_xfit/f3/b4_s0|code_v18|--model b4 --seed 0 --fold 3
+runs/v12_xfit/f3/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 3
+runs/v12_xfit/f4/b4_s0|code_v18|--model b4 --seed 0 --fold 4
+runs/v12_xfit/f4/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 4
+runs/v12_xfit/f5/b4_s0|code_v18|--model b4 --seed 0 --fold 5
+runs/v12_xfit/f5/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 5
+runs/v12_xfit/f6/b4_s0|code_v18|--model b4 --seed 0 --fold 6
+runs/v12_xfit/f6/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 6
+runs/v12_xfit/f7/b4_s0|code_v18|--model b4 --seed 0 --fold 7
+runs/v12_xfit/f7/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 7
+
+# 3% of the genre labels, seed 0
+runs/v12_xfit/f2/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 2
+runs/v12_xfit/f2/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 2
+runs/v12_xfit/f3/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 3
+runs/v12_xfit/f3/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 3
+runs/v12_xfit/f4/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 4
+runs/v12_xfit/f4/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 4
+runs/v12_xfit/f5/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 5
+runs/v12_xfit/f5/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 5
+runs/v12_xfit/f6/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 6
+runs/v12_xfit/f6/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 6
+runs/v12_xfit/f7/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 7
+runs/v12_xfit/f7/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 7
+
+# b4, seed 1
+runs/v12_xfit/f2/b4_s1|code_v18|--model b4 --seed 1 --fold 2
+runs/v12_xfit/f3/b4_s1|code_v18|--model b4 --seed 1 --fold 3
+runs/v12_xfit/f4/b4_s1|code_v18|--model b4 --seed 1 --fold 4
+runs/v12_xfit/f5/b4_s1|code_v18|--model b4 --seed 1 --fold 5
+runs/v12_xfit/f6/b4_s1|code_v18|--model b4 --seed 1 --fold 6
+runs/v12_xfit/f7/b4_s1|code_v18|--model b4 --seed 1 --fold 7
+
+# rotation 1 (not confirmatory)
+runs/v12_xfit/f1/b1_genre_s0|code_v18|--model b1_genre --seed 0 --fold 1
+runs/v12_xfit/f1/b3_s0|code_v18|--model b3 --seed 0 --fold 1
+runs/v12_xfit/f1/b1_inst_s0|code_v18|--model b1_inst --seed 0 --fold 1
+runs/v12_xfit/f1/b4_s0|code_v18|--model b4 --seed 0 --fold 1
+runs/v12_xfit/f1/b1_genre_s1|code_v18|--model b1_genre --seed 1 --fold 1
+runs/v12_xfit/f1/b3_s1|code_v18|--model b3 --seed 1 --fold 1
+runs/v12_xfit/f1/b1_inst_s1|code_v18|--model b1_inst --seed 1 --fold 1
+runs/v12_xfit/f1/b4_s1|code_v18|--model b4 --seed 1 --fold 1
+runs/v12_xfit/f1/b3_gs03_s0|code_v18|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --fold 1
+runs/v12_xfit/f1/b1_genre_g0.03_s0|code_v18|--model b1_genre --genre-frac 0.03 --seed 0 --fold 1
+runs/v12_xfit/f1/b3_g0.03_s0|code_v18|--model b3 --genre-frac 0.03 --seed 0 --fold 1

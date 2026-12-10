@@ -1,0 +1,122 @@
+12-07 00:52:17 60 runs listed in code_v17/seq_runs.txt
+12-07 00:52:17 start runs/v11_seq_nopre/i2g_s0 on gpu 2
+12-07 00:53:02 start runs/v11_seq_nopre/g2i_s0 on gpu 4
+12-07 00:53:47 start runs/v11_seq_nopre/g2g_s0 on gpu 5
+12-07 00:54:32 start runs/v11_seq_nopre/i2i_s0 on gpu 7
+12-07 01:05:31 end   runs/v11_seq_nopre/i2g_s0 (exit 0)
+12-07 01:05:51 start runs/v11_seq_nopre/i2gfz_s0 on gpu 2
+12-07 01:06:48 end   runs/v11_seq_nopre/g2g_s0 (exit 0)
+12-07 01:07:08 start runs/v11_seq_nopre/g2ifz_s0 on gpu 5
+12-07 01:11:09 end   runs/v11_seq_nopre/i2gfz_s0 (exit 0)
+12-07 01:11:29 start runs/v11_seq_pre/i2g_s0 on gpu 2
+12-07 01:14:20 end   runs/v11_seq_nopre/g2i_s0 (exit 0)
+12-07 01:14:41 start runs/v11_seq_pre/g2i_s0 on gpu 4
+12-07 01:15:18 end   runs/v11_seq_nopre/g2ifz_s0 (exit 0)
+12-07 01:15:38 start runs/v11_seq_pre/g2g_s0 on gpu 5
+12-07 01:15:58 end   runs/v11_seq_nopre/i2i_s0 (exit 0)
+12-07 01:16:18 start runs/v11_seq_pre/i2i_s0 on gpu 7
+12-07 01:25:10 end   runs/v11_seq_pre/i2g_s0 (exit 0)
+12-07 01:25:30 start runs/v11_seq_pre/i2gfz_s0 on gpu 2
+12-07 01:28:38 end   runs/v11_seq_pre/g2g_s0 (exit 0)
+12-07 01:28:58 start runs/v11_seq_pre/g2ifz_s0 on gpu 5
+12-07 01:31:23 end   runs/v11_seq_pre/i2gfz_s0 (exit 0)
+12-07 01:31:43 start runs/v11_seq_nopre/i2g_s1 on gpu 2
+12-07 01:36:00 end   runs/v11_seq_pre/g2i_s0 (exit 0)
+12-07 01:36:21 start runs/v11_seq_nopre/g2i_s1 on gpu 4
+12-07 01:36:55 end   runs/v11_seq_pre/g2ifz_s0 (exit 0)
+12-07 01:37:15 start runs/v11_seq_nopre/g2g_s1 on gpu 5
+12-07 01:37:17 end   runs/v11_seq_pre/i2i_s0 (exit 0)
+12-07 01:37:37 start runs/v11_seq_nopre/i2i_s1 on gpu 7
+12-07 01:44:49 end   runs/v11_seq_nopre/i2g_s1 (exit 0)
+12-07 01:45:09 start runs/v11_seq_nopre/i2gfz_s1 on gpu 2
+12-07 01:50:27 end   runs/v11_seq_nopre/g2g_s1 (exit 0)
+12-07 01:50:47 start runs/v11_seq_nopre/g2ifz_s1 on gpu 5
+12-07 01:50:55 end   runs/v11_seq_nopre/i2gfz_s1 (exit 0)
+12-07 01:51:15 start runs/v11_seq_pre/i2g_s1 on gpu 2
+12-07 01:57:49 end   runs/v11_seq_nopre/g2i_s1 (exit 0)
+12-07 01:58:09 start runs/v11_seq_pre/g2i_s1 on gpu 4
+12-07 01:58:34 end   runs/v11_seq_nopre/i2i_s1 (exit 0)
+12-07 01:58:37 end   runs/v11_seq_nopre/g2ifz_s1 (exit 0)
+12-07 01:58:54 start runs/v11_seq_pre/g2g_s1 on gpu 7
+12-07 01:58:57 start runs/v11_seq_pre/i2i_s1 on gpu 5
+12-07 02:04:28 end   runs/v11_seq_pre/i2g_s1 (exit 0)
+12-07 02:04:48 start runs/v11_seq_pre/i2gfz_s1 on gpu 2
+12-07 02:10:44 end   runs/v11_seq_pre/i2gfz_s1 (exit 0)
+12-07 02:11:04 start runs/v11_seq_pre/g2ifz_s1 on gpu 2
+12-07 02:12:04 end   runs/v11_seq_pre/g2g_s1 (exit 0)
+12-07 02:12:24 start runs/v11_seq_nopre/i2g_s2 on gpu 7
+12-07 02:19:10 end   runs/v11_seq_pre/g2ifz_s1 (exit 0)
+12-07 02:19:17 end   runs/v11_seq_pre/g2i_s1 (exit 0)
+12-07 02:19:30 start runs/v11_seq_nopre/g2i_s2 on gpu 2
+12-07 02:19:37 start runs/v11_seq_nopre/g2g_s2 on gpu 4
+12-07 02:19:49 end   runs/v11_seq_pre/i2i_s1 (exit 0)
+12-07 02:20:10 start runs/v11_seq_nopre/i2i_s2 on gpu 5
+12-07 02:25:46 end   runs/v11_seq_nopre/i2g_s2 (exit 0)
+12-07 02:26:07 start runs/v11_seq_nopre/i2gfz_s2 on gpu 7
+12-07 02:31:19 end   runs/v11_seq_nopre/i2gfz_s2 (exit 0)
+12-07 02:31:39 start runs/v11_seq_nopre/g2ifz_s2 on gpu 7
+12-07 02:32:38 end   runs/v11_seq_nopre/g2g_s2 (exit 0)
+12-07 02:32:59 start runs/v11_seq_pre/i2g_s2 on gpu 4
+12-07 02:39:35 end   runs/v11_seq_nopre/g2ifz_s2 (exit 0)
+12-07 02:39:55 start runs/v11_seq_pre/g2i_s2 on gpu 7
+12-07 02:40:51 end   runs/v11_seq_nopre/g2i_s2 (exit 0)
+12-07 02:41:12 start runs/v11_seq_pre/g2g_s2 on gpu 2
+12-07 02:41:16 end   runs/v11_seq_nopre/i2i_s2 (exit 0)
+12-07 02:41:36 start runs/v11_seq_pre/i2i_s2 on gpu 5
+12-07 02:46:18 end   runs/v11_seq_pre/i2g_s2 (exit 0)
+12-07 02:46:38 start runs/v11_seq_pre/i2gfz_s2 on gpu 4
+12-07 02:52:23 end   runs/v11_seq_pre/i2gfz_s2 (exit 0)
+12-07 02:52:44 start runs/v11_seq_pre/g2ifz_s2 on gpu 4
+12-07 02:54:10 end   runs/v11_seq_pre/g2g_s2 (exit 0)
+12-07 02:54:30 start runs/v11_seq_nopre/i2g_s3 on gpu 2
+12-07 03:00:45 end   runs/v11_seq_pre/g2ifz_s2 (exit 0)
+12-07 03:01:06 start runs/v11_seq_nopre/g2i_s3 on gpu 4
+12-07 03:01:13 end   runs/v11_seq_pre/g2i_s2 (exit 0)
+12-07 03:01:33 start runs/v11_seq_nopre/g2g_s3 on gpu 7
+12-07 03:02:33 end   runs/v11_seq_pre/i2i_s2 (exit 0)
+12-07 03:02:53 start runs/v11_seq_nopre/i2i_s3 on gpu 5
+12-07 03:07:39 end   runs/v11_seq_nopre/i2g_s3 (exit 0)
+12-07 03:08:00 start runs/v11_seq_nopre/i2gfz_s3 on gpu 2
+12-07 03:13:38 end   runs/v11_seq_nopre/i2gfz_s3 (exit 0)
+12-07 03:13:59 start runs/v11_seq_nopre/g2ifz_s3 on gpu 2
+12-07 03:14:43 end   runs/v11_seq_nopre/g2g_s3 (exit 0)
+12-07 03:15:04 start runs/v11_seq_pre/i2g_s3 on gpu 7
+12-07 03:22:08 end   runs/v11_seq_nopre/g2ifz_s3 (exit 0)
+12-07 03:22:21 end   runs/v11_seq_nopre/g2i_s3 (exit 0)
+12-07 03:22:29 start runs/v11_seq_pre/g2i_s3 on gpu 2
+12-07 03:22:41 start runs/v11_seq_pre/g2g_s3 on gpu 4
+12-07 03:24:01 end   runs/v11_seq_nopre/i2i_s3 (exit 0)
+12-07 03:24:21 start runs/v11_seq_pre/i2i_s3 on gpu 5
+12-07 03:28:29 end   runs/v11_seq_pre/i2g_s3 (exit 0)
+12-07 03:28:50 start runs/v11_seq_pre/i2gfz_s3 on gpu 7
+12-07 03:34:48 end   runs/v11_seq_pre/i2gfz_s3 (exit 0)
+12-07 03:35:09 start runs/v11_seq_pre/g2ifz_s3 on gpu 7
+12-07 03:35:39 end   runs/v11_seq_pre/g2g_s3 (exit 0)
+12-07 03:36:00 start runs/v11_seq_nopre/i2g_s4 on gpu 4
+12-07 03:43:14 end   runs/v11_seq_pre/g2ifz_s3 (exit 0)
+12-07 03:43:35 start runs/v11_seq_nopre/g2i_s4 on gpu 7
+12-07 03:43:51 end   runs/v11_seq_pre/g2i_s3 (exit 0)
+12-07 03:44:12 start runs/v11_seq_nopre/g2g_s4 on gpu 2
+12-07 03:45:15 end   runs/v11_seq_pre/i2i_s3 (exit 0)
+12-07 03:45:36 start runs/v11_seq_nopre/i2i_s4 on gpu 5
+12-07 03:49:17 end   runs/v11_seq_nopre/i2g_s4 (exit 0)
+12-07 03:49:37 start runs/v11_seq_nopre/i2gfz_s4 on gpu 4
+12-07 03:55:26 end   runs/v11_seq_nopre/i2gfz_s4 (exit 0)
+12-07 03:55:46 start runs/v11_seq_nopre/g2ifz_s4 on gpu 4
+12-07 03:57:15 end   runs/v11_seq_nopre/g2g_s4 (exit 0)
+12-07 03:57:35 start runs/v11_seq_pre/i2g_s4 on gpu 2
+12-07 04:03:43 end   runs/v11_seq_nopre/g2ifz_s4 (exit 0)
+12-07 04:04:03 start runs/v11_seq_pre/g2i_s4 on gpu 4
+12-07 04:05:19 end   runs/v11_seq_nopre/g2i_s4 (exit 0)
+12-07 04:05:39 start runs/v11_seq_pre/g2g_s4 on gpu 7
+12-07 04:06:44 end   runs/v11_seq_nopre/i2i_s4 (exit 0)
+12-07 04:07:05 start runs/v11_seq_pre/i2i_s4 on gpu 5
+12-07 04:10:48 end   runs/v11_seq_pre/i2g_s4 (exit 0)
+12-07 04:11:09 start runs/v11_seq_pre/i2gfz_s4 on gpu 2
+12-07 04:16:44 end   runs/v11_seq_pre/i2gfz_s4 (exit 0)
+12-07 04:17:05 start runs/v11_seq_pre/g2ifz_s4 on gpu 2
+12-07 04:18:43 end   runs/v11_seq_pre/g2g_s4 (exit 0)
+12-07 04:25:18 end   runs/v11_seq_pre/g2ifz_s4 (exit 0)
+12-07 04:25:33 end   runs/v11_seq_pre/g2i_s4 (exit 0)
+12-07 04:27:48 end   runs/v11_seq_pre/i2i_s4 (exit 0)
+12-07 04:28:09 QUEUE FINISHED

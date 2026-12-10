@@ -1,0 +1,39 @@
+/path/to/project/code/diagnose_truncation.py:26: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(os.path.join(run, "best.pt"), map_location=device)
+/path/to/project/code/diagnose_truncation.py:26: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(os.path.join(run, "best.pt"), map_location=device)
+/path/to/project/code/diagnose_truncation.py:26: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(os.path.join(run, "best.pt"), map_location=device)
+test scores: 4988   fit one 1024-note window: 3905   longer: 1083  (stored notes are capped at 4096)
+mean number of instrument labels: short 1.28   long 2.70
+
+model / evaluation                                         all   fits one window            longer
+b1_inst_s0 inst | first 1024 notes (current)             0.694             0.631             0.639
+b1_inst_s0 inst | 4 windows, mean                        0.701             0.631             0.654
+b1_inst_s0 inst | 4 windows, max                         0.702             0.631             0.657
+b1_inst_s0 inst | 8 windows, mean                        0.701             0.631             0.654
+b1_inst_s0 inst | 8 windows, max                         0.701             0.631             0.657
+
+b1_genre_s0 genre | first 1024 notes (current)             0.280             0.289             0.273
+b1_genre_s0 genre | 4 windows, mean                      0.287             0.289             0.295
+b1_genre_s0 genre | 4 windows, max                       0.289             0.289             0.291
+b1_genre_s0 genre | 8 windows, mean                      0.286             0.289             0.296
+b1_genre_s0 genre | 8 windows, max                       0.290             0.289             0.296
+
+b3_s0 inst | first 1024 notes (current)                  0.679             0.608             0.631
+b3_s0 inst | 4 windows, mean                             0.686             0.608             0.650
+b3_s0 inst | 4 windows, max                              0.684             0.608             0.646
+b3_s0 inst | 8 windows, mean                             0.686             0.608             0.648
+b3_s0 inst | 8 windows, max                              0.683             0.608             0.644
+b3_s0 genre | first 1024 notes (current)                 0.280             0.265             0.295
+b3_s0 genre | 4 windows, mean                            0.290             0.265             0.324
+b3_s0 genre | 4 windows, max                             0.289             0.265             0.307
+b3_s0 genre | 8 windows, mean                            0.290             0.265             0.322
+b3_s0 genre | 8 windows, max                             0.290             0.265             0.314
+
+B0 boosted trees inst | whole score                      0.743             0.673             0.692
+B0 boosted trees genre | whole score                     0.281             0.289             0.270
+
+real	6m26.737s
+user	12m1.003s
+sys	1m14.877s

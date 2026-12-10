@@ -1,0 +1,25 @@
+fold 6: train 39640, validation 5106, test 5104 scores
+encoder learning rate x 0.6 (5,110,016 parameters; 69,132 at the full rate)
+b1_inst seed=1 params=5.18M train=39640 labelled={'inst': 39640} distinct={'inst': 39640} steps/epoch=620 globals=True eval_windows=4
+epoch  1    129s  loss inst=0.5517  val mAP inst=0.5242
+epoch  2    128s  loss inst=0.3780  val mAP inst=0.6287
+epoch  3    128s  loss inst=0.3396  val mAP inst=0.6602
+epoch  4    128s  loss inst=0.3198  val mAP inst=0.6872
+epoch  5    128s  loss inst=0.3040  val mAP inst=0.7039
+epoch  6    129s  loss inst=0.2920  val mAP inst=0.7168
+epoch  7    128s  loss inst=0.2820  val mAP inst=0.7255
+epoch  8    128s  loss inst=0.2720  val mAP inst=0.7279
+epoch  9    128s  loss inst=0.2658  val mAP inst=0.7378
+epoch 10    128s  loss inst=0.2564  val mAP inst=0.7384
+epoch 11    128s  loss inst=0.2501  val mAP inst=0.7382
+epoch 12    128s  loss inst=0.2429  val mAP inst=0.7423
+epoch 13    128s  loss inst=0.2365  val mAP inst=0.7439
+epoch 14    128s  loss inst=0.2304  val mAP inst=0.7448
+epoch 15    128s  loss inst=0.2257  val mAP inst=0.7463
+epoch 16    128s  loss inst=0.2221  val mAP inst=0.7470
+epoch 17    128s  loss inst=0.2182  val mAP inst=0.7464
+epoch 18    128s  loss inst=0.2172  val mAP inst=0.7473
+epoch 19    128s  loss inst=0.2154  val mAP inst=0.7473
+epoch 20    128s  loss inst=0.2146  val mAP inst=0.7474
+BEST inst: epoch 20  val mAP 0.7474  test mAP 0.7120  top5 0.7807  macro-F1 0.6660  micro-F1 0.7618
+DONE

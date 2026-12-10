@@ -1,0 +1,5 @@
+runs/v4_sweep_control/b4_shuffle_s0|code_v5|--model b4 --shuffle-groups --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_control/b4_shuffle_s1|code_v5|--model b4 --shuffle-groups --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_control/b4_shuffle_s2|code_v5|--model b4 --shuffle-groups --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_control/b4_shuffle_s3|code_v5|--model b4 --shuffle-groups --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_control/b4_shuffle_s4|code_v5|--model b4 --shuffle-groups --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4

@@ -1,0 +1,6 @@
+# B4 with shuffled groups, no pretraining (control for runs/v4_sweep_nopre/b4_s*; the pretrained one is control_runs.txt)
+runs/v4_sweep_nopre_control/b4_shuffle_s0|code_v5|--model b4 --shuffle-groups --seed 0
+runs/v4_sweep_nopre_control/b4_shuffle_s1|code_v5|--model b4 --shuffle-groups --seed 1
+runs/v4_sweep_nopre_control/b4_shuffle_s2|code_v5|--model b4 --shuffle-groups --seed 2
+runs/v4_sweep_nopre_control/b4_shuffle_s3|code_v5|--model b4 --shuffle-groups --seed 3
+runs/v4_sweep_nopre_control/b4_shuffle_s4|code_v5|--model b4 --shuffle-groups --seed 4

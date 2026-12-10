@@ -1,0 +1,60 @@
+# Mechanism experiments (run_queue.sh list). Outputs: runs/v5_mech_nopre (no pretraining) and
+# runs/v5_mech_pre (encoder from the masked-note pretraining).
+#
+# 1. Gradient comparison: the joint models of the main tables trained again (same arguments and
+#    seeds 0-2) with --grad-cos-every 25, which records the task gradients on the shared
+#    parameters and leaves the updates unchanged.
+runs/v5_mech_nopre/grad_b2_s0|code_v10|--model b2 --seed 0 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b2_s1|code_v10|--model b2 --seed 1 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b2_s2|code_v10|--model b2 --seed 2 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b3_s0|code_v10|--model b3 --seed 0 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b3_s1|code_v10|--model b3 --seed 1 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b3_s2|code_v10|--model b3 --seed 2 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b4_s0|code_v10|--model b4 --seed 0 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b4_s1|code_v10|--model b4 --seed 1 --grad-cos-every 25
+runs/v5_mech_nopre/grad_b4_s2|code_v10|--model b4 --seed 2 --grad-cos-every 25
+runs/v5_mech_pre/grad_b2_s0|code_v10|--model b2 --seed 0 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b2_s1|code_v10|--model b2 --seed 1 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b2_s2|code_v10|--model b2 --seed 2 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b3_s0|code_v10|--model b3 --seed 0 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b3_s1|code_v10|--model b3 --seed 1 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b3_s2|code_v10|--model b3 --seed 2 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b4_s0|code_v10|--model b4 --seed 0 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b4_s1|code_v10|--model b4 --seed 1 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+runs/v5_mech_pre/grad_b4_s2|code_v10|--model b4 --seed 2 --init runs/v3_pretrain/pretrain.pt --grad-cos-every 25
+#
+# 2. The two branches of B4 as single-task models: is there a cost of sharing left under
+#    grouped pooling? (joint B4 = runs/v4_sweep_nopre/b4_s*, runs/v4_sweep_main/b4_s*)
+runs/v5_mech_nopre/b4_inst_s0|code_v10|--model b4_inst --seed 0
+runs/v5_mech_nopre/b4_inst_s1|code_v10|--model b4_inst --seed 1
+runs/v5_mech_nopre/b4_inst_s2|code_v10|--model b4_inst --seed 2
+runs/v5_mech_nopre/b4_inst_s3|code_v10|--model b4_inst --seed 3
+runs/v5_mech_nopre/b4_inst_s4|code_v10|--model b4_inst --seed 4
+runs/v5_mech_nopre/b4_genre_s0|code_v10|--model b4_genre --seed 0
+runs/v5_mech_nopre/b4_genre_s1|code_v10|--model b4_genre --seed 1
+runs/v5_mech_nopre/b4_genre_s2|code_v10|--model b4_genre --seed 2
+runs/v5_mech_nopre/b4_genre_s3|code_v10|--model b4_genre --seed 3
+runs/v5_mech_nopre/b4_genre_s4|code_v10|--model b4_genre --seed 4
+runs/v5_mech_pre/b4_inst_s0|code_v10|--model b4_inst --seed 0 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_inst_s1|code_v10|--model b4_inst --seed 1 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_inst_s2|code_v10|--model b4_inst --seed 2 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_inst_s3|code_v10|--model b4_inst --seed 3 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_inst_s4|code_v10|--model b4_inst --seed 4 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_genre_s0|code_v10|--model b4_genre --seed 0 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_genre_s1|code_v10|--model b4_genre --seed 1 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_genre_s2|code_v10|--model b4_genre --seed 2 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_genre_s3|code_v10|--model b4_genre --seed 3 --init runs/v3_pretrain/pretrain.pt
+runs/v5_mech_pre/b4_genre_s4|code_v10|--model b4_genre --seed 4 --init runs/v3_pretrain/pretrain.pt
+#
+# 3. Parts and bars shuffled separately, no pretraining (real groups = runs/v4_sweep_nopre/b4_s*,
+#    both shuffled = runs/v4_sweep_nopre_control/b4_shuffle_s*)
+runs/v5_mech_nopre/b4_shufparts_s0|code_v10|--model b4 --shuffle-parts --seed 0
+runs/v5_mech_nopre/b4_shufparts_s1|code_v10|--model b4 --shuffle-parts --seed 1
+runs/v5_mech_nopre/b4_shufparts_s2|code_v10|--model b4 --shuffle-parts --seed 2
+runs/v5_mech_nopre/b4_shufparts_s3|code_v10|--model b4 --shuffle-parts --seed 3
+runs/v5_mech_nopre/b4_shufparts_s4|code_v10|--model b4 --shuffle-parts --seed 4
+runs/v5_mech_nopre/b4_shufbars_s0|code_v10|--model b4 --shuffle-bars --seed 0
+runs/v5_mech_nopre/b4_shufbars_s1|code_v10|--model b4 --shuffle-bars --seed 1
+runs/v5_mech_nopre/b4_shufbars_s2|code_v10|--model b4 --shuffle-bars --seed 2
+runs/v5_mech_nopre/b4_shufbars_s3|code_v10|--model b4 --shuffle-bars --seed 3
+runs/v5_mech_nopre/b4_shufbars_s4|code_v10|--model b4 --shuffle-bars --seed 4

@@ -1,0 +1,5132 @@
+{
+ "size": {
+  "title": "Model size",
+  "n_tests": 42,
+  "n_exclude_zero_uncorrected": 10,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "capacity_b1L3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00858572430215998,
+    "lo": -0.013984828724987805,
+    "hi": -0.0026366092957873528,
+    "p": 0.0071992800719928,
+    "p_holm": 0.287971202879712
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.005945721254073111,
+    "lo": -0.02246790544087103,
+    "hi": 0.009308250121585057,
+    "p": 0.44295570442955706,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00799131647579232,
+    "lo": -0.008634988364087156,
+    "hi": 0.025950019597142857,
+    "p": 0.33596640335966405,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.011430828764853795,
+    "lo": 0.005162348353888327,
+    "hi": 0.017695473640103297,
+    "p": 0.0005999400059994001,
+    "p_holm": 0.025197480251974803
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.01195273291741722,
+    "lo": -0.02993747513757438,
+    "hi": 0.005752328235634651,
+    "p": 0.17938206179382063,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0072977263777802,
+    "lo": -0.024192626134833303,
+    "hi": 0.011773201515419628,
+    "p": 0.45695430456954306,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.008068036145214008,
+    "lo": 0.00137971227367312,
+    "hi": 0.015131347070232186,
+    "p": 0.0187981201879812,
+    "p_holm": 0.6767323267673233
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.011836174687661793,
+    "lo": -0.03061486938882332,
+    "hi": 0.004480781102261405,
+    "p": 0.1513848615138486,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_b1L3_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.006985627570631203,
+    "lo": -0.026437625083700605,
+    "hi": 0.012709638028359336,
+    "p": 0.49695030496950304,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0096351001780145,
+    "lo": -0.016630892319721015,
+    "hi": -0.002740024949668398,
+    "p": 0.0081991800819918,
+    "p_holm": 0.3197680231976802
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.005402706964570236,
+    "lo": -0.012980129345276698,
+    "hi": 0.02122320279667985,
+    "p": 0.6183381661833817,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0025753390235583873,
+    "lo": -0.012793079517542542,
+    "hi": 0.017971060479241765,
+    "p": 0.7691230876912308,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0010585318586436854,
+    "lo": -0.005718404888574044,
+    "hi": 0.007917808093699848,
+    "p": 0.7757224277572243,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.008360742806774513,
+    "lo": -0.02906023820767068,
+    "hi": 0.009486527632851488,
+    "p": 0.35196480351964804,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00855340087911477,
+    "lo": -0.025904249997867158,
+    "hi": 0.009576003856639764,
+    "p": 0.34236576342365765,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0041153419557907744,
+    "lo": -0.011107044829075008,
+    "hi": 0.0029896699186445132,
+    "p": 0.25077492250774924,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.009359959858310507,
+    "lo": -0.030306001463815502,
+    "hi": 0.009140097570905491,
+    "p": 0.29717028297170284,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacity_v3_b1L3_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00813326739634368,
+    "lo": -0.02644849565527736,
+    "hi": 0.009955587262387385,
+    "p": 0.3391660833916608,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007702491397905131,
+    "lo": -0.013831027765328848,
+    "hi": -0.0010469208210773327,
+    "p": 0.023397660233976603,
+    "p_holm": 0.7721227877212279
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.004018831283375768,
+    "lo": -0.019368719685865808,
+    "hi": 0.010438373270217856,
+    "p": 0.5825417458254175,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.004977396557500846,
+    "lo": -0.018843802562913802,
+    "hi": 0.009529323890452362,
+    "p": 0.5265473452654734,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1L3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0008832329042548492,
+    "lo": -0.005400426128808793,
+    "hi": 0.007062600136092901,
+    "p": 0.7851214878512148,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1L3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.001926889970697343,
+    "lo": -0.013922288730909999,
+    "hi": 0.01783306184191614,
+    "p": 0.8185181481851814,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b1L3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.012968713033293167,
+    "lo": -0.031140434226574917,
+    "hi": 0.004646923300868688,
+    "p": 0.1451854814518548,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.012314061669108645,
+    "lo": 0.005140175236764613,
+    "hi": 0.01933643011319679,
+    "p": 0.0015998400159984002,
+    "p_holm": 0.0655934406559344
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.010025842946719876,
+    "lo": -0.02697850199763208,
+    "hi": 0.00701895035265902,
+    "p": 0.2395760423957604,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.020266439411073367,
+    "lo": -0.034581334095582714,
+    "hi": -0.004252090014991179,
+    "p": 0.013998600139986002,
+    "p_holm": 0.531946805319468
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.008951269049468857,
+    "lo": 0.0014379369620097864,
+    "hi": 0.01652123508570022,
+    "p": 0.0187981201879812,
+    "p_holm": 0.6767323267673233
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00990928471696445,
+    "lo": -0.026190103691722717,
+    "hi": 0.005140755315227416,
+    "p": 0.19538046195380462,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v2_b1d180_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.01995434060392437,
+    "lo": -0.03638241547882918,
+    "hi": -0.0036341923830366133,
+    "p": 0.0187981201879812,
+    "p_holm": 0.6767323267673233
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0028975305732281686,
+    "lo": -0.009024122217023355,
+    "hi": 0.00343291554459501,
+    "p": 0.3571642835716428,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.005122346944714695,
+    "lo": -0.011546820086949003,
+    "hi": 0.020307711928783632,
+    "p": 0.5709429057094291,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.003759819405980802,
+    "lo": -0.010169526659833398,
+    "hi": 0.016928643540062526,
+    "p": 0.5733426657334266,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1L3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.006737569604786331,
+    "lo": -0.0005259831845279199,
+    "hi": 0.014218875661777982,
+    "p": 0.066993300669933,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1L3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00028036001985554115,
+    "lo": -0.01681729921122452,
+    "hi": 0.017363558295584607,
+    "p": 0.9717028297170283,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b1L3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0011844803824224148,
+    "lo": -0.013435416689753572,
+    "hi": 0.016326792231584914,
+    "p": 0.8369163083691631,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.007796101463430016,
+    "lo": 0.0015235444415313188,
+    "hi": 0.014162487207545867,
+    "p": 0.017798220177982202,
+    "p_holm": 0.6585341465853415
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.008641102826630054,
+    "lo": -0.028741925348205407,
+    "hi": 0.009608012388888356,
+    "p": 0.36076392360763926,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.007368920496692355,
+    "lo": -0.0240500167651606,
+    "hi": 0.009106638489986182,
+    "p": 0.41535846415358463,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0026222276489955565,
+    "lo": -0.004273840460135158,
+    "hi": 0.009546734170767214,
+    "p": 0.42415758424157585,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.009640319878166048,
+    "lo": -0.029725445173063927,
+    "hi": 0.009666347548035924,
+    "p": 0.31596840315968405,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "capacityd180_v3_b1d180_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.006948787013921265,
+    "lo": -0.02386475718488319,
+    "hi": 0.00925687670931845,
+    "p": 0.403959604039596,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "updates": {
+  "title": "Number of updates",
+  "n_tests": 48,
+  "n_exclude_zero_uncorrected": 6,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "stepmatch_v2_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -5.011063008097949e-05,
+    "lo": -0.020506268747265563,
+    "hi": 0.0197503268568958,
+    "p": 0.9675032496750325,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0033125703117266314,
+    "lo": -0.017106883928602643,
+    "hi": 0.011678766095473275,
+    "p": 0.6979302069793021,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01901657015701108,
+    "lo": 0.0014158571518123767,
+    "hi": 0.03780509927755243,
+    "p": 0.0357964203579642,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.014795305448135315,
+    "lo": 0.0016049671079285046,
+    "hi": 0.02755864252457126,
+    "p": 0.029597040295970403,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.02140818374788278,
+    "lo": 0.0038906577593919257,
+    "hi": 0.039666140162822806,
+    "p": 0.019598040195980403,
+    "p_holm": 0.9211078892110789
+   },
+   {
+    "comparison": "stepmatch_v2_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.01170674634183505,
+    "lo": -0.002217931750982111,
+    "hi": 0.0237722758499781,
+    "p": 0.0953904609539046,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0051832615383037295,
+    "lo": -0.023570659532614797,
+    "hi": 0.012737350864825435,
+    "p": 0.5463453654634537,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.006140015383987979,
+    "lo": -0.01683939379928451,
+    "hi": 0.002827534854166198,
+    "p": 0.1581841815818418,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.016384110899949567,
+    "lo": 0.0005701279435182272,
+    "hi": 0.032350254423832686,
+    "p": 0.0453954604539546,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.010879610113861682,
+    "lo": -0.00017752374951629095,
+    "hi": 0.022969713501658443,
+    "p": 0.05299470052994701,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01787235014517241,
+    "lo": 0.002247096933696834,
+    "hi": 0.03306170593192916,
+    "p": 0.026797320267973202,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.01_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0141989123929461,
+    "lo": 0.003557763119528528,
+    "hi": 0.02606184410792146,
+    "p": 0.011998800119988001,
+    "p_holm": 0.575942405759424
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.004396877136866262,
+    "lo": -0.024001065820979824,
+    "hi": 0.014471032478825188,
+    "p": 0.638936106389361,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0026797898925702834,
+    "lo": -0.018336598790660002,
+    "hi": 0.013229078262158049,
+    "p": 0.7677232276772322,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.015073597690095697,
+    "lo": -0.00481723551647548,
+    "hi": 0.03608142607595714,
+    "p": 0.12398760123987601,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.009344598097442064,
+    "lo": -0.007885470029075881,
+    "hi": 0.024598675360375695,
+    "p": 0.2713728627137286,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.013273924910278734,
+    "lo": -0.006167644822274307,
+    "hi": 0.03237300839009969,
+    "p": 0.17118288171182883,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.1_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.008076406714765644,
+    "lo": -0.010339218518615991,
+    "hi": 0.02741599374659061,
+    "p": 0.40475952404759524,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.005118272038724947,
+    "lo": -0.02460753534167085,
+    "hi": 0.014298832662618997,
+    "p": 0.5741425857414258,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.009710194540047457,
+    "lo": -0.028677876685052055,
+    "hi": 0.004052433709979858,
+    "p": 0.1531846815318468,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.010924321876979892,
+    "lo": -0.007620852304608085,
+    "hi": 0.02879874206383681,
+    "p": 0.24437556244375563,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00929394795440086,
+    "lo": -0.006325681881155057,
+    "hi": 0.02769687620696234,
+    "p": 0.2221777822217778,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.014150484105056815,
+    "lo": -0.007023313495997337,
+    "hi": 0.03596905787416975,
+    "p": 0.19138086191380863,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v2_g0.3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.01583838113869035,
+    "lo": -0.0025776439164237287,
+    "hi": 0.03767695561833804,
+    "p": 0.09019098090190981,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00959078066774921,
+    "lo": -0.02377992394124485,
+    "hi": 0.003937512619896849,
+    "p": 0.15278472152784722,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.005227610232360874,
+    "lo": -0.019067693091315528,
+    "hi": 0.00915250223195699,
+    "p": 0.44855514448555145,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.003595187022066071,
+    "lo": -0.011339717539333044,
+    "hi": 0.01974596292354523,
+    "p": 0.6317368263173683,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 4.883050589454818e-05,
+    "lo": -0.01578209702314067,
+    "hi": 0.01523759088029129,
+    "p": 0.9795020497950205,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.004853518603071483,
+    "lo": -0.013040122182255533,
+    "hi": 0.023495493067383223,
+    "p": 0.5845415458454155,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0007661022610647994,
+    "lo": -0.01813055154510193,
+    "hi": 0.015882540230863128,
+    "p": 0.9035096490350965,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0010071750729706563,
+    "lo": -0.01420232089926924,
+    "hi": 0.011806203141106482,
+    "p": 0.8517148285171483,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.002713373971710009,
+    "lo": -0.015589825452987179,
+    "hi": 0.00973511174036752,
+    "p": 0.6591340865913409,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0057506355297945455,
+    "lo": -0.008261652544349407,
+    "hi": 0.019814698045911263,
+    "p": 0.3845615438456154,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.004695593663015946,
+    "lo": -0.008176861515001434,
+    "hi": 0.01820868108032329,
+    "p": 0.45515448455154484,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007136984305928351,
+    "lo": -0.007750439812287479,
+    "hi": 0.02260724201144747,
+    "p": 0.3167683231676832,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.01_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00601317280618785,
+    "lo": -0.008941109685938486,
+    "hi": 0.021562451478433477,
+    "p": 0.4517548245175482,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.008224611467087306,
+    "lo": -0.026270957269551365,
+    "hi": 0.009082943038235378,
+    "p": 0.3401659834016598,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.006888452364671227,
+    "lo": -0.021201503281198332,
+    "hi": 0.00817427449074243,
+    "p": 0.3805619438056194,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01578429583074542,
+    "lo": -0.005360258607619905,
+    "hi": 0.037174364617406884,
+    "p": 0.142985701429857,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.01699272189485379,
+    "lo": -7.097494909490834e-05,
+    "hi": 0.03309244702047669,
+    "p": 0.05219478052194781,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01058539487665644,
+    "lo": -0.010101005536469886,
+    "hi": 0.031882794283906335,
+    "p": 0.30556944305569445,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.1_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0059652451324238576,
+    "lo": -0.010861152707876227,
+    "hi": 0.021602858908128447,
+    "p": 0.46015398460153983,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.009418715352608298,
+    "lo": -0.011226049610324964,
+    "hi": 0.029044822242646172,
+    "p": 0.33936606339366066,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b1matched_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007300861129978742,
+    "lo": -0.01060521861530134,
+    "hi": 0.027290670728795506,
+    "p": 0.41855814418558146,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.010864783404825995,
+    "lo": -0.03306756433595959,
+    "hi": 0.011467364444103904,
+    "p": 0.3401659834016598,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b2_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00452759915396872,
+    "lo": -0.02293797167794131,
+    "hi": 0.014117584777653904,
+    "p": 0.6087391260873912,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.018045686342380296,
+    "lo": -0.03955450952054416,
+    "hi": 0.002989301997228681,
+    "p": 0.09499050094990501,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "stepmatch_v3_g0.3_b3_vs_b1matched",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.008493765839641954,
+    "lo": -0.027637727864394942,
+    "hi": 0.00752687025567968,
+    "p": 0.2703729627037296,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "repetition": {
+  "title": "Repeated scores",
+  "n_tests": 36,
+  "n_exclude_zero_uncorrected": 12,
+  "n_holm_below_0.05": 6,
+  "rows": [
+   {
+    "comparison": "repeat_v2_m0.03_b1rep_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.023543603165731675,
+    "lo": -0.03047425560368444,
+    "hi": -0.016066463971194836,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.007199280071992801
+   },
+   {
+    "comparison": "repeat_v2_m0.03_b2_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007781463337517169,
+    "lo": -0.017000229260401928,
+    "hi": 0.0007962743538741215,
+    "p": 0.07339266073392661,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeat_v2_m0.03_b3_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.005513737865049606,
+    "lo": -0.013299728639285257,
+    "hi": 0.0018948972032095056,
+    "p": 0.1341865813418658,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeat_v2_m0.1_b1rep_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.02467263082490123,
+    "lo": -0.03180285359929696,
+    "hi": -0.016879741514439727,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.007199280071992801
+   },
+   {
+    "comparison": "repeat_v2_m0.1_b2_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0197638944164219,
+    "lo": -0.028757809340930578,
+    "hi": -0.010466926209225028,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.007199280071992801
+   },
+   {
+    "comparison": "repeat_v2_m0.1_b3_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.011430898704053005,
+    "lo": -0.02143808412604201,
+    "hi": -0.0015404581370216364,
+    "p": 0.0245975402459754,
+    "p_holm": 0.6641335866413358
+   },
+   {
+    "comparison": "repeat_v3_m0.03_b1rep_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.01209494648910614,
+    "lo": -0.018975110474182957,
+    "hi": -0.005213691546256941,
+    "p": 0.0013998600139986002,
+    "p_holm": 0.044795520447955206
+   },
+   {
+    "comparison": "repeat_v3_m0.03_b2_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.002595732190828648,
+    "lo": -0.010803119519372855,
+    "hi": 0.005656628821270162,
+    "p": 0.5123487651234877,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeat_v3_m0.03_b3_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.001640088829894193,
+    "lo": -0.009101148654936322,
+    "hi": 0.0058263042375511125,
+    "p": 0.6591340865913409,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeat_v3_m0.1_b1rep_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00554257734617547,
+    "lo": -0.011851301173813777,
+    "hi": 0.0006391754111053419,
+    "p": 0.0765923407659234,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeat_v3_m0.1_b2_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.015558798430712617,
+    "lo": -0.02356603657524741,
+    "hi": -0.007690963516124429,
+    "p": 0.00039996000399960006,
+    "p_holm": 0.013198680131986803
+   },
+   {
+    "comparison": "repeat_v3_m0.1_b3_vs_b1rep",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.010998428320147968,
+    "lo": -0.01833799785447409,
+    "hi": -0.003373836264340906,
+    "p": 0.0071992800719928,
+    "p_holm": 0.2087791220877912
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b1rep_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.025373880769681112,
+    "lo": -0.042854568052740134,
+    "hi": -0.0073062495118646174,
+    "p": 0.0091990800919908,
+    "p_holm": 0.2575742425757424
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b1rep_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.017633396542383106,
+    "lo": -0.034655860526183115,
+    "hi": -0.0012983899041608114,
+    "p": 0.03519648035196481,
+    "p_holm": 0.915108489151085
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b2_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.002697913098897331,
+    "lo": -0.016517771979126537,
+    "hi": 0.021746404713102845,
+    "p": 0.7947205279472053,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b2_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005334045781810071,
+    "lo": -0.013530048055480049,
+    "hi": 0.02447222134440615,
+    "p": 0.5775422457754225,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b3_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00147833162524591,
+    "lo": -0.020852717432988097,
+    "hi": 0.016384643794621397,
+    "p": 0.8521147885211479,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.03_b3_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.002345482585757175,
+    "lo": -0.014285126501025527,
+    "hi": 0.02153704893982217,
+    "p": 0.688931106889311,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b1rep_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0323440153001629,
+    "lo": -0.05202315831675841,
+    "hi": -0.013706439134227753,
+    "p": 0.0015998400159984002,
+    "p_holm": 0.049595040495950406
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b1rep_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.025813354071178185,
+    "lo": -0.04393447763807695,
+    "hi": -0.010158945376719351,
+    "p": 0.0031996800319968005,
+    "p_holm": 0.09599040095990402
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b2_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011189441600938765,
+    "lo": -0.008923626600712347,
+    "hi": 0.03314908876580375,
+    "p": 0.24597540245975402,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b2_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.018279349337762707,
+    "lo": 0.00014005376934589413,
+    "hi": 0.03641486865771146,
+    "p": 0.04839516048395161,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b3_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0083317157499197,
+    "lo": -0.008281069948194797,
+    "hi": 0.027034610761026392,
+    "p": 0.31956804319568044,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v2_mi0.1_b3_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.015405860238945968,
+    "lo": -0.00016044026848215502,
+    "hi": 0.031518426684660705,
+    "p": 0.054594540545945404,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b1rep_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.01512367012710547,
+    "lo": -0.03229558353032151,
+    "hi": 4.971974411448338e-05,
+    "p": 0.05119488051194881,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b1rep_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.01196172452621358,
+    "lo": -0.02571123491728397,
+    "hi": 0.0016370602083217367,
+    "p": 0.0851914808519148,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b2_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.014193925191766266,
+    "lo": -0.0055805870605260335,
+    "hi": 0.03399090955798435,
+    "p": 0.15298470152984703,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b2_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.013760911163566147,
+    "lo": -0.0034989896498862235,
+    "hi": 0.030946318950541046,
+    "p": 0.11738826117388261,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b3_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0036520328531869928,
+    "lo": -0.012000020068611544,
+    "hi": 0.019338573702081585,
+    "p": 0.6583341665833417,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.03_b3_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0106303463786111,
+    "lo": -0.005988437644902424,
+    "hi": 0.027611005377332416,
+    "p": 0.204979502049795,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b1rep_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.007237682294067738,
+    "lo": -0.02406937971174957,
+    "hi": 0.008942746824894736,
+    "p": 0.3437656234376562,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b1rep_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.006252142413562756,
+    "lo": -0.021401304042941147,
+    "hi": 0.009973047239011368,
+    "p": 0.39936006399360063,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b2_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0036105913717985327,
+    "lo": -0.024344694668585673,
+    "hi": 0.01835854354811574,
+    "p": 0.7235276472352765,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b2_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00040486822605811934,
+    "lo": -0.02082095483030958,
+    "hi": 0.017044714110468484,
+    "p": 0.9055094490550945,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b3_vs_b1rep",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.003895665565565254,
+    "lo": -0.020966805698468722,
+    "hi": 0.01214832393428394,
+    "p": 0.5845415458454155,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "repeatmirror_v3_mi0.1_b3_vs_b1rep",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0013853948453573794,
+    "lo": -0.019581207234840033,
+    "hi": 0.01550167115048433,
+    "p": 0.8745125487451255,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "b4": {
+  "title": "B4 without pretraining",
+  "n_tests": 21,
+  "n_exclude_zero_uncorrected": 6,
+  "n_holm_below_0.05": 4,
+  "rows": [
+   {
+    "comparison": "b4_pretraining",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0305486869898296,
+    "lo": 0.021838704741860678,
+    "hi": 0.03885628386190636,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "b4_pretraining",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.006953523069985257,
+    "lo": -0.014897030146563415,
+    "hi": 0.02768507489464165,
+    "p": 0.515948405159484,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4_pretraining",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005801896394369399,
+    "lo": -0.012629491640170557,
+    "hi": 0.02334451331937676,
+    "p": 0.5443455654434557,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4nopre_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.006163062486364446,
+    "lo": -0.0007737469988097433,
+    "hi": 0.013482451564199508,
+    "p": 0.0801919808019198,
+    "p_holm": 0.9623037696230377
+   },
+   {
+    "comparison": "b4nopre_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.017845817000601616,
+    "lo": 0.0003944401019708279,
+    "hi": 0.03610500788547654,
+    "p": 0.04739526047395261,
+    "p_holm": 0.7583241675832417
+   },
+   {
+    "comparison": "b4nopre_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.015275385443078993,
+    "lo": -0.00034974710824478946,
+    "hi": 0.03184460855366675,
+    "p": 0.05499450054994501,
+    "p_holm": 0.8249175082491751
+   },
+   {
+    "comparison": "b4nopre_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.02617961555337822,
+    "lo": 0.018792956953551102,
+    "hi": 0.033264420164634795,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "b4nopre_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011838805337257507,
+    "lo": -0.007025865981745991,
+    "hi": 0.031154257711418987,
+    "p": 0.21357864213578642,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4nopre_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -1.365741049352831e-05,
+    "lo": -0.015639712628815423,
+    "hi": 0.017450859301177162,
+    "p": 0.9681031896810319,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4nopre_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.022816822933738434,
+    "lo": 0.014767184324197,
+    "hi": 0.03079183393996777,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "b4nopre_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011955363567012933,
+    "lo": -0.005914694649348427,
+    "hi": 0.029197173128763215,
+    "p": 0.193980601939806,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4nopre_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00029844139665546887,
+    "lo": -0.016877782535265878,
+    "hi": 0.01729685556344861,
+    "p": 0.9485051494850515,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.011008805739655125,
+    "lo": -0.01813310543721649,
+    "hi": -0.0036075984910671137,
+    "p": 0.0047995200479952005,
+    "p_holm": 0.08159184081591841
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.016401173699803095,
+    "lo": -0.0006603921298851747,
+    "hi": 0.03380177501492918,
+    "p": 0.05979402059794021,
+    "p_holm": 0.8371162883711629
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.014446816992398137,
+    "lo": -0.0018299307619878314,
+    "hi": 0.032948444883216535,
+    "p": 0.073992600739926,
+    "p_holm": 0.961903809619038
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.005644954707718863,
+    "lo": -0.002018839842740852,
+    "hi": 0.013388472641671973,
+    "p": 0.13758624137586242,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.010510720266214413,
+    "lo": -0.006176601733901231,
+    "hi": 0.026862925348321437,
+    "p": 0.21097890210978903,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0005301270540253866,
+    "lo": -0.01777741673248804,
+    "hi": 0.018150822685436666,
+    "p": 0.9485051494850515,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b4nopre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.01717186822601957,
+    "lo": -0.024717435132731898,
+    "hi": -0.009683036629439368,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b4nopre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0014446433007985204,
+    "lo": -0.01888429462874716,
+    "hi": 0.015529536726299883,
+    "p": 0.9025097490250975,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shufflenopre_vs_b4nopre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0008285684506808555,
+    "lo": -0.015584397750983291,
+    "hi": 0.015925237357595406,
+    "p": 0.9975002499750025,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "checkpoint": {
+  "title": "One checkpoint for both tasks",
+  "n_tests": 27,
+  "n_exclude_zero_uncorrected": 10,
+  "n_holm_below_0.05": 5,
+  "rows": [
+   {
+    "comparison": "b4_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0024475397763117357,
+    "lo": -0.004760570845793346,
+    "hi": 0.009284820130887127,
+    "p": 0.5401459854014599,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.006703061866764948,
+    "lo": -0.012868771385357893,
+    "hi": 0.02622478295025942,
+    "p": 0.5077492250774922,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007080156185361508,
+    "lo": -0.008401277511696044,
+    "hi": 0.022905394970302684,
+    "p": 0.38296170382961703,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.010060352999383237,
+    "lo": 0.002402614500374109,
+    "hi": 0.01778230357223367,
+    "p": 0.011198880111988802,
+    "p_holm": 0.23517648235176483
+   },
+   {
+    "comparison": "b4_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0015867615825760906,
+    "lo": -0.022025185867388226,
+    "hi": 0.019257294683875364,
+    "p": 0.8893110688931107,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001961008151802557,
+    "lo": -0.012385580596714591,
+    "hi": 0.01683126789642063,
+    "p": 0.7857214278572143,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shuffle_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.006342857437718452,
+    "lo": -0.013414131234723509,
+    "hi": 0.000624951709056079,
+    "p": 0.07599240075992401,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shuffle_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.00011359890103629366,
+    "lo": -0.018806261355884882,
+    "hi": 0.017733685131039883,
+    "p": 0.9907009299070093,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b4shuffle_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0006628447276006422,
+    "lo": -0.013174921576232615,
+    "hi": 0.013493068993299967,
+    "p": 0.9975002499750025,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "pretraining_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.03792663776457894,
+    "lo": 0.02891164279297648,
+    "hi": 0.0464734433137205,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0053994600539946005
+   },
+   {
+    "comparison": "pretraining_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.028645777111521664,
+    "lo": 0.008589995093288724,
+    "hi": 0.04931689187102922,
+    "p": 0.0037996200379962005,
+    "p_holm": 0.08359164083591641
+   },
+   {
+    "comparison": "pretraining_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.018167892900098737,
+    "lo": 0.00020086186525654563,
+    "hi": 0.03341264846962448,
+    "p": 0.047995200479952004,
+    "p_holm": 0.8701129887011299
+   },
+   {
+    "comparison": "pretraining_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.046425344775696264,
+    "lo": 0.0352423647341534,
+    "hi": 0.056890017202005955,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0053994600539946005
+   },
+   {
+    "comparison": "pretraining_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.021161017939197002,
+    "lo": 0.00048501070353058646,
+    "hi": 0.04160674955212512,
+    "p": 0.045795420457954206,
+    "p_holm": 0.8701129887011299
+   },
+   {
+    "comparison": "pretraining_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007274017755570572,
+    "lo": -0.01161043497870633,
+    "hi": 0.02509477837113929,
+    "p": 0.42375762423757624,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v2_b2_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.021760927205266567,
+    "lo": -0.028254241598460794,
+    "hi": -0.014866627900233556,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0053994600539946005
+   },
+   {
+    "comparison": "v2_b2_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007500796924245823,
+    "lo": -0.009368539770313943,
+    "hi": 0.02438547032032925,
+    "p": 0.40475952404759524,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v2_b2_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.011858105589247658,
+    "lo": -0.005040015786306513,
+    "hi": 0.02883871711805143,
+    "p": 0.15958404159584041,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v2_b3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.02234278491621533,
+    "lo": -0.03093991131321102,
+    "hi": -0.013620026002490118,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0053994600539946005
+   },
+   {
+    "comparison": "v2_b3_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007989926563198746,
+    "lo": -0.007655930184944579,
+    "hi": 0.02455811289274064,
+    "p": 0.3057694230576942,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v2_b3_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.01367664613219105,
+    "lo": -0.0038752318283655648,
+    "hi": 0.03118453467459498,
+    "p": 0.1327867213278672,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v3_b2_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.015529662523240062,
+    "lo": -0.022814076966182564,
+    "hi": -0.008405850906741908,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0053994600539946005
+   },
+   {
+    "comparison": "v3_b2_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.015285452982712777,
+    "lo": -0.003207868126564717,
+    "hi": 0.03282529370475566,
+    "p": 0.11038896110388961,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v3_b2_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.014194482635143724,
+    "lo": -0.0018966798447982033,
+    "hi": 0.02964337547957999,
+    "p": 0.08539146085391461,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v3_b3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007612813223071502,
+    "lo": -0.015035147419064606,
+    "hi": -0.0009683714505175357,
+    "p": 0.026797320267973202,
+    "p_holm": 0.535946405359464
+   },
+   {
+    "comparison": "v3_b3_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.008289823449341038,
+    "lo": -0.010603324948547188,
+    "hi": 0.02685127589979335,
+    "p": 0.39076092390760925,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "v3_b3_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005119148033558951,
+    "lo": -0.01037211097698227,
+    "hi": 0.02053918410388225,
+    "p": 0.5285471452854714,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "split": {
+  "title": "Parts and bars shuffled separately",
+  "n_tests": 12,
+  "n_exclude_zero_uncorrected": 2,
+  "n_holm_below_0.05": 2,
+  "rows": [
+   {
+    "comparison": "split_shufbars_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0013449109024906702,
+    "lo": -0.00753607701629016,
+    "hi": 0.004928306147681456,
+    "p": 0.6643335666433356,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufbars_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0038288483599384637,
+    "lo": -0.015975167284661817,
+    "hi": 0.02229061649377329,
+    "p": 0.694930506949305,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufbars_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00046028169270490027,
+    "lo": -0.01611247106605802,
+    "hi": 0.013230963512825381,
+    "p": 0.8731126887311269,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufboth_vs_shufbars",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0158269573235289,
+    "lo": -0.02366826075905997,
+    "hi": -0.008135837199018262,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0023997600239976003
+   },
+   {
+    "comparison": "split_shufboth_vs_shufbars",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.005273491660736984,
+    "lo": -0.023144106213676973,
+    "hi": 0.013624925638363651,
+    "p": 0.5789421057894211,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufboth_vs_shufbars",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0003682867579759552,
+    "lo": -0.01446675754262099,
+    "hi": 0.01772723318053884,
+    "p": 0.8875112488751125,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufboth_vs_shufparts",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0011412854183185939,
+    "lo": -0.008106458928134913,
+    "hi": 0.005384176977862708,
+    "p": 0.7625237476252374,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufboth_vs_shufparts",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0005819829845511992,
+    "lo": -0.015900677319270497,
+    "hi": 0.013861727141863997,
+    "p": 0.9263073692630737,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufboth_vs_shufparts",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0025305206494007915,
+    "lo": -0.01737203263069436,
+    "hi": 0.013896834562758236,
+    "p": 0.8307169283071693,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufparts_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.016030582807700977,
+    "lo": -0.023421889249389812,
+    "hi": -0.008398082081122476,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0023997600239976003
+   },
+   {
+    "comparison": "split_shufparts_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0008626603162473212,
+    "lo": -0.0162944050008702,
+    "hi": 0.014776634362344002,
+    "p": 0.9643035696430357,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "split_shufparts_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001701952198719936,
+    "lo": -0.013018604610283346,
+    "hi": 0.01589648637526968,
+    "p": 0.8033196680331967,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "single": {
+  "title": "Branches of B4 as single-task models",
+  "n_tests": 18,
+  "n_exclude_zero_uncorrected": 3,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "single_b4_vs_b4single_nopre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.003518454890481859,
+    "lo": -0.010105935439575492,
+    "hi": 0.003384411667356604,
+    "p": 0.3003699630036996,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4_vs_b4single_nopre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01942742895462224,
+    "lo": 0.0014958632773359158,
+    "hi": 0.037500017335486815,
+    "p": 0.0337966203379662,
+    "p_holm": 0.5407459254074592
+   },
+   {
+    "comparison": "single_b4_vs_b4single_nopre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.009154942409273226,
+    "lo": -0.004116723799881048,
+    "hi": 0.025471379652697697,
+    "p": 0.1643835616438356,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4_vs_b4single_pre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0005496118375493131,
+    "lo": -0.007052132588249199,
+    "hi": 0.005916565352889529,
+    "p": 0.8403159684031597,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4_vs_b4single_pre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0008341567070787592,
+    "lo": -0.019212370464040958,
+    "hi": 0.020531364304087217,
+    "p": 0.9443055694430557,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4_vs_b4single_pre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.003963829293146814,
+    "lo": -0.00911554250695121,
+    "hi": 0.018413748904517423,
+    "p": 0.5237476252374762,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4single_vs_b1_nopre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.009681517376846305,
+    "lo": 0.002927478171875664,
+    "hi": 0.016565679812606354,
+    "p": 0.007799220077992201,
+    "p_holm": 0.13258674132586742
+   },
+   {
+    "comparison": "single_b4single_vs_b1_nopre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.001581611954020623,
+    "lo": -0.018322555325711604,
+    "hi": 0.01592853546609813,
+    "p": 0.8881111888811118,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4single_vs_b1_nopre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006120443033805767,
+    "lo": -0.010365201583926356,
+    "hi": 0.02098880812682299,
+    "p": 0.49595040495950404,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4single_vs_b1_pre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0055659882311909215,
+    "lo": -0.0009701140999018198,
+    "hi": 0.011858895524934132,
+    "p": 0.08799120087991201,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4single_vs_b1_pre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0031040623104534038,
+    "lo": -0.014042305827215787,
+    "hi": 0.020153201718408325,
+    "p": 0.7447255274472553,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_b4single_vs_b1_pre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001281936690098906,
+    "lo": -0.011665092633554036,
+    "hi": 0.013638726265380418,
+    "p": 0.8791120887911209,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_contrast_nopre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.01313530555689213,
+    "lo": 0.0036119834729224226,
+    "hi": 0.022438189182809057,
+    "p": 0.006999300069993001,
+    "p_holm": 0.125987401259874
+   },
+   {
+    "comparison": "single_contrast_nopre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.013536975521033556,
+    "lo": -0.010142770388639108,
+    "hi": 0.03584791665562672,
+    "p": 0.270972902709729,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_contrast_nopre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.005822001637150298,
+    "lo": -0.027833510834878433,
+    "hi": 0.017261462267540523,
+    "p": 0.676932306769323,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_contrast_pre",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.004970146384674412,
+    "lo": -0.0034194956420935145,
+    "hi": 0.013442326213738686,
+    "p": 0.23877612238776122,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_contrast_pre",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.013928510115801984,
+    "lo": -0.040265463127375584,
+    "hi": 0.012871105337436546,
+    "p": 0.30216978302169784,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "single_contrast_pre",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0067447771267552525,
+    "lo": -0.02558777076872539,
+    "hi": 0.01387898988832709,
+    "p": 0.5191480851914808,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "branch": {
+  "title": "Only the lower layers shared",
+  "n_tests": 18,
+  "n_exclude_zero_uncorrected": 4,
+  "n_holm_below_0.05": 2,
+  "rows": [
+   {
+    "comparison": "branch_share2_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.009352751359119948,
+    "lo": -0.015057268729706027,
+    "hi": -0.002868316497389955,
+    "p": 0.007599240075992401,
+    "p_holm": 0.12158784121587841
+   },
+   {
+    "comparison": "branch_share2_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0010938422260110547,
+    "lo": -0.014721051293902785,
+    "hi": 0.01758430621548599,
+    "p": 0.8881111888811118,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share2_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007627042492764358,
+    "lo": -0.008073871996114774,
+    "hi": 0.024033678609899696,
+    "p": 0.31716828317168283,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share2_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00730100908825404,
+    "lo": 0.0006215359381846419,
+    "hi": 0.014497974161561173,
+    "p": 0.032996700329967,
+    "p_holm": 0.49495050494950504
+   },
+   {
+    "comparison": "branch_share2_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.004796611207577628,
+    "lo": -0.020903713110149217,
+    "hi": 0.010514913698924759,
+    "p": 0.5203479652034797,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share2_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.007349901553659166,
+    "lo": -0.02395674389200511,
+    "hi": 0.009337988109400354,
+    "p": 0.38976102389761025,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share4_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.01155393714832631,
+    "lo": -0.01775962137796132,
+    "hi": -0.004698047808583908,
+    "p": 0.0017998200179982,
+    "p_holm": 0.0323967603239676
+   },
+   {
+    "comparison": "branch_share4_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.004985484900422499,
+    "lo": -0.013311011478076893,
+    "hi": 0.022079235207833028,
+    "p": 0.5671432856714329,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share4_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007733533020619798,
+    "lo": -0.0103017156189031,
+    "hi": 0.024356726275412875,
+    "p": 0.39136086391360864,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share4_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.005099823299047679,
+    "lo": -0.0015781453053075988,
+    "hi": 0.012312691774758107,
+    "p": 0.12658734126587343,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share4_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0009049685331661839,
+    "lo": -0.01911248523423687,
+    "hi": 0.014459538259580434,
+    "p": 0.9197080291970803,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share4_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.007243411025803725,
+    "lo": -0.024651802106949002,
+    "hi": 0.008277181928560945,
+    "p": 0.36196380361963804,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share5_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.010877172953973058,
+    "lo": -0.017212777958662526,
+    "hi": -0.0038670303878844585,
+    "p": 0.0023997600239976003,
+    "p_holm": 0.04079592040795921
+   },
+   {
+    "comparison": "branch_share5_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.012952964400296252,
+    "lo": -0.0036982189635130225,
+    "hi": 0.029423266064985194,
+    "p": 0.11878812118788121,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share5_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.012894225757724809,
+    "lo": -0.0032686651214769076,
+    "hi": 0.028986342426772733,
+    "p": 0.11898810118988101,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share5_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.005776587493400931,
+    "lo": -0.0010569087056169519,
+    "hi": 0.013135668872643096,
+    "p": 0.0973902609739026,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share5_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007062510966707569,
+    "lo": -0.007961319513022288,
+    "hi": 0.021698870947165046,
+    "p": 0.3631636836316368,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "branch_share5_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.002082718288698715,
+    "lo": -0.017719358484832862,
+    "hi": 0.013564894342768568,
+    "p": 0.8045195480451954,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "route": {
+  "title": "Genre gradient kept out of parts of the shared encoder",
+  "n_tests": 8,
+  "n_exclude_zero_uncorrected": 5,
+  "n_holm_below_0.05": 3,
+  "rows": [
+   {
+    "comparison": "route_all_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.004121075433564325,
+    "lo": -0.010871975707203638,
+    "hi": 0.0030251000908355936,
+    "p": 0.256974302569743,
+    "p_holm": 0.770922907709229
+   },
+   {
+    "comparison": "route_all_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.012532685013809663,
+    "lo": 0.004505135245390701,
+    "hi": 0.02061781401780994,
+    "p": 0.001999800019998,
+    "p_holm": 0.011998800119988001
+   },
+   {
+    "comparison": "route_bottom_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007841182081855358,
+    "lo": -0.013829624106529345,
+    "hi": -0.001456001433358017,
+    "p": 0.018198180181981802,
+    "p_holm": 0.07279272072792721
+   },
+   {
+    "comparison": "route_bottom_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00881257836551863,
+    "lo": 0.0018503268113530267,
+    "hi": 0.01581974403661974,
+    "p": 0.0115988401159884,
+    "p_holm": 0.057994200579942
+   },
+   {
+    "comparison": "route_middle_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.015617567698590351,
+    "lo": -0.02208709317114812,
+    "hi": -0.008723268204918639,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0015998400159984002
+   },
+   {
+    "comparison": "route_middle_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0010361927487836375,
+    "lo": -0.006060908977129492,
+    "hi": 0.008052014470549726,
+    "p": 0.7623237676232377,
+    "p_holm": 0.770922907709229
+   },
+   {
+    "comparison": "route_top_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.012482906903836799,
+    "lo": -0.019339591476068906,
+    "hi": -0.005669447461085128,
+    "p": 0.000999900009999,
+    "p_holm": 0.006999300069993001
+   },
+   {
+    "comparison": "route_top_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00417085354353719,
+    "lo": -0.00307929726714323,
+    "hi": 0.011224923595716538,
+    "p": 0.261973802619738,
+    "p_holm": 0.770922907709229
+   }
+  ]
+ },
+ "drop": {
+  "title": "One kind of information removed in training",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 3,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "drop_duration_contrast",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.006856005601615478,
+    "lo": -0.003626428963084996,
+    "hi": 0.017113568296313934,
+    "p": 0.21237876212378762,
+    "p_holm": 0.4781521847815218
+   },
+   {
+    "comparison": "drop_duration_cost",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00979775484575851,
+    "lo": -0.01822314954929232,
+    "hi": -0.001550237059189087,
+    "p": 0.0217978202179782,
+    "p_holm": 0.0871912808719128
+   },
+   {
+    "comparison": "drop_part_contrast",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.005666878069343295,
+    "lo": -0.004052539890251537,
+    "hi": 0.014995960425817358,
+    "p": 0.25617438256174385,
+    "p_holm": 0.4781521847815218
+   },
+   {
+    "comparison": "drop_part_cost",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.010986882378030693,
+    "lo": -0.0189155096141038,
+    "hi": -0.0032026256155295086,
+    "p": 0.009599040095990401,
+    "p_holm": 0.05759424057594241
+   },
+   {
+    "comparison": "drop_register_contrast",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.007105961912524661,
+    "lo": -0.002403501230553831,
+    "hi": 0.016456893589766455,
+    "p": 0.1593840615938406,
+    "p_holm": 0.4781521847815218
+   },
+   {
+    "comparison": "drop_register_cost",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.009547798534849328,
+    "lo": -0.016607779134551963,
+    "hi": -0.002395874280346051,
+    "p": 0.011998800119988001,
+    "p_holm": 0.059994000599940006
+   }
+  ]
+ },
+ "readout": {
+  "title": "New read-outs on frozen encoders",
+  "n_tests": 9,
+  "n_exclude_zero_uncorrected": 5,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "readout_contrast_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.012054782808926912,
+    "lo": 0.003039494814898786,
+    "hi": 0.02118306386837969,
+    "p": 0.0103989601039896,
+    "p_holm": 0.06719328067193281
+   },
+   {
+    "comparison": "readout_contrast_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0008380812699000373,
+    "lo": -0.008213583776948924,
+    "hi": 0.009991674586157602,
+    "p": 0.8313168683131686,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "readout_encb1_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.008587420185487304,
+    "lo": -0.015030395955624035,
+    "hi": -0.00226468745744608,
+    "p": 0.009599040095990401,
+    "p_holm": 0.06719328067193281
+   },
+   {
+    "comparison": "readout_encb1_part_vs_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0013574798498293683,
+    "lo": -0.005751178889065978,
+    "hi": 0.008126765114364935,
+    "p": 0.6735326467353264,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "readout_encb3_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.003467362623439607,
+    "lo": -0.0035985835884252302,
+    "hi": 0.010453186322710075,
+    "p": 0.33296670332966705,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "readout_encb3_part_vs_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0021955611197294056,
+    "lo": -0.004191368357038397,
+    "hi": 0.008519520762770811,
+    "p": 0.48555144485551444,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "readout_gap_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.02167467409117385,
+    "lo": -0.028732346946253352,
+    "hi": -0.014606077597783762,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0017998200179982003
+   },
+   {
+    "comparison": "readout_gap_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00961989128224694,
+    "lo": -0.01783079808346622,
+    "hi": -0.0014136866225785845,
+    "p": 0.023397660233976603,
+    "p_holm": 0.11698830116988301
+   },
+   {
+    "comparison": "readout_gap_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.010457972552146977,
+    "lo": -0.01791920938445505,
+    "hi": -0.002991796153456231,
+    "p": 0.0065993400659934,
+    "p_holm": 0.0527947205279472
+   }
+  ]
+ },
+ "piece": {
+  "title": "Per-score loss and register overlap of the parts",
+  "n_tests": 2,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "piece_overlap",
+    "metric": "sharing: coefficient of the register overlap",
+    "seeds": 5,
+    "diff": 0.0070950661645702955,
+    "lo": -0.008105094208973838,
+    "hi": 0.022199038871936295,
+    "p": 0.32896710328967105,
+    "p_holm": 0.6579342065793421
+   },
+   {
+    "comparison": "piece_overlap",
+    "metric": "parts: coefficient of the register overlap",
+    "seeds": 5,
+    "diff": 0.0020529050530466025,
+    "lo": -0.013479763623837702,
+    "hi": 0.017645156600999194,
+    "p": 0.7797220277972203,
+    "p_holm": 0.7797220277972203
+   }
+  ]
+ },
+ "only": {
+  "title": "Genre loss training one block of the shared encoder only",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 4,
+  "n_holm_below_0.05": 4,
+  "rows": [
+   {
+    "comparison": "only_bottom_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.012709758613732025,
+    "lo": -0.019108891305070257,
+    "hi": -0.00579138933231919,
+    "p": 0.000999900009999,
+    "p_holm": 0.004999500049995
+   },
+   {
+    "comparison": "only_bottom_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0039440018336419636,
+    "lo": -0.0027122617988488804,
+    "hi": 0.011072669676604065,
+    "p": 0.24197580241975802,
+    "p_holm": 0.48395160483951605
+   },
+   {
+    "comparison": "only_middle_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0024015140641031607,
+    "lo": -0.008726402098466054,
+    "hi": 0.004270165937340749,
+    "p": 0.5005499450054994,
+    "p_holm": 0.5005499450054994
+   },
+   {
+    "comparison": "only_middle_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.014252246383270828,
+    "lo": 0.007114287084221504,
+    "hi": 0.021471953520622908,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "only_top_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007980694466816263,
+    "lo": -0.013784989939561685,
+    "hi": -0.00168152349465946,
+    "p": 0.013798620137986202,
+    "p_holm": 0.0463953604639536
+   },
+   {
+    "comparison": "only_top_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.008673065980557726,
+    "lo": 0.002006216796205349,
+    "hi": 0.015864822135198436,
+    "p": 0.0115988401159884,
+    "p_holm": 0.0463953604639536
+   }
+  ]
+ },
+ "newseed": {
+  "title": "Bottom block kept from the genre loss, seeds 5-9",
+  "n_tests": 3,
+  "n_exclude_zero_uncorrected": 2,
+  "n_holm_below_0.05": 2,
+  "rows": [
+   {
+    "comparison": "newseed_b3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.017271391016973503,
+    "lo": -0.02554267459810189,
+    "hi": -0.009176608734082516,
+    "p": 0.00039996000399960006,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "newseed_bottom_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.01141467356655046,
+    "lo": -0.019076750520526726,
+    "hi": -0.0037038194917604302,
+    "p": 0.0051994800519948,
+    "p_holm": 0.0103989601039896
+   },
+   {
+    "comparison": "newseed_bottom_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0058567174504230435,
+    "lo": -0.0016361497072180512,
+    "hi": 0.013647189367643411,
+    "p": 0.127987201279872,
+    "p_holm": 0.127987201279872
+   }
+  ]
+ },
+ "b4enc": {
+  "title": "New read-outs on the frozen encoders of B4",
+  "n_tests": 11,
+  "n_exclude_zero_uncorrected": 7,
+  "n_holm_below_0.05": 6,
+  "rows": [
+   {
+    "comparison": "b4enc_b4_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.06835375238013908,
+    "lo": 0.05657610125744402,
+    "hi": 0.08076350027408385,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0021997800219978004
+   },
+   {
+    "comparison": "b4enc_b4_part_vs_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.016345503510739934,
+    "lo": 0.00966201503194217,
+    "hi": 0.022771544094686572,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0021997800219978004
+   },
+   {
+    "comparison": "b4enc_b4i_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.04909301410803324,
+    "lo": 0.03326720294269016,
+    "hi": 0.0674690722368941,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0021997800219978004
+   },
+   {
+    "comparison": "b4enc_b4i_part_vs_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.014690267459507966,
+    "lo": 0.006587999283334561,
+    "hi": 0.02289100083498744,
+    "p": 0.0011998800119988001,
+    "p_holm": 0.007199280071992801
+   },
+   {
+    "comparison": "b4enc_contrast_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0027206722858660326,
+    "lo": -0.022040374332314396,
+    "hi": 0.017749872996568935,
+    "p": 0.7715228477152285,
+    "p_holm": 0.7983201679832017
+   },
+   {
+    "comparison": "b4enc_contrast_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.004485283177312893,
+    "lo": -0.006450359440327074,
+    "hi": 0.01512927830390452,
+    "p": 0.39916008399160086,
+    "p_holm": 0.7983201679832017
+   },
+   {
+    "comparison": "b4enc_flat_b4_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.05487710697605119,
+    "lo": -0.06712363375553712,
+    "hi": -0.04299467968232161,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0021997800219978004
+   },
+   {
+    "comparison": "b4enc_flat_b4i_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.05215643469018516,
+    "lo": -0.06976279021489204,
+    "hi": -0.037048249058752376,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0021997800219978004
+   },
+   {
+    "comparison": "b4enc_gap_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.024395346377039884,
+    "lo": -0.04187089596557484,
+    "hi": -0.004721165811865999,
+    "p": 0.015398460153984602,
+    "p_holm": 0.07699230076992301
+   },
+   {
+    "comparison": "b4enc_gap_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.005134608104934046,
+    "lo": -0.012494598928386277,
+    "hi": 0.002129189008724684,
+    "p": 0.16478352164783522,
+    "p_holm": 0.49435056494350565
+   },
+   {
+    "comparison": "b4enc_gap_shuf",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.006789844156166014,
+    "lo": -0.014199679540394684,
+    "hi": 0.000975591546981207,
+    "p": 0.08539146085391461,
+    "p_holm": 0.34156584341565843
+   }
+  ]
+ },
+ "dose": {
+  "title": "Strength of the genre gradient on the shared encoder",
+  "n_tests": 21,
+  "n_exclude_zero_uncorrected": 7,
+  "n_holm_below_0.05": 5,
+  "rows": [
+   {
+    "comparison": "dose_gs01_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.003579728999869136,
+    "lo": -0.009407275526374808,
+    "hi": 0.002734286422113666,
+    "p": 0.2755724427557244,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs01_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.007862361587800126,
+    "lo": -0.026752718130843775,
+    "hi": 0.011203290406794226,
+    "p": 0.40015998400159986,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs01_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0020629313667158145,
+    "lo": -0.015967271223301296,
+    "hi": 0.02212567796546235,
+    "p": 0.7633236676332367,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs01_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.013074031447504852,
+    "lo": 0.0060887209750275706,
+    "hi": 0.02045873953532256,
+    "p": 0.0011998800119988001,
+    "p_holm": 0.020397960203979604
+   },
+   {
+    "comparison": "dose_gs01_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.013752815021388809,
+    "lo": -0.03208996345347787,
+    "hi": 0.003511181338826616,
+    "p": 0.11038896110388961,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs01_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.01291401267970771,
+    "lo": -0.030319067864617168,
+    "hi": 0.00548120560419769,
+    "p": 0.1775822417758224,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs03_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0026992702979815597,
+    "lo": -0.009068464740685784,
+    "hi": 0.0039052075968517004,
+    "p": 0.44495550444955506,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs03_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.009021764919168729,
+    "lo": -0.00781016478784584,
+    "hi": 0.025866060463710767,
+    "p": 0.275972402759724,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs03_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.009095721053379302,
+    "lo": -0.009219674651434641,
+    "hi": 0.027965944264765483,
+    "p": 0.2973702629737026,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs03_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.013954490149392429,
+    "lo": 0.006691587343045963,
+    "hi": 0.02123731952151193,
+    "p": 0.0005999400059994001,
+    "p_holm": 0.010798920107989201
+   },
+   {
+    "comparison": "dose_gs03_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.003131311485580046,
+    "lo": -0.011360633836558573,
+    "hi": 0.017350269026899727,
+    "p": 0.6651334866513349,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs03_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.005881222993044222,
+    "lo": -0.02240409970752855,
+    "hi": 0.010855827605960352,
+    "p": 0.5233476652334766,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs3_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.046898970549366314,
+    "lo": -0.055454447766941715,
+    "hi": -0.037374175656499156,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "dose_gs3_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.01075984638959826,
+    "lo": -0.02653567312850794,
+    "hi": 0.005312884592702867,
+    "p": 0.1897810218978102,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs3_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0020068156599461484,
+    "lo": -0.018246386631009102,
+    "hi": 0.014218806991273383,
+    "p": 0.8091190880911909,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_gs3_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.030245210101992326,
+    "lo": -0.038679408264359026,
+    "hi": -0.021355046419712167,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "dose_gs3_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.016650299823186943,
+    "lo": -0.03191980388759526,
+    "hi": -0.0021989952652758772,
+    "p": 0.026797320267973202,
+    "p_holm": 0.42875712428757123
+   },
+   {
+    "comparison": "dose_gs3_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.016983759706369672,
+    "lo": -0.03413508173023025,
+    "hi": -0.0005011196889680432,
+    "p": 0.043795620437956206,
+    "p_holm": 0.6569343065693432
+   },
+   {
+    "comparison": "dose_trend",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.029032943820422763,
+    "lo": -0.035163777251441854,
+    "hi": -0.022789538440101106,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.004199580041995801
+   },
+   {
+    "comparison": "dose_trend",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.002409993969185731,
+    "lo": -0.013728287142783771,
+    "hi": 0.009956481776400718,
+    "p": 0.7091290870912909,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "dose_trend",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0011959255617433329,
+    "lo": -0.013249684454022134,
+    "hi": 0.009806481215765413,
+    "p": 0.7523247675232477,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "pcgrad": {
+  "title": "PCGrad on the shared encoder",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 1,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "pcgrad_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.01758252796634463,
+    "lo": -0.024590945966491383,
+    "hi": -0.010456285572912047,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "pcgrad_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007291680519524835,
+    "lo": -0.011407063051249763,
+    "hi": 0.02483324099643823,
+    "p": 0.44415558444155584,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "pcgrad_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.012918162711149483,
+    "lo": -0.0069899332702627265,
+    "hi": 0.030510332082096643,
+    "p": 0.21357864213578642,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "pcgrad_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0009287675189706412,
+    "lo": -0.007755844270591216,
+    "hi": 0.005791132460391599,
+    "p": 0.7817218278172183,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "pcgrad_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.001401227085936152,
+    "lo": -0.015015324398871292,
+    "hi": 0.015646862503219765,
+    "p": 0.8973102689731027,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "pcgrad_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0020587813352740403,
+    "lo": -0.019653653065370365,
+    "hi": 0.013243855180003952,
+    "p": 0.6763323667633236,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "b2route": {
+  "title": "Genre gradient kept out of the shared parameters of B2",
+  "n_tests": 30,
+  "n_exclude_zero_uncorrected": 21,
+  "n_holm_below_0.05": 19,
+  "rows": [
+   {
+    "comparison": "b2route_nopre_all_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00037222842735529227,
+    "lo": -0.005727258872279828,
+    "hi": 0.004975971350928583,
+    "p": 0.9179082091790821,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.08218500057858735,
+    "lo": -0.10795512308074241,
+    "hi": -0.0573684550175924,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.056796123998362064,
+    "lo": -0.08385266023002633,
+    "hi": -0.03554313729859968,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.019644324639658484,
+    "lo": 0.012908108881071481,
+    "hi": 0.025768840701789954,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.08819201224193146,
+    "lo": -0.11491468633919498,
+    "hi": -0.0637290937979565,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.07208516685193458,
+    "lo": -0.09862328319474299,
+    "hi": -0.05006677455584779,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_enc",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00019006065360249735,
+    "lo": -0.006360178759703833,
+    "hi": 0.005845699776255311,
+    "p": 0.9047095290470953,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_enc",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0019305257427986722,
+    "lo": -0.014024132899326816,
+    "hi": 0.01011930044183737,
+    "p": 0.7633236676332367,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_nopre_all_vs_enc",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.007173694893683552,
+    "lo": -0.018267209759956746,
+    "hi": 0.0033680843995406665,
+    "p": 0.1777822217778222,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00018216777375279491,
+    "lo": -0.005828700836328062,
+    "hi": 0.006070827847323844,
+    "p": 0.9911008899110089,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.08025447483578868,
+    "lo": -0.10592622986176908,
+    "hi": -0.056170799840129876,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.04962242910467851,
+    "lo": -0.07706359354522037,
+    "hi": -0.028511801650538533,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.01983438529326098,
+    "lo": 0.013002537433078536,
+    "hi": 0.02665633792718394,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.08626148649913279,
+    "lo": -0.11241610956662457,
+    "hi": -0.06214001308322387,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_nopre_enc_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.06491147195825103,
+    "lo": -0.09121148052957502,
+    "hi": -0.043219451759282754,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0013236572255935775,
+    "lo": -0.006690587304926434,
+    "hi": 0.004134645367691425,
+    "p": 0.6623337666233376,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.09650710302793242,
+    "lo": -0.1252286522515133,
+    "hi": -0.07032585021599036,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.06884761520044999,
+    "lo": -0.09514052041594527,
+    "hi": -0.04579001116847743,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.009369974811064608,
+    "lo": 0.0030399374320006114,
+    "hi": 0.015900595113681255,
+    "p": 0.0047995200479952005,
+    "p_holm": 0.0527947205279472
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.11027055279927717,
+    "lo": -0.1418018312157989,
+    "hi": -0.08118237169084022,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_all_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.07997635510312315,
+    "lo": -0.10684748131650036,
+    "hi": -0.05627914583380058,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_all_vs_enc",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0010567245098084266,
+    "lo": -0.00668046490856466,
+    "hi": 0.004593722149424103,
+    "p": 0.7433256674332567,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_pre_all_vs_enc",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.010992431582354412,
+    "lo": -0.02305342761671381,
+    "hi": 0.0004645189718902935,
+    "p": 0.058394160583941604,
+    "p_holm": 0.5255474452554745
+   },
+   {
+    "comparison": "b2route_pre_all_vs_enc",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.011562216971637868,
+    "lo": -0.022067821507895772,
+    "hi": -0.0002587223415825468,
+    "p": 0.0453954604539546,
+    "p_holm": 0.453954604539546
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0002669327157851509,
+    "lo": -0.005103761423666039,
+    "hi": 0.00475664436644662,
+    "p": 0.9255074492550744,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.085514671445578,
+    "lo": -0.11377084825462576,
+    "hi": -0.058625170891925114,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.05728539822881212,
+    "lo": -0.08454666786603986,
+    "hi": -0.034865711681777184,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b2",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.010426699320873034,
+    "lo": 0.004490730809878918,
+    "hi": 0.016605304134452714,
+    "p": 0.0013998600139986002,
+    "p_holm": 0.016798320167983202
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b2",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.09927812121692275,
+    "lo": -0.1300374748125659,
+    "hi": -0.07014614458115036,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "b2route_pre_enc_vs_b2",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.06841413813148528,
+    "lo": -0.09649619872851928,
+    "hi": -0.04512370773858468,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   }
+  ]
+ },
+ "vgenre": {
+  "title": "Genre read-out, genre alone",
+  "n_tests": 28,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "vg_nopre_bar_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.001581611954020623,
+    "lo": -0.018322555325711604,
+    "hi": 0.01592853546609813,
+    "p": 0.8881111888811118,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_bar_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006120443033805767,
+    "lo": -0.010365201583926356,
+    "hi": 0.02098880812682299,
+    "p": 0.49595040495950404,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_part_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00026460898028857205,
+    "lo": -0.01676533236773304,
+    "hi": 0.016885131332062226,
+    "p": 0.9577042295770423,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_part_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0013341030012261612,
+    "lo": -0.017851304265772357,
+    "hi": 0.014957725097910043,
+    "p": 0.80991900809919,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0021697561040133206,
+    "lo": -0.01379735825994748,
+    "hi": 0.01663730871903435,
+    "p": 0.8303169683031697,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0034820954642045265,
+    "lo": -0.017382633277724907,
+    "hi": 0.010550571838800841,
+    "p": 0.6399360063993601,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_bb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.005220468226883879,
+    "lo": -0.011138622212640465,
+    "hi": 0.02068449545511604,
+    "p": 0.5395460453954605,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_bb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00031815876818575006,
+    "lo": -0.015272583423169676,
+    "hi": 0.016214050933722673,
+    "p": 0.9611038896110389,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0005881441499926976,
+    "lo": -0.014839289600820756,
+    "hi": 0.01587590682541731,
+    "p": 0.9493050694930507,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0026383475696012404,
+    "lo": -0.01364357390803196,
+    "hi": 0.017746068709100456,
+    "p": 0.8133186681331867,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0008527531302812696,
+    "lo": -0.016077695444887363,
+    "hi": 0.01683675336581304,
+    "p": 0.8949105089491051,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.003972450570827402,
+    "lo": -0.011365299189386304,
+    "hi": 0.019500948085135594,
+    "p": 0.6177382261773823,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_pp",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 5.0487253522413233e-05,
+    "lo": -0.016728039833331584,
+    "hi": 0.015610781987858577,
+    "p": 0.9965003499650035,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_nopre_pb_vs_pp",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00044652453431792694,
+    "lo": -0.014300988841144426,
+    "hi": 0.01437030641825292,
+    "p": 0.9847015298470153,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_bar_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0031040623104534038,
+    "lo": -0.014042305827215787,
+    "hi": 0.020153201718408325,
+    "p": 0.7447255274472553,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_bar_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001281936690098906,
+    "lo": -0.011665092633554036,
+    "hi": 0.013638726265380418,
+    "p": 0.8791120887911209,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_part_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.006222307291397111,
+    "lo": -0.010003783947988856,
+    "hi": 0.02207745737310509,
+    "p": 0.4647535246475352,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_part_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.003293501601272175,
+    "lo": -0.010045362116536116,
+    "hi": 0.016622084177712736,
+    "p": 0.6547345265473453,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0069563404096354975,
+    "lo": -0.013095141264705863,
+    "hi": 0.025951414630835595,
+    "p": 0.5027497250274973,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006367083533240503,
+    "lo": -0.008085207623461283,
+    "hi": 0.020652509748477918,
+    "p": 0.37716228377162286,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_bb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0026625401695541395,
+    "lo": -0.02421783093891293,
+    "hi": 0.017854214538782033,
+    "p": 0.7937206279372063,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_bb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005665139983941803,
+    "lo": -0.009366298850374936,
+    "hi": 0.019513091821253596,
+    "p": 0.48855114488551143,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.010060402720088901,
+    "lo": -0.009815605927667153,
+    "hi": 0.02865749071869859,
+    "p": 0.3163683631636836,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007649020223339409,
+    "lo": -0.007287414652109987,
+    "hi": 0.02271798242372667,
+    "p": 0.3311668833116688,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.00383809542869179,
+    "lo": -0.015435894762275148,
+    "hi": 0.02197065329674802,
+    "p": 0.6895310468953104,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.004355518622067234,
+    "lo": -0.009760877392983546,
+    "hi": 0.01773122688356178,
+    "p": 0.5367463253674633,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_pp",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.003412432850101177,
+    "lo": -0.02272360646342329,
+    "hi": 0.013943435313713002,
+    "p": 0.7277272272772722,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vg_pre_pb_vs_pp",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0027591005947894542,
+    "lo": -0.016077238866116856,
+    "hi": 0.011903460462660354,
+    "p": 0.7173282671732827,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "vinst": {
+  "title": "Instrument read-out, instruments alone",
+  "n_tests": 8,
+  "n_exclude_zero_uncorrected": 3,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "vi_nopre_bar_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0026438319465819093,
+    "lo": -0.008622404167173721,
+    "hi": 0.0037567742878836232,
+    "p": 0.4393560643935606,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vi_nopre_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.009681517376846305,
+    "lo": 0.002927478171875664,
+    "hi": 0.016565679812606354,
+    "p": 0.007799220077992201,
+    "p_holm": 0.05459454054594541
+   },
+   {
+    "comparison": "vi_nopre_pb_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.011462921952305027,
+    "lo": 0.004175373697708815,
+    "hi": 0.018989239742069355,
+    "p": 0.0015998400159984002,
+    "p_holm": 0.012798720127987202
+   },
+   {
+    "comparison": "vi_nopre_pb_vs_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0017814045754587227,
+    "lo": -0.004790184559540553,
+    "hi": 0.008084127398918955,
+    "p": 0.6075392460753924,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vi_pre_bar_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.001739641755222121,
+    "lo": -0.003620354209531426,
+    "hi": 0.007389190650892588,
+    "p": 0.5187481251874813,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vi_pre_part_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0055659882311909215,
+    "lo": -0.0009701140999018198,
+    "hi": 0.011858895524934132,
+    "p": 0.08799120087991201,
+    "p_holm": 0.43995600439956006
+   },
+   {
+    "comparison": "vi_pre_pb_vs_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0081287808945264,
+    "lo": 0.0018243471177033677,
+    "hi": 0.014335762959418167,
+    "p": 0.011998800119988001,
+    "p_holm": 0.071992800719928
+   },
+   {
+    "comparison": "vi_pre_pb_vs_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.002562792663335478,
+    "lo": -0.0034989544736411774,
+    "hi": 0.009045370413803827,
+    "p": 0.40475952404759524,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "vshare": {
+  "title": "Sharing effect under each read-out",
+  "n_tests": 24,
+  "n_exclude_zero_uncorrected": 4,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "vs_nopre_genre_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01942742895462224,
+    "lo": 0.0014958632773359158,
+    "hi": 0.037500017335486815,
+    "p": 0.0337966203379662,
+    "p_holm": 0.7435256474352565
+   },
+   {
+    "comparison": "vs_nopre_genre_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.009154942409273226,
+    "lo": -0.004116723799881048,
+    "hi": 0.025471379652697697,
+    "p": 0.1643835616438356,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011680818436453577,
+    "lo": -0.005301912926307664,
+    "hi": 0.029524887310851206,
+    "p": 0.16778322167783222,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.010532427713830173,
+    "lo": -0.005389763339052195,
+    "hi": 0.02839488780972673,
+    "p": 0.17318268173182683,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.008426219861689732,
+    "lo": -0.010629443811428574,
+    "hi": 0.026535688244275445,
+    "p": 0.3785621437856214,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.011318483978799032,
+    "lo": -0.005455504046203326,
+    "hi": 0.028451633751118487,
+    "p": 0.17318268173182683,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_pb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011519868113257836,
+    "lo": -0.007544048694667572,
+    "hi": 0.03000777309318211,
+    "p": 0.2333766623337666,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_genre_pb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.01563386321813992,
+    "lo": -0.0008782654468450196,
+    "hi": 0.03076451684171974,
+    "p": 0.064993500649935,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_inst_bar",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.005774474337918667,
+    "lo": -0.01238487091075682,
+    "hi": -0.00013861115543890225,
+    "p": 0.043795620437956206,
+    "p_holm": 0.9197080291970803
+   },
+   {
+    "comparison": "vs_nopre_inst_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.012508662132560855,
+    "lo": -0.019021642365283916,
+    "hi": -0.0056693078361094666,
+    "p": 0.0011998800119988001,
+    "p_holm": 0.028797120287971205
+   },
+   {
+    "comparison": "vs_nopre_inst_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.003518454890481859,
+    "lo": -0.010105935439575492,
+    "hi": 0.003384411667356604,
+    "p": 0.3003699630036996,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_nopre_inst_pb",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.005095251330510475,
+    "lo": -0.011559521573811756,
+    "hi": 0.0013452832249869495,
+    "p": 0.1277872212778722,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0008341567070787592,
+    "lo": -0.019212370464040958,
+    "hi": 0.020531364304087217,
+    "p": 0.9443055694430557,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.003963829293146814,
+    "lo": -0.00911554250695121,
+    "hi": 0.018413748904517423,
+    "p": 0.5237476252374762,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_flat",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007651448069411759,
+    "lo": -0.009896387197945814,
+    "hi": 0.0243401491254922,
+    "p": 0.403959604039596,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_flat",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00973970652451095,
+    "lo": -0.005769548518758728,
+    "hi": 0.023967458494474493,
+    "p": 0.21697830216978303,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011965940675201847,
+    "lo": -0.0050742564207106,
+    "hi": 0.02986428678450784,
+    "p": 0.16778322167783222,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007914859638691485,
+    "lo": -0.006043551765467793,
+    "hi": 0.024991253652498772,
+    "p": 0.24497550244975502,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_pb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.004976030255982922,
+    "lo": -0.014733319288223676,
+    "hi": 0.02658916809231742,
+    "p": 0.6161383861613838,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_genre_pb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007845271973359436,
+    "lo": -0.007302416481403731,
+    "hi": 0.0265817825239528,
+    "p": 0.26277372262773724,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_inst_bar",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.008804875755572095,
+    "lo": -0.01617006860225508,
+    "hi": -0.001477632389285315,
+    "p": 0.0187981201879812,
+    "p_holm": 0.4323567643235676
+   },
+   {
+    "comparison": "vs_pre_inst_flat",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00541666947239039,
+    "lo": -0.011846547994124343,
+    "hi": 0.0010567499701765305,
+    "p": 0.09719028097190281,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_inst_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0005496118375493131,
+    "lo": -0.007052132588249199,
+    "hi": 0.005916565352889529,
+    "p": 0.8403159684031597,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vs_pre_inst_pb",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0031125762240147292,
+    "lo": -0.009541001047037919,
+    "hi": 0.0030223024377499983,
+    "p": 0.30016998300169984,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "vinter": {
+  "title": "Does the read-out change the sharing effect",
+  "n_tests": 18,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "vx_nopre_genre_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007746610518168662,
+    "lo": -0.0170676872510735,
+    "hi": 0.0317192902813688,
+    "p": 0.5729427057294271,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_genre_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0013774853045569468,
+    "lo": -0.02273991456721517,
+    "hi": 0.020376592842556617,
+    "p": 0.8995100489951005,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_genre_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.003254598574763845,
+    "lo": -0.026508976401840096,
+    "hi": 0.018370915840553496,
+    "p": 0.7391260873912608,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_genre_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0007860562649688596,
+    "lo": -0.02312016520920546,
+    "hi": 0.02225045147169933,
+    "p": 0.9963003699630038,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_genre_pb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.00016095032319574099,
+    "lo": -0.026342318905347488,
+    "hi": 0.025138582266633736,
+    "p": 0.9619038096190381,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_genre_pb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005101435504309748,
+    "lo": -0.018834826878428926,
+    "hi": 0.02575919539716297,
+    "p": 0.7143285671432856,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_inst_bar",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.006734187794642188,
+    "lo": -0.0024311567047314324,
+    "hi": 0.01486361770518973,
+    "p": 0.15998400159984003,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_inst_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.008990207242078996,
+    "lo": -0.0002236573362033643,
+    "hi": 0.018092395286279185,
+    "p": 0.056394360563943605,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_nopre_inst_pb",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00741341080205038,
+    "lo": -0.0018873883929625996,
+    "hi": 0.016373375622862448,
+    "p": 0.11098890110988902,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_bar",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.006817291362333,
+    "lo": -0.03174164276451921,
+    "hi": 0.017870851671137063,
+    "p": 0.5985401459854015,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_bar",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.005775877231364135,
+    "lo": -0.024233464515591715,
+    "hi": 0.014982618915711763,
+    "p": 0.6181381861813818,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_part",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.004314492605790088,
+    "lo": -0.017446549257826023,
+    "hi": 0.026663840442271755,
+    "p": 0.6755324467553244,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_part",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0018248468858194644,
+    "lo": -0.02018481300205891,
+    "hi": 0.019724819859644072,
+    "p": 0.9821017898210179,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_pb",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0026754178134288376,
+    "lo": -0.02699591297968129,
+    "hi": 0.023581132123775477,
+    "p": 0.8697130286971303,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_genre_pb",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0018944345511515137,
+    "lo": -0.022696495648267256,
+    "hi": 0.023044078367008447,
+    "p": 0.9807019298070193,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_inst_bar",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.003388206283181705,
+    "lo": -0.012460804866521628,
+    "hi": 0.00563504020133883,
+    "p": 0.44935506449355067,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_inst_part",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0048670576348410766,
+    "lo": -0.00366930277397004,
+    "hi": 0.013223726013826757,
+    "p": 0.265973402659734,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vx_pre_inst_pb",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0023040932483756604,
+    "lo": -0.006321271231357922,
+    "hi": 0.010852067582027855,
+    "p": 0.6217378262173783,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "vdual": {
+  "title": "Dual view: part+bar for both tasks",
+  "n_tests": 30,
+  "n_exclude_zero_uncorrected": 5,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "vd_nopre_dual_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.004887765628390772,
+    "lo": -0.0021302181061259445,
+    "hi": 0.012237422450793997,
+    "p": 0.1745825417458254,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.01895538452426404,
+    "lo": 0.0013618311009450826,
+    "hi": 0.037406363536203184,
+    "p": 0.0347965203479652,
+    "p_holm": 0.9047095290470952
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.02180541454114915,
+    "lo": 0.0051292965369789025,
+    "hi": 0.041405902534049126,
+    "p": 0.011398860113988602,
+    "p_holm": 0.33056694330566944
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.02154152607576476,
+    "lo": 0.01355667489962078,
+    "hi": 0.02937247025508255,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.005999400059994001
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.013064931090675358,
+    "lo": -0.005378122658697362,
+    "hi": 0.03046299745414565,
+    "p": 0.16318368163183683,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006828470494725625,
+    "lo": -0.011641241024329906,
+    "hi": 0.02672743162671726,
+    "p": 0.41435856414358563,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0012752968579736734,
+    "lo": -0.0077360648041705175,
+    "hi": 0.005039654283703521,
+    "p": 0.6875312468753124,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0011095675236624247,
+    "lo": -0.018221353431403155,
+    "hi": 0.02008089165459139,
+    "p": 0.8999100089991001,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_dual_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006530029098070156,
+    "lo": -0.009435693267995177,
+    "hi": 0.025124800534549862,
+    "p": 0.39036096390360964,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0034693638917953074,
+    "lo": -0.010263181106004809,
+    "hi": 0.003086235455732314,
+    "p": 0.28057194280571945,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.00046390293557135864,
+    "lo": -0.016831790855382483,
+    "hi": 0.01762274375114067,
+    "p": 0.9245075492450755,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001216360209624845,
+    "lo": -0.013208068539127527,
+    "hi": 0.014112234629463705,
+    "p": 0.9277072292770723,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_dual",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.002194067033821634,
+    "lo": -0.008342269032017183,
+    "hi": 0.004280163008219797,
+    "p": 0.47855214478552144,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_dual",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0006456645880910661,
+    "lo": -0.018170800082302877,
+    "hi": 0.017506589224539605,
+    "p": 0.9435056494350565,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_nopre_shared_vs_dual",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.005313668888445311,
+    "lo": -0.024936884272769074,
+    "hi": 0.010919201029173986,
+    "p": 0.43515648435156484,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0030820658657313427,
+    "lo": -0.0040529887783177145,
+    "hi": 0.009451939008869393,
+    "p": 0.39676032396760325,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.008144788722962759,
+    "lo": -0.01046632958956663,
+    "hi": 0.02517615838822965,
+    "p": 0.38676132386761325,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.010850042278903849,
+    "lo": -0.005570651444061291,
+    "hi": 0.02824325554770472,
+    "p": 0.1887811218878112,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.008601824087955068,
+    "lo": 0.001061310893351142,
+    "hi": 0.015447828919750937,
+    "p": 0.028597140285971403,
+    "p_holm": 0.8007199280071993
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.006617878099917984,
+    "lo": -0.026769734321777313,
+    "hi": 0.013320026601176658,
+    "p": 0.4941505849415059,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.00014143585900178168,
+    "lo": -0.017608709482860807,
+    "hi": 0.01784964598107927,
+    "p": 0.9753024697530247,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.0019343105279102657,
+    "lo": -0.008311803338263235,
+    "hi": 0.0042283673414931396,
+    "p": 0.533946605339466,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.004206569705430596,
+    "lo": -0.015327244665222315,
+    "hi": 0.023055158993907324,
+    "p": 0.6717328267173283,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_dual_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005604276295658128,
+    "lo": -0.010602778336518383,
+    "hi": 0.021547765838870685,
+    "p": 0.47315268473152683,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_shared_vs_b4",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.006387592108072826,
+    "lo": -0.012205315522212466,
+    "hi": -0.0005568212788859042,
+    "p": 0.032396760323967606,
+    "p_holm": 0.8747125287471254
+   },
+   {
+    "comparison": "vd_pre_shared_vs_b4",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.011805555290112124,
+    "lo": -0.005977916743926214,
+    "hi": 0.02974227696792538,
+    "p": 0.20337966203379662,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_shared_vs_b4",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.005441121841038232,
+    "lo": -0.009348485176744019,
+    "hi": 0.020030960344888167,
+    "p": 0.44475552444755523,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_shared_vs_dual",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.00445328158016256,
+    "lo": -0.010490712714079059,
+    "hi": 0.0019775539610829467,
+    "p": 0.1713828617138286,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_shared_vs_dual",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.007598985584681528,
+    "lo": -0.0099969036799699,
+    "hi": 0.026541258734151415,
+    "p": 0.41215878412158785,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "vd_pre_shared_vs_dual",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.00016315445461989597,
+    "lo": -0.01678780357180246,
+    "hi": 0.016273583783531876,
+    "p": 0.9927007299270073,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "seqgenre": {
+  "title": "Sequential transfer: instruments, then genre",
+  "n_tests": 12,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "sg_nopre_i2g_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.00204058741147628,
+    "lo": -0.016461901401732534,
+    "hi": 0.01929145498881704,
+    "p": 0.8549145085491451,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_nopre_i2g_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.007221002295979995,
+    "lo": -0.011367423813748612,
+    "hi": 0.024806024144386776,
+    "p": 0.46595340465953405,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_nopre_i2g_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0038498660221124026,
+    "lo": -0.021698841026672366,
+    "hi": 0.0120681878586317,
+    "p": 0.5805419458054195,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_nopre_i2g_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.007755941750443529,
+    "lo": -0.025368057189777207,
+    "hi": 0.00882533672991264,
+    "p": 0.33056694330566944,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_nopre_i2g_vs_g2g",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.013237478202254627,
+    "lo": -0.005333598111892608,
+    "hi": 0.03200967921383081,
+    "p": 0.17218278172182783,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_nopre_i2g_vs_g2g",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.010927088060447288,
+    "lo": -0.00799295169834721,
+    "hi": 0.02945029784125181,
+    "p": 0.24037596240375964,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0034630453578189946,
+    "lo": -0.021050709690724034,
+    "hi": 0.013718113084770662,
+    "p": 0.6759324067593241,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.001104883252881661,
+    "lo": -0.012961375082317313,
+    "hi": 0.01702441800629898,
+    "p": 0.8305169483051695,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_b3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.018225712180699738,
+    "lo": -0.036711489946174826,
+    "hi": 0.00042081121983289467,
+    "p": 0.054594540545945404,
+    "p_holm": 0.6551344865513449
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_b3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.009603723167020406,
+    "lo": -0.023862703717059962,
+    "hi": 0.004879952659561129,
+    "p": 0.20617938206179381,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_g2g",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.009640592057405695,
+    "lo": -0.027735638632616206,
+    "hi": 0.009023643223044624,
+    "p": 0.34056594340565943,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sg_pre_i2g_vs_g2g",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.003135085629541956,
+    "lo": -0.017948072199560388,
+    "hi": 0.013219853335268563,
+    "p": 0.7347265273472653,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "seqinst": {
+  "title": "Sequential transfer: genre, then instruments",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 1,
+  "n_holm_below_0.05": 1,
+  "rows": [
+   {
+    "comparison": "si_nopre_g2i_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.013813626087392339,
+    "lo": -0.020141044247317698,
+    "hi": -0.007213323002304055,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "si_nopre_g2i_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0028401343599816498,
+    "lo": -0.004253871408872828,
+    "hi": 0.01002428203017968,
+    "p": 0.44555544445555445,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "si_nopre_g2i_vs_i2i",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.005053219439044354,
+    "lo": -0.012446154096568856,
+    "hi": 0.0027182212596208867,
+    "p": 0.18898110188981102,
+    "p_holm": 0.7559244075592441
+   },
+   {
+    "comparison": "si_pre_g2i_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.004590857889364308,
+    "lo": -0.010165290897487956,
+    "hi": 0.0009491378363172219,
+    "p": 0.10318968103189681,
+    "p_holm": 0.515948405159484
+   },
+   {
+    "comparison": "si_pre_g2i_vs_b3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.000928900332859417,
+    "lo": -0.005226695477265525,
+    "hi": 0.007277074446498327,
+    "p": 0.7415258474152585,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "si_pre_g2i_vs_i2i",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0027295201449845097,
+    "lo": -0.004106776526223266,
+    "hi": 0.009472290781709457,
+    "p": 0.43615638436156384,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "seqfrozen": {
+  "title": "Encoder of the other task, frozen",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 6,
+  "n_holm_below_0.05": 6,
+  "rows": [
+   {
+    "comparison": "sf_nopre_g2ifz_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.20576195329278535,
+    "lo": -0.22118562542091455,
+    "hi": -0.1879100380029275,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "sf_nopre_i2gfz_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0518804018847584,
+    "lo": -0.07501549251160734,
+    "hi": -0.030540877668112542,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "sf_nopre_i2gfz_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.03562432467223842,
+    "lo": -0.060048191867440405,
+    "hi": -0.015099539894614072,
+    "p": 0.001999800019998,
+    "p_holm": 0.001999800019998
+   },
+   {
+    "comparison": "sf_pre_g2ifz_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.17796534880564074,
+    "lo": -0.19083815333663465,
+    "hi": -0.16388498134712357,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "sf_pre_i2gfz_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.07373005016569512,
+    "lo": -0.09971003006833161,
+    "hi": -0.050552309270598,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0011998800119988001
+   },
+   {
+    "comparison": "sf_pre_i2gfz_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0523591463586518,
+    "lo": -0.07558916174068855,
+    "hi": -0.031353185083372447,
+    "p": 0.00039996000399960006,
+    "p_holm": 0.0011998800119988001
+   }
+  ]
+ },
+ "seqbudget": {
+  "title": "Second round on the same task",
+  "n_tests": 6,
+  "n_exclude_zero_uncorrected": 2,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "sb_nopre_g2g_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.011196890790778347,
+    "lo": -0.02634612867997804,
+    "hi": 0.0037137441823786063,
+    "p": 0.1381861813818618,
+    "p_holm": 0.5527447255274472
+   },
+   {
+    "comparison": "sb_nopre_g2g_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.003706085764467293,
+    "lo": -0.021163300273196146,
+    "hi": 0.012576980128543828,
+    "p": 0.6085391460853915,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sb_nopre_i2i_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.008760406648347985,
+    "lo": -0.015106755673664683,
+    "hi": -0.0023306211800399046,
+    "p": 0.008799120087991202,
+    "p_holm": 0.05279472052794721
+   },
+   {
+    "comparison": "sb_pre_g2g_vs_b1",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0061775466995867,
+    "lo": -0.008031127026827298,
+    "hi": 0.019592749226222426,
+    "p": 0.42495750424957507,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sb_pre_g2g_vs_b1",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.004239968882423617,
+    "lo": -0.007870579049677189,
+    "hi": 0.01739129965970991,
+    "p": 0.49755024497550243,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "sb_pre_i2i_vs_b1",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": -0.007320378034348818,
+    "lo": -0.01338077018455933,
+    "hi": -0.0013182462616816413,
+    "p": 0.018998100189981004,
+    "p_holm": 0.09499050094990502
+   }
+  ]
+ },
+ "featfz": {
+  "title": "Score-level contrastive pretraining: frozen encoder, new read-out",
+  "n_tests": 9,
+  "n_exclude_zero_uncorrected": 4,
+  "n_holm_below_0.05": 4,
+  "rows": [
+   {
+    "comparison": "fz_con_vs_ctl",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.02508088594017166,
+    "lo": 0.017567418399246727,
+    "hi": 0.032002825259931464,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0017998200179982003
+   },
+   {
+    "comparison": "fz_con_vs_ctl",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.017265482121483322,
+    "lo": 0.005429917731239277,
+    "hi": 0.028539006979131403,
+    "p": 0.005599440055994401,
+    "p_holm": 0.033596640335966405
+   },
+   {
+    "comparison": "fz_con_vs_ctl",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.006503686997716529,
+    "lo": -0.005668444713441927,
+    "hi": 0.019016190856199162,
+    "p": 0.2833716628337166,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fz_con_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.027142056143516058,
+    "lo": 0.02012289109670496,
+    "hi": 0.03350546114635063,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.0017998200179982003
+   },
+   {
+    "comparison": "fz_con_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.017467814447432006,
+    "lo": 0.005804414144338468,
+    "hi": 0.02894242420505939,
+    "p": 0.004399560043995601,
+    "p_holm": 0.030796920307969204
+   },
+   {
+    "comparison": "fz_con_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.008107375560956809,
+    "lo": -0.005075299397598423,
+    "hi": 0.021152774078367874,
+    "p": 0.2333766623337666,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fz_ctl_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.002061170203344398,
+    "lo": -0.004002497032749447,
+    "hi": 0.007907916232680837,
+    "p": 0.45155484451554845,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fz_ctl_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.00020233232594868422,
+    "lo": -0.00851260447076418,
+    "hi": 0.009180477025310435,
+    "p": 0.9639036096390361,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fz_ctl_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0016036885632402798,
+    "lo": -0.00797941847293589,
+    "hi": 0.01071843156173161,
+    "p": 0.7557244275572442,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "featft": {
+  "title": "Score-level contrastive pretraining: single-task models, fine-tuned",
+  "n_tests": 9,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "ft_con_vs_ctl",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.000426397473585749,
+    "lo": -0.005185384656046388,
+    "hi": 0.0061684843394480705,
+    "p": 0.8609139086091391,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ft_con_vs_ctl",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.003361416810652107,
+    "lo": -0.012269130332921473,
+    "hi": 0.018140786151453127,
+    "p": 0.6997300269973002,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ft_con_vs_ctl",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.002395131485864954,
+    "lo": -0.013813165246540617,
+    "hi": 0.016321734491701267,
+    "p": 0.8409159084091591,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ft_con_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0026004697727365356,
+    "lo": -0.0026336662951738253,
+    "hi": 0.007827342745701814,
+    "p": 0.3213678632136786,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ft_con_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.013770307284558858,
+    "lo": -0.0023840091485391674,
+    "hi": 0.029252187696685663,
+    "p": 0.096990300969903,
+    "p_holm": 0.8729127087291271
+   },
+   {
+    "comparison": "ft_con_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.011047769994710133,
+    "lo": -0.00236138600179865,
+    "hi": 0.02417559279194449,
+    "p": 0.10918908109189081,
+    "p_holm": 0.8729127087291271
+   },
+   {
+    "comparison": "ft_ctl_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0021740722991507866,
+    "lo": -0.003594528564919308,
+    "hi": 0.007835909258286512,
+    "p": 0.46135386461353867,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "ft_ctl_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.010408890473906751,
+    "lo": -0.001986577169670995,
+    "hi": 0.023525486610534687,
+    "p": 0.098990100989901,
+    "p_holm": 0.8729127087291271
+   },
+   {
+    "comparison": "ft_ctl_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.008652638508845178,
+    "lo": -0.003797280961130732,
+    "hi": 0.022950559973506576,
+    "p": 0.16978302169783022,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "featjoint": {
+  "title": "Score-level contrastive pretraining: joint model B3",
+  "n_tests": 9,
+  "n_exclude_zero_uncorrected": 0,
+  "n_holm_below_0.05": 0,
+  "rows": [
+   {
+    "comparison": "fj_con_vs_ctl",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00358822420564453,
+    "lo": -0.002016200922940567,
+    "hi": 0.008700647892722095,
+    "p": 0.20177982201779823,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_con_vs_ctl",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": 0.0041882240872915255,
+    "lo": -0.013136833680901265,
+    "hi": 0.023367091694029892,
+    "p": 0.5923407659234077,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_con_vs_ctl",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0038874892847966525,
+    "lo": -0.02000036891171654,
+    "hi": 0.01143501030314738,
+    "p": 0.6521347865213478,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_con_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.0039122663434959515,
+    "lo": -0.0018506372512915672,
+    "hi": 0.009610808478112593,
+    "p": 0.17838216178382163,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_con_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.0014533798099127804,
+    "lo": -0.020839670081789927,
+    "hi": 0.018955475214770617,
+    "p": 0.9131086891310869,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_con_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": -0.0024442688994570916,
+    "lo": -0.01774142203046135,
+    "hi": 0.012263076633970287,
+    "p": 0.8055194480551945,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_ctl_vs_v3",
+    "metric": "Instrument macro-AP",
+    "seeds": 5,
+    "diff": 0.00032404213785142133,
+    "lo": -0.005057366914387096,
+    "hi": 0.0059231011847513315,
+    "p": 0.8717128287171283,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_ctl_vs_v3",
+    "metric": "Genre macro-AP (top 5)",
+    "seeds": 5,
+    "diff": -0.005641603897204306,
+    "lo": -0.024268071775721038,
+    "hi": 0.012491160262078528,
+    "p": 0.5047495250474953,
+    "p_holm": 1.0
+   },
+   {
+    "comparison": "fj_ctl_vs_v3",
+    "metric": "Genre macro-AP (all 10)",
+    "seeds": 5,
+    "diff": 0.0014432203853395609,
+    "lo": -0.013281565171332632,
+    "hi": 0.016477177738756225,
+    "p": 0.8247175282471753,
+    "p_holm": 1.0
+   }
+  ]
+ }
+}

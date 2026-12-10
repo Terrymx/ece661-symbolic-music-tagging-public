@@ -1,0 +1,45 @@
+pcgrad on the shared encoder (5,110,016 parameters)
+b3 seed=0 params=5.25M train=39869 labelled={'inst': 39869, 'genre': 25582} distinct={'inst': 39869, 'genre': 25582} steps/epoch=623 globals=True eval_windows=4
+epoch  1    103s  loss inst=0.5523 genre=0.4322  val mAP inst=0.5446 genre=0.2171
+          pcgrad: 314 of 623 steps projected, mean cosine +0.0238, 0.0905 of the gradient norm taken out
+epoch  2    102s  loss inst=0.3788 genre=0.3462  val mAP inst=0.6180 genre=0.2260
+          pcgrad: 198 of 623 steps projected, mean cosine +0.0585, 0.0754 of the gradient norm taken out
+epoch  3    102s  loss inst=0.3433 genre=0.3237  val mAP inst=0.6438 genre=0.2544
+          pcgrad: 198 of 623 steps projected, mean cosine +0.0513, 0.0562 of the gradient norm taken out
+epoch  4    100s  loss inst=0.3232 genre=0.3075  val mAP inst=0.6504 genre=0.2716
+          pcgrad: 205 of 623 steps projected, mean cosine +0.0449, 0.0538 of the gradient norm taken out
+epoch  5    100s  loss inst=0.3092 genre=0.2942  val mAP inst=0.6684 genre=0.2667
+          pcgrad: 181 of 623 steps projected, mean cosine +0.0429, 0.0502 of the gradient norm taken out
+epoch  6    100s  loss inst=0.2970 genre=0.2823  val mAP inst=0.6807 genre=0.2653
+          pcgrad: 206 of 623 steps projected, mean cosine +0.0366, 0.0466 of the gradient norm taken out
+epoch  7    102s  loss inst=0.2873 genre=0.2689  val mAP inst=0.6890 genre=0.2764
+          pcgrad: 198 of 623 steps projected, mean cosine +0.0352, 0.0371 of the gradient norm taken out
+epoch  8    102s  loss inst=0.2783 genre=0.2556  val mAP inst=0.6922 genre=0.2882
+          pcgrad: 199 of 623 steps projected, mean cosine +0.0257, 0.0429 of the gradient norm taken out
+epoch  9    100s  loss inst=0.2689 genre=0.2398  val mAP inst=0.6964 genre=0.2951
+          pcgrad: 206 of 623 steps projected, mean cosine +0.0259, 0.0353 of the gradient norm taken out
+epoch 10    100s  loss inst=0.2613 genre=0.2266  val mAP inst=0.7017 genre=0.2853
+          pcgrad: 247 of 623 steps projected, mean cosine +0.0177, 0.0342 of the gradient norm taken out
+epoch 11    102s  loss inst=0.2538 genre=0.2104  val mAP inst=0.7023 genre=0.2883
+          pcgrad: 239 of 623 steps projected, mean cosine +0.0190, 0.0333 of the gradient norm taken out
+epoch 12    200s  loss inst=0.2474 genre=0.1958  val mAP inst=0.7067 genre=0.2939
+          pcgrad: 264 of 623 steps projected, mean cosine +0.0133, 0.0314 of the gradient norm taken out
+epoch 13    202s  loss inst=0.2418 genre=0.1829  val mAP inst=0.7051 genre=0.2810
+          pcgrad: 238 of 623 steps projected, mean cosine +0.0158, 0.0285 of the gradient norm taken out
+epoch 14    101s  loss inst=0.2351 genre=0.1712  val mAP inst=0.7052 genre=0.2894
+          pcgrad: 260 of 623 steps projected, mean cosine +0.0142, 0.0276 of the gradient norm taken out
+epoch 15     99s  loss inst=0.2305 genre=0.1633  val mAP inst=0.7066 genre=0.2859
+          pcgrad: 277 of 623 steps projected, mean cosine +0.0097, 0.0290 of the gradient norm taken out
+epoch 16    102s  loss inst=0.2265 genre=0.1520  val mAP inst=0.7047 genre=0.2834
+          pcgrad: 266 of 623 steps projected, mean cosine +0.0082, 0.0282 of the gradient norm taken out
+epoch 17    102s  loss inst=0.2231 genre=0.1475  val mAP inst=0.7068 genre=0.2915
+          pcgrad: 266 of 623 steps projected, mean cosine +0.0084, 0.0276 of the gradient norm taken out
+epoch 18    102s  loss inst=0.2211 genre=0.1443  val mAP inst=0.7056 genre=0.2916
+          pcgrad: 258 of 623 steps projected, mean cosine +0.0090, 0.0274 of the gradient norm taken out
+epoch 19    100s  loss inst=0.2205 genre=0.1401  val mAP inst=0.7058 genre=0.2914
+          pcgrad: 304 of 623 steps projected, mean cosine +0.0040, 0.0291 of the gradient norm taken out
+epoch 20    101s  loss inst=0.2208 genre=0.1401  val mAP inst=0.7056 genre=0.2916
+          pcgrad: 303 of 623 steps projected, mean cosine +0.0033, 0.0310 of the gradient norm taken out
+BEST inst: epoch 17  val mAP 0.7068  test mAP 0.7103  top5 0.7751  macro-F1 0.6705  micro-F1 0.7568
+BEST genre: epoch 9  val mAP 0.2951  test mAP 0.3111  top5 0.4524  macro-F1 0.3347  micro-F1 0.7300
+DONE

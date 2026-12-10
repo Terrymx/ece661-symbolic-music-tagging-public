@@ -1,0 +1,46 @@
+fold 7: train 39756, validation 4988, test 5106 scores
+one AdamW per task: 5,110,016 encoder parameters in both, own parameters inst 69,132, genre 68,618
+b3 seed=1 params=5.25M train=39756 labelled={'inst': 39756, 'genre': 25501} distinct={'inst': 39756, 'genre': 25501} steps/epoch=622 globals=True eval_windows=4
+epoch  1    219s  loss inst=0.5380 genre=0.4328  val mAP inst=0.5372 genre=0.2258
+          gradient norm before clipping / share of clipped steps: inst 0.581 / 0.07, genre 0.700 / 0.16
+epoch  2    217s  loss inst=0.3751 genre=0.3451  val mAP inst=0.6140 genre=0.2629
+          gradient norm before clipping / share of clipped steps: inst 0.403 / 0.00, genre 0.593 / 0.06
+epoch  3    217s  loss inst=0.3387 genre=0.3222  val mAP inst=0.6551 genre=0.2653
+          gradient norm before clipping / share of clipped steps: inst 0.376 / 0.00, genre 0.570 / 0.05
+epoch  4    218s  loss inst=0.3214 genre=0.3068  val mAP inst=0.6623 genre=0.2767
+          gradient norm before clipping / share of clipped steps: inst 0.370 / 0.00, genre 0.561 / 0.04
+epoch  5    218s  loss inst=0.3067 genre=0.2952  val mAP inst=0.6821 genre=0.2774
+          gradient norm before clipping / share of clipped steps: inst 0.360 / 0.00, genre 0.559 / 0.05
+epoch  6    219s  loss inst=0.2938 genre=0.2832  val mAP inst=0.6905 genre=0.2841
+          gradient norm before clipping / share of clipped steps: inst 0.363 / 0.00, genre 0.548 / 0.04
+epoch  7    218s  loss inst=0.2828 genre=0.2694  val mAP inst=0.6920 genre=0.2936
+          gradient norm before clipping / share of clipped steps: inst 0.364 / 0.00, genre 0.566 / 0.04
+epoch  8    218s  loss inst=0.2721 genre=0.2534  val mAP inst=0.7091 genre=0.3037
+          gradient norm before clipping / share of clipped steps: inst 0.364 / 0.00, genre 0.574 / 0.05
+epoch  9    217s  loss inst=0.2616 genre=0.2385  val mAP inst=0.7009 genre=0.2862
+          gradient norm before clipping / share of clipped steps: inst 0.375 / 0.00, genre 0.576 / 0.06
+epoch 10    218s  loss inst=0.2528 genre=0.2227  val mAP inst=0.7099 genre=0.2807
+          gradient norm before clipping / share of clipped steps: inst 0.380 / 0.00, genre 0.602 / 0.08
+epoch 11    217s  loss inst=0.2430 genre=0.2086  val mAP inst=0.7149 genre=0.2878
+          gradient norm before clipping / share of clipped steps: inst 0.393 / 0.00, genre 0.616 / 0.08
+epoch 12    217s  loss inst=0.2328 genre=0.1922  val mAP inst=0.7131 genre=0.2863
+          gradient norm before clipping / share of clipped steps: inst 0.403 / 0.00, genre 0.624 / 0.09
+epoch 13    217s  loss inst=0.2246 genre=0.1775  val mAP inst=0.7190 genre=0.2807
+          gradient norm before clipping / share of clipped steps: inst 0.413 / 0.00, genre 0.641 / 0.10
+epoch 14    217s  loss inst=0.2151 genre=0.1664  val mAP inst=0.7231 genre=0.2793
+          gradient norm before clipping / share of clipped steps: inst 0.424 / 0.00, genre 0.652 / 0.10
+epoch 15    217s  loss inst=0.2072 genre=0.1541  val mAP inst=0.7204 genre=0.2784
+          gradient norm before clipping / share of clipped steps: inst 0.429 / 0.00, genre 0.663 / 0.11
+epoch 16    217s  loss inst=0.2016 genre=0.1448  val mAP inst=0.7227 genre=0.2796
+          gradient norm before clipping / share of clipped steps: inst 0.441 / 0.00, genre 0.644 / 0.10
+epoch 17    217s  loss inst=0.1968 genre=0.1382  val mAP inst=0.7227 genre=0.2760
+          gradient norm before clipping / share of clipped steps: inst 0.447 / 0.00, genre 0.659 / 0.11
+epoch 18    217s  loss inst=0.1931 genre=0.1348  val mAP inst=0.7232 genre=0.2752
+          gradient norm before clipping / share of clipped steps: inst 0.447 / 0.00, genre 0.660 / 0.11
+epoch 19    217s  loss inst=0.1913 genre=0.1315  val mAP inst=0.7225 genre=0.2767
+          gradient norm before clipping / share of clipped steps: inst 0.449 / 0.00, genre 0.653 / 0.11
+epoch 20    218s  loss inst=0.1897 genre=0.1290  val mAP inst=0.7226 genre=0.2764
+          gradient norm before clipping / share of clipped steps: inst 0.446 / 0.00, genre 0.638 / 0.10
+BEST inst: epoch 18  val mAP 0.7232  test mAP 0.7299  top5 0.7881  macro-F1 0.6833  micro-F1 0.7670
+BEST genre: epoch 8  val mAP 0.3037  test mAP 0.2748  top5 0.4267  macro-F1 0.3178  micro-F1 0.7568
+DONE

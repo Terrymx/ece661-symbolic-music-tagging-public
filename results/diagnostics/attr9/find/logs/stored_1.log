@@ -1,0 +1,7 @@
+stored: fold -1; parts 0 4015, 1 1195, 2 3963; scores 0 4000, 1 1000, 2 2000
+stored/b1_inst_s0: written
+stored/b1_inst_s1: written
+stored/b1_inst_s2: written
+stored/b1_inst_s3: written
+stored/b1_inst_s4: written
+stored: DONE

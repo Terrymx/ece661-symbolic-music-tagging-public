@@ -1,0 +1,59 @@
+{
+ "set": "stored",
+ "fold": -1,
+ "name": "input_fields",
+ "layers": {
+  "share_score": [
+   0.1467852700251891
+  ],
+  "share_part": [
+   0.12408487444458255
+  ],
+  "share_within": [
+   0.7291298555302284
+  ],
+  "neighbour_rate": [
+   0.7387784135485423
+  ],
+  "neighbour_lift": [
+   1.9453643293423186
+  ]
+ },
+ "neighbour_chance": 0.3797635241920498,
+ "r2": {
+  "part pitch mean": 0.7868195645591844,
+  "part pitch sd": 0.11779666973907699,
+  "part log duration": 0.5388620446159611,
+  "part density": 0.23171825422647785,
+  "window pitch mean": 0.202518200704638,
+  "window pitch sd": 0.22940376595084577,
+  "window log duration": 0.4616841521379199,
+  "window density": 0.2968615392881183,
+  "own pitch": 0.9983244435393673,
+  "own log duration": 0.9988530919466495
+ },
+ "lambda": {
+  "part pitch mean": 0.01,
+  "part pitch sd": 0.01,
+  "part log duration": 0.0001,
+  "part density": 0.01,
+  "window pitch mean": 0.01,
+  "window pitch sd": 0.01,
+  "window log duration": 0.0001,
+  "window density": 0.01,
+  "own pitch": 0.0001,
+  "own log duration": 0.0001
+ },
+ "m1": 0.12408487444458255,
+ "m2": 1.9453643293423186,
+ "m3": 0.4523081171491307,
+ "m4": 0.3852901494212195,
+ "m5": 0.2976169145203805,
+ "m6": 0.9985887677430084,
+ "pr": 18.088733510205188,
+ "n_notes": {
+  "train": 95775,
+  "validation": 28714,
+  "test": 95597
+ }
+}

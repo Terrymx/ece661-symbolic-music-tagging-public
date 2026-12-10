@@ -1,0 +1,24 @@
+# Optional controls. Lines: <output folder>|<code folder>|<train_neural.py arguments>
+# 1. capacity: independent models with 3 instead of 6 layers (2.8M each, the pair 5.6M; B2 has 5.2M), no pretraining
+runs/v2_sweep_capacity/b1_inst_L3_s0|code_v2|--model b1_inst --layers 3 --seed 0
+runs/v2_sweep_capacity/b1_genre_L3_s0|code_v2|--model b1_genre --layers 3 --seed 0
+runs/v2_sweep_capacity/b1_inst_L3_s1|code_v2|--model b1_inst --layers 3 --seed 1
+runs/v2_sweep_capacity/b1_genre_L3_s1|code_v2|--model b1_genre --layers 3 --seed 1
+runs/v2_sweep_capacity/b1_inst_L3_s2|code_v2|--model b1_inst --layers 3 --seed 2
+runs/v2_sweep_capacity/b1_genre_L3_s2|code_v2|--model b1_genre --layers 3 --seed 2
+runs/v2_sweep_capacity/b1_inst_L3_s3|code_v2|--model b1_inst --layers 3 --seed 3
+runs/v2_sweep_capacity/b1_genre_L3_s3|code_v2|--model b1_genre --layers 3 --seed 3
+runs/v2_sweep_capacity/b1_inst_L3_s4|code_v2|--model b1_inst --layers 3 --seed 4
+runs/v2_sweep_capacity/b1_genre_L3_s4|code_v2|--model b1_genre --layers 3 --seed 4
+# 2. update-matched low-label control: genre-only B1 at 3% of the genre labels with batch size 25, i.e. 1,023 updates
+#    per epoch (B2 / B3: 1,011) with the same 25,582 genre-supervised examples per epoch (B2 / B3 batches hold ~25 of them)
+runs/v2_sweep_stepmatch/b1_genre_g0.03_s0|code_v2|--model b1_genre --genre-frac 0.03 --bs 25 --seed 0
+runs/v3_sweep_stepmatch/b1_genre_g0.03_s0|code_v3|--model b1_genre --genre-frac 0.03 --bs 25 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.03_s1|code_v2|--model b1_genre --genre-frac 0.03 --bs 25 --seed 1
+runs/v3_sweep_stepmatch/b1_genre_g0.03_s1|code_v3|--model b1_genre --genre-frac 0.03 --bs 25 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.03_s2|code_v2|--model b1_genre --genre-frac 0.03 --bs 25 --seed 2
+runs/v3_sweep_stepmatch/b1_genre_g0.03_s2|code_v3|--model b1_genre --genre-frac 0.03 --bs 25 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.03_s3|code_v2|--model b1_genre --genre-frac 0.03 --bs 25 --seed 3
+runs/v3_sweep_stepmatch/b1_genre_g0.03_s3|code_v3|--model b1_genre --genre-frac 0.03 --bs 25 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_stepmatch/b1_genre_g0.03_s4|code_v2|--model b1_genre --genre-frac 0.03 --bs 25 --seed 4
+runs/v3_sweep_stepmatch/b1_genre_g0.03_s4|code_v3|--model b1_genre --genre-frac 0.03 --bs 25 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4

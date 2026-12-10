@@ -1,0 +1,12 @@
+{
+ "pdmx_rows": 254077,
+ "held_out_scores": 9981,
+ "candidates": 222820,
+ "excluded_is_held_out": 9981,
+ "excluded_same_best_path": 13644,
+ "excluded_same_title": 651,
+ "dropped_unreadable_or_short": 2204,
+ "kept": 196340,
+ "kept_also_in_labelled_train": 39609,
+ "notes": 70653572
+}

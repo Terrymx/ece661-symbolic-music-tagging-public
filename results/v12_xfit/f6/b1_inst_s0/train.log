@@ -1,0 +1,24 @@
+fold 6: train 39640, validation 5106, test 5104 scores
+b1_inst seed=0 params=5.18M train=39640 labelled={'inst': 39640} distinct={'inst': 39640} steps/epoch=620 globals=True eval_windows=4
+epoch  1    117s  loss inst=0.5226  val mAP inst=0.5725
+epoch  2    116s  loss inst=0.3625  val mAP inst=0.6438
+epoch  3     92s  loss inst=0.3306  val mAP inst=0.6798
+epoch  4     58s  loss inst=0.3092  val mAP inst=0.6952
+epoch  5     58s  loss inst=0.2973  val mAP inst=0.7017
+epoch  6     58s  loss inst=0.2844  val mAP inst=0.7092
+epoch  7     58s  loss inst=0.2733  val mAP inst=0.7175
+epoch  8     58s  loss inst=0.2642  val mAP inst=0.7240
+epoch  9     57s  loss inst=0.2545  val mAP inst=0.7215
+epoch 10     58s  loss inst=0.2436  val mAP inst=0.7251
+epoch 11     59s  loss inst=0.2352  val mAP inst=0.7201
+epoch 12     58s  loss inst=0.2247  val mAP inst=0.7287
+epoch 13     57s  loss inst=0.2161  val mAP inst=0.7279
+epoch 14     57s  loss inst=0.2078  val mAP inst=0.7296
+epoch 15     58s  loss inst=0.2000  val mAP inst=0.7278
+epoch 16     58s  loss inst=0.1931  val mAP inst=0.7293
+epoch 17     58s  loss inst=0.1895  val mAP inst=0.7299
+epoch 18     98s  loss inst=0.1862  val mAP inst=0.7287
+epoch 19    114s  loss inst=0.1833  val mAP inst=0.7284
+epoch 20    114s  loss inst=0.1825  val mAP inst=0.7283
+BEST inst: epoch 17  val mAP 0.7299  test mAP 0.7167  top5 0.7889  macro-F1 0.6721  micro-F1 0.7657
+DONE

@@ -1,0 +1,64 @@
+# Final batch, 2026-12-03. <output folder>|<code folder>|<train_neural.py arguments>
+# 1. mirror experiment, seeds 3-4 (seeds 0-2 are in followup_runs.txt)
+runs/v3_sweep_insteff/b1_inst_i0.03_s3|code_v4|--model b1_inst --seed 3 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.03_s3|code_v4|--model b1_inst --seed 3 --inst-frac 0.03
+runs/v3_sweep_insteff/b2_i0.03_s3|code_v4|--model b2 --seed 3 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.03_s3|code_v4|--model b2 --seed 3 --inst-frac 0.03
+runs/v3_sweep_insteff/b3_i0.03_s3|code_v4|--model b3 --seed 3 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.03_s3|code_v4|--model b3 --seed 3 --inst-frac 0.03
+runs/v3_sweep_insteff/b1_inst_i0.1_s3|code_v4|--model b1_inst --seed 3 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.1_s3|code_v4|--model b1_inst --seed 3 --inst-frac 0.1
+runs/v3_sweep_insteff/b2_i0.1_s3|code_v4|--model b2 --seed 3 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.1_s3|code_v4|--model b2 --seed 3 --inst-frac 0.1
+runs/v3_sweep_insteff/b3_i0.1_s3|code_v4|--model b3 --seed 3 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.1_s3|code_v4|--model b3 --seed 3 --inst-frac 0.1
+runs/v3_sweep_insteff/b1_inst_i0.03_s4|code_v4|--model b1_inst --seed 4 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.03_s4|code_v4|--model b1_inst --seed 4 --inst-frac 0.03
+runs/v3_sweep_insteff/b2_i0.03_s4|code_v4|--model b2 --seed 4 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.03_s4|code_v4|--model b2 --seed 4 --inst-frac 0.03
+runs/v3_sweep_insteff/b3_i0.03_s4|code_v4|--model b3 --seed 4 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.03_s4|code_v4|--model b3 --seed 4 --inst-frac 0.03
+runs/v3_sweep_insteff/b1_inst_i0.1_s4|code_v4|--model b1_inst --seed 4 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.1_s4|code_v4|--model b1_inst --seed 4 --inst-frac 0.1
+runs/v3_sweep_insteff/b2_i0.1_s4|code_v4|--model b2 --seed 4 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.1_s4|code_v4|--model b2 --seed 4 --inst-frac 0.1
+runs/v3_sweep_insteff/b3_i0.1_s4|code_v4|--model b3 --seed 4 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.1_s4|code_v4|--model b3 --seed 4 --inst-frac 0.1
+# 2. repetition control for the mirror experiment: genre-only B1 on the example multiset of a joint model at --inst-frac f
+runs/v3_sweep_repeat/b1_genre_mi0.03_s0|code_v8|--model b1_genre --seed 0 --mimic-inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.03_s0|code_v8|--model b1_genre --seed 0 --mimic-inst-frac 0.03
+runs/v3_sweep_repeat/b1_genre_mi0.1_s0|code_v8|--model b1_genre --seed 0 --mimic-inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.1_s0|code_v8|--model b1_genre --seed 0 --mimic-inst-frac 0.1
+runs/v3_sweep_repeat/b1_genre_mi0.03_s1|code_v8|--model b1_genre --seed 1 --mimic-inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.03_s1|code_v8|--model b1_genre --seed 1 --mimic-inst-frac 0.03
+runs/v3_sweep_repeat/b1_genre_mi0.1_s1|code_v8|--model b1_genre --seed 1 --mimic-inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.1_s1|code_v8|--model b1_genre --seed 1 --mimic-inst-frac 0.1
+runs/v3_sweep_repeat/b1_genre_mi0.03_s2|code_v8|--model b1_genre --seed 2 --mimic-inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.03_s2|code_v8|--model b1_genre --seed 2 --mimic-inst-frac 0.03
+runs/v3_sweep_repeat/b1_genre_mi0.1_s2|code_v8|--model b1_genre --seed 2 --mimic-inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.1_s2|code_v8|--model b1_genre --seed 2 --mimic-inst-frac 0.1
+runs/v3_sweep_repeat/b1_genre_mi0.03_s3|code_v8|--model b1_genre --seed 3 --mimic-inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.03_s3|code_v8|--model b1_genre --seed 3 --mimic-inst-frac 0.03
+runs/v3_sweep_repeat/b1_genre_mi0.1_s3|code_v8|--model b1_genre --seed 3 --mimic-inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.1_s3|code_v8|--model b1_genre --seed 3 --mimic-inst-frac 0.1
+runs/v3_sweep_repeat/b1_genre_mi0.03_s4|code_v8|--model b1_genre --seed 4 --mimic-inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.03_s4|code_v8|--model b1_genre --seed 4 --mimic-inst-frac 0.03
+runs/v3_sweep_repeat/b1_genre_mi0.1_s4|code_v8|--model b1_genre --seed 4 --mimic-inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_repeat/b1_genre_mi0.1_s4|code_v8|--model b1_genre --seed 4 --mimic-inst-frac 0.1
+# 3. size control at full depth: independent models with 6 layers and d = 180 (2.64M each, the pair 5.29M; B2 has 5.18M), no pretraining
+runs/v2_sweep_capacity/b1_inst_d180_s0|code_v2|--model b1_inst --d 180 --seed 0
+runs/v2_sweep_capacity/b1_genre_d180_s0|code_v2|--model b1_genre --d 180 --seed 0
+runs/v2_sweep_capacity/b1_inst_d180_s1|code_v2|--model b1_inst --d 180 --seed 1
+runs/v2_sweep_capacity/b1_genre_d180_s1|code_v2|--model b1_genre --d 180 --seed 1
+runs/v2_sweep_capacity/b1_inst_d180_s2|code_v2|--model b1_inst --d 180 --seed 2
+runs/v2_sweep_capacity/b1_genre_d180_s2|code_v2|--model b1_genre --d 180 --seed 2
+runs/v2_sweep_capacity/b1_inst_d180_s3|code_v2|--model b1_inst --d 180 --seed 3
+runs/v2_sweep_capacity/b1_genre_d180_s3|code_v2|--model b1_genre --d 180 --seed 3
+runs/v2_sweep_capacity/b1_inst_d180_s4|code_v2|--model b1_inst --d 180 --seed 4
+runs/v2_sweep_capacity/b1_genre_d180_s4|code_v2|--model b1_genre --d 180 --seed 4
+# 4. B4 without pretraining
+runs/v4_sweep_nopre/b4_s0|code_v4|--model b4 --seed 0
+runs/v4_sweep_nopre/b4_s1|code_v4|--model b4 --seed 1
+runs/v4_sweep_nopre/b4_s2|code_v4|--model b4 --seed 2
+runs/v4_sweep_nopre/b4_s3|code_v4|--model b4 --seed 3
+runs/v4_sweep_nopre/b4_s4|code_v4|--model b4 --seed 4

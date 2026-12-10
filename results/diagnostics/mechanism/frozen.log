@@ -1,0 +1,102 @@
+  one_part: fields changed [4]
+  fold_register: fields changed [2]
+  equal_durations: fields changed [3]
+  shuffle_pitch: fields changed [2]
+  shuffle_dur: fields changed [3]
+  shuffle_notes: fields changed [0, 1, 2, 3, 4, 5]
+no pretraining: b1_inst seed 0 done  intact=0.730 one_part=0.662 fold_register=0.527 equal_durations=0.599 shuffle_pitch=0.707 shuffle_dur=0.718 shuffle_notes=0.728
+no pretraining: b1_inst seed 1 done  intact=0.727 one_part=0.675 fold_register=0.517 equal_durations=0.611 shuffle_pitch=0.707 shuffle_dur=0.721 shuffle_notes=0.722
+no pretraining: b1_inst seed 2 done  intact=0.731 one_part=0.662 fold_register=0.523 equal_durations=0.619 shuffle_pitch=0.711 shuffle_dur=0.725 shuffle_notes=0.731
+no pretraining: b1_inst seed 3 done  intact=0.726 one_part=0.666 fold_register=0.522 equal_durations=0.603 shuffle_pitch=0.712 shuffle_dur=0.717 shuffle_notes=0.724
+no pretraining: b1_inst seed 4 done  intact=0.729 one_part=0.642 fold_register=0.543 equal_durations=0.622 shuffle_pitch=0.707 shuffle_dur=0.720 shuffle_notes=0.727
+no pretraining: b1_genre seed 0 done  intact=0.440 one_part=0.443 fold_register=0.404 equal_durations=0.357 shuffle_pitch=0.430 shuffle_dur=0.396 shuffle_notes=0.435
+no pretraining: b1_genre seed 1 done  intact=0.430 one_part=0.429 fold_register=0.412 equal_durations=0.376 shuffle_pitch=0.425 shuffle_dur=0.385 shuffle_notes=0.431
+no pretraining: b1_genre seed 2 done  intact=0.430 one_part=0.432 fold_register=0.409 equal_durations=0.345 shuffle_pitch=0.433 shuffle_dur=0.377 shuffle_notes=0.433
+no pretraining: b1_genre seed 3 done  intact=0.441 one_part=0.443 fold_register=0.412 equal_durations=0.358 shuffle_pitch=0.438 shuffle_dur=0.375 shuffle_notes=0.438
+no pretraining: b1_genre seed 4 done  intact=0.431 one_part=0.435 fold_register=0.418 equal_durations=0.385 shuffle_pitch=0.428 shuffle_dur=0.401 shuffle_notes=0.431
+no pretraining: b2 seed 0 done  intact=0.578 one_part=0.560 fold_register=0.470 equal_durations=0.472 shuffle_pitch=0.561 shuffle_dur=0.544 shuffle_notes=0.572
+no pretraining: b2 seed 1 done  intact=0.578 one_part=0.575 fold_register=0.460 equal_durations=0.474 shuffle_pitch=0.566 shuffle_dur=0.555 shuffle_notes=0.576
+no pretraining: b2 seed 2 done  intact=0.573 one_part=0.552 fold_register=0.471 equal_durations=0.472 shuffle_pitch=0.562 shuffle_dur=0.550 shuffle_notes=0.571
+no pretraining: b2 seed 3 done  intact=0.573 one_part=0.566 fold_register=0.463 equal_durations=0.460 shuffle_pitch=0.562 shuffle_dur=0.547 shuffle_notes=0.572
+no pretraining: b2 seed 4 done  intact=0.569 one_part=0.547 fold_register=0.454 equal_durations=0.472 shuffle_pitch=0.561 shuffle_dur=0.546 shuffle_notes=0.568
+no pretraining: b3 seed 0 done  intact=0.572 one_part=0.569 fold_register=0.468 equal_durations=0.459 shuffle_pitch=0.561 shuffle_dur=0.546 shuffle_notes=0.571
+no pretraining: b3 seed 1 done  intact=0.580 one_part=0.557 fold_register=0.448 equal_durations=0.483 shuffle_pitch=0.569 shuffle_dur=0.552 shuffle_notes=0.574
+no pretraining: b3 seed 2 done  intact=0.571 one_part=0.562 fold_register=0.478 equal_durations=0.496 shuffle_pitch=0.562 shuffle_dur=0.557 shuffle_notes=0.572
+no pretraining: b3 seed 3 done  intact=0.577 one_part=0.573 fold_register=0.471 equal_durations=0.477 shuffle_pitch=0.567 shuffle_dur=0.548 shuffle_notes=0.575
+no pretraining: b3 seed 4 done  intact=0.571 one_part=0.570 fold_register=0.504 equal_durations=0.485 shuffle_pitch=0.558 shuffle_dur=0.557 shuffle_notes=0.571
+pretrained: b1_inst seed 0 done  intact=0.762 one_part=0.745 fold_register=0.486 equal_durations=0.664 shuffle_pitch=0.733 shuffle_dur=0.745 shuffle_notes=0.639
+pretrained: b1_inst seed 1 done  intact=0.760 one_part=0.753 fold_register=0.493 equal_durations=0.649 shuffle_pitch=0.721 shuffle_dur=0.748 shuffle_notes=0.646
+pretrained: b1_inst seed 2 done  intact=0.758 one_part=0.750 fold_register=0.480 equal_durations=0.642 shuffle_pitch=0.733 shuffle_dur=0.745 shuffle_notes=0.629
+pretrained: b1_inst seed 3 done  intact=0.762 one_part=0.749 fold_register=0.488 equal_durations=0.671 shuffle_pitch=0.735 shuffle_dur=0.742 shuffle_notes=0.631
+pretrained: b1_inst seed 4 done  intact=0.760 one_part=0.749 fold_register=0.499 equal_durations=0.649 shuffle_pitch=0.738 shuffle_dur=0.741 shuffle_notes=0.640
+pretrained: b1_genre seed 0 done  intact=0.462 one_part=0.457 fold_register=0.402 equal_durations=0.408 shuffle_pitch=0.457 shuffle_dur=0.416 shuffle_notes=0.436
+pretrained: b1_genre seed 1 done  intact=0.455 one_part=0.454 fold_register=0.411 equal_durations=0.383 shuffle_pitch=0.434 shuffle_dur=0.434 shuffle_notes=0.438
+pretrained: b1_genre seed 2 done  intact=0.454 one_part=0.454 fold_register=0.404 equal_durations=0.382 shuffle_pitch=0.452 shuffle_dur=0.425 shuffle_notes=0.428
+pretrained: b1_genre seed 3 done  intact=0.452 one_part=0.452 fold_register=0.405 equal_durations=0.378 shuffle_pitch=0.439 shuffle_dur=0.414 shuffle_notes=0.422
+pretrained: b1_genre seed 4 done  intact=0.452 one_part=0.446 fold_register=0.406 equal_durations=0.400 shuffle_pitch=0.447 shuffle_dur=0.440 shuffle_notes=0.433
+pretrained: b2 seed 0 done  intact=0.608 one_part=0.603 fold_register=0.430 equal_durations=0.512 shuffle_pitch=0.596 shuffle_dur=0.585 shuffle_notes=0.547
+pretrained: b2 seed 1 done  intact=0.602 one_part=0.602 fold_register=0.476 equal_durations=0.526 shuffle_pitch=0.586 shuffle_dur=0.583 shuffle_notes=0.547
+pretrained: b2 seed 2 done  intact=0.609 one_part=0.605 fold_register=0.454 equal_durations=0.523 shuffle_pitch=0.592 shuffle_dur=0.589 shuffle_notes=0.543
+pretrained: b2 seed 3 done  intact=0.614 one_part=0.606 fold_register=0.467 equal_durations=0.526 shuffle_pitch=0.602 shuffle_dur=0.592 shuffle_notes=0.553
+pretrained: b2 seed 4 done  intact=0.605 one_part=0.600 fold_register=0.451 equal_durations=0.530 shuffle_pitch=0.586 shuffle_dur=0.584 shuffle_notes=0.535
+pretrained: b3 seed 0 done  intact=0.608 one_part=0.602 fold_register=0.420 equal_durations=0.516 shuffle_pitch=0.591 shuffle_dur=0.578 shuffle_notes=0.542
+pretrained: b3 seed 1 done  intact=0.614 one_part=0.609 fold_register=0.451 equal_durations=0.527 shuffle_pitch=0.597 shuffle_dur=0.580 shuffle_notes=0.544
+pretrained: b3 seed 2 done  intact=0.610 one_part=0.603 fold_register=0.428 equal_durations=0.506 shuffle_pitch=0.588 shuffle_dur=0.578 shuffle_notes=0.527
+pretrained: b3 seed 3 done  intact=0.603 one_part=0.593 fold_register=0.420 equal_durations=0.506 shuffle_pitch=0.589 shuffle_dur=0.579 shuffle_notes=0.543
+pretrained: b3 seed 4 done  intact=0.606 one_part=0.600 fold_register=0.455 equal_durations=0.523 shuffle_pitch=0.593 shuffle_dur=0.580 shuffle_notes=0.539
+wrote runs/diagnostics/mechanism/input_ablation.md
+probe train 16000, validation 4993, test 4988
+no pretraining: b1_inst seed 0 done
+no pretraining: b1_inst seed 1 done
+no pretraining: b1_inst seed 2 done
+no pretraining: b1_inst seed 3 done
+no pretraining: b1_inst seed 4 done
+no pretraining: b1_genre seed 0 done
+no pretraining: b1_genre seed 1 done
+no pretraining: b1_genre seed 2 done
+no pretraining: b1_genre seed 3 done
+no pretraining: b1_genre seed 4 done
+no pretraining: b2 seed 0 done
+no pretraining: b2 seed 1 done
+no pretraining: b2 seed 2 done
+no pretraining: b2 seed 3 done
+no pretraining: b2 seed 4 done
+no pretraining: b3 seed 0 done
+no pretraining: b3 seed 1 done
+no pretraining: b3 seed 2 done
+no pretraining: b3 seed 3 done
+no pretraining: b3 seed 4 done
+no pretraining: b4 seed 0 done
+no pretraining: b4 seed 1 done
+no pretraining: b4 seed 2 done
+no pretraining: b4 seed 3 done
+no pretraining: b4 seed 4 done
+no pretraining: starting point done
+pretrained: b1_inst seed 0 done
+pretrained: b1_inst seed 1 done
+pretrained: b1_inst seed 2 done
+pretrained: b1_inst seed 3 done
+pretrained: b1_inst seed 4 done
+pretrained: b1_genre seed 0 done
+pretrained: b1_genre seed 1 done
+pretrained: b1_genre seed 2 done
+pretrained: b1_genre seed 3 done
+pretrained: b1_genre seed 4 done
+pretrained: b2 seed 0 done
+pretrained: b2 seed 1 done
+pretrained: b2 seed 2 done
+pretrained: b2 seed 3 done
+pretrained: b2 seed 4 done
+pretrained: b3 seed 0 done
+pretrained: b3 seed 1 done
+pretrained: b3 seed 2 done
+pretrained: b3 seed 3 done
+pretrained: b3 seed 4 done
+pretrained: b4 seed 0 done
+pretrained: b4 seed 1 done
+pretrained: b4 seed 2 done
+pretrained: b4 seed 3 done
+pretrained: b4 seed 4 done
+pretrained: starting point done
+wrote runs/diagnostics/mechanism/representation.md
+12-05 01:13:50 FROZEN ANALYSES FINISHED

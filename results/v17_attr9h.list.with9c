@@ -1,0 +1,108 @@
+runs/v17_attr9h/f2/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 2
+runs/v17_attr9h/f2/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 2
+runs/v17_attr9h/f2/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 2
+runs/v17_attr9h/f3/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 3
+runs/v17_attr9h/f3/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 3
+runs/v17_attr9h/f3/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 3
+runs/v17_attr9h/f4/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 4
+runs/v17_attr9h/f4/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 4
+runs/v17_attr9h/f4/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 4
+runs/v17_attr9h/f5/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 5
+runs/v17_attr9h/f5/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 5
+runs/v17_attr9h/f5/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 5
+runs/v17_attr9h/f6/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 6
+runs/v17_attr9h/f6/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 6
+runs/v17_attr9h/f6/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 6
+runs/v17_attr9h/f7/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 7
+runs/v17_attr9h/f7/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 7
+runs/v17_attr9h/f7/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 7
+runs/v17_attr9h/f2/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 2
+runs/v17_attr9h/f2/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 2
+runs/v17_attr9h/f2/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 2
+runs/v17_attr9h/f3/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 3
+runs/v17_attr9h/f3/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 3
+runs/v17_attr9h/f3/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 3
+runs/v17_attr9h/f4/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 4
+runs/v17_attr9h/f4/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 4
+runs/v17_attr9h/f4/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 4
+runs/v17_attr9h/f5/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 5
+runs/v17_attr9h/f5/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 5
+runs/v17_attr9h/f5/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 5
+runs/v17_attr9h/f6/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 6
+runs/v17_attr9h/f6/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 6
+runs/v17_attr9h/f6/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 6
+runs/v17_attr9h/f7/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 7
+runs/v17_attr9h/f7/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 7
+runs/v17_attr9h/f7/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 7
+runs/v16_attr9/f2/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 2
+runs/v16_attr9/f3/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 3
+runs/v16_attr9/f4/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 4
+runs/v16_attr9/f5/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 5
+runs/v16_attr9/f6/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 6
+runs/v16_attr9/f7/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 7
+runs/v16_attr9/f2/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 2
+runs/v16_attr9/f3/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 3
+runs/v16_attr9/f4/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 4
+runs/v16_attr9/f5/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 5
+runs/v16_attr9/f6/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 6
+runs/v16_attr9/f7/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 7
+runs/v16_attr9/f2/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 2
+runs/v16_attr9/f3/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 3
+runs/v16_attr9/f4/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 4
+runs/v16_attr9/f5/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 5
+runs/v16_attr9/f6/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 6
+runs/v16_attr9/f7/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 7
+runs/v16_attr9/f2/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 2
+runs/v16_attr9/f3/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 3
+runs/v16_attr9/f4/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 4
+runs/v16_attr9/f5/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 5
+runs/v16_attr9/f6/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 6
+runs/v16_attr9/f7/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 7
+runs/v16_attr9/f2/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 2
+runs/v16_attr9/f3/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 3
+runs/v16_attr9/f4/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 4
+runs/v16_attr9/f5/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 5
+runs/v16_attr9/f6/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 6
+runs/v16_attr9/f7/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 7
+runs/v16_attr9/f2/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 2
+runs/v16_attr9/f3/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 3
+runs/v16_attr9/f4/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 4
+runs/v16_attr9/f5/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 5
+runs/v16_attr9/f6/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 6
+runs/v16_attr9/f7/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 7
+runs/v16_attr9/f2/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 2
+runs/v16_attr9/f3/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 3
+runs/v16_attr9/f4/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 4
+runs/v16_attr9/f5/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 5
+runs/v16_attr9/f6/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 6
+runs/v16_attr9/f7/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 7
+runs/v16_attr9/f2/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 2
+runs/v16_attr9/f3/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 3
+runs/v16_attr9/f4/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 4
+runs/v16_attr9/f5/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 5
+runs/v16_attr9/f6/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 6
+runs/v16_attr9/f7/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 7
+runs/v16_attr9/f2/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 2
+runs/v16_attr9/f3/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 3
+runs/v16_attr9/f4/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 4
+runs/v16_attr9/f5/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 5
+runs/v16_attr9/f6/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 6
+runs/v16_attr9/f7/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 7
+runs/v16_attr9/f2/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 2
+runs/v16_attr9/f3/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 3
+runs/v16_attr9/f4/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 4
+runs/v16_attr9/f5/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 5
+runs/v16_attr9/f6/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 6
+runs/v16_attr9/f7/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 7
+runs/v16_attr9/f2/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 2
+runs/v16_attr9/f3/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 3
+runs/v16_attr9/f4/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 4
+runs/v16_attr9/f5/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 5
+runs/v16_attr9/f6/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 6
+runs/v16_attr9/f7/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 7
+runs/v16_attr9/f2/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 2
+runs/v16_attr9/f3/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 3
+runs/v16_attr9/f4/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 4
+runs/v16_attr9/f5/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 5
+runs/v16_attr9/f6/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 6
+runs/v16_attr9/f7/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 7

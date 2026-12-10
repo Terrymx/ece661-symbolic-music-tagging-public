@@ -1,0 +1,6 @@
+scores 49850  notes 41249644  length 10/50/90/99%: [ 122.  374. 2254. 4096.]
+  scores fully covered by a 512-note window: 59.1%
+  scores fully covered by a 1024-note window: 76.1%
+  scores fully covered by a 2048-note window: 88.8%
+  scores truncated at 4096 notes: 4.6%
+  per-field max: [ 95  11 127  95  15]

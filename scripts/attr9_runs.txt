@@ -1,0 +1,82 @@
+# Ninth round for the report (run_queue.sh list): what the genre loss changes in the encoder, 72 runs.
+# Questions, predictions and decision rules: PROJECT_LOG.md, entries of 12-09 01:59 and 02:03, written
+# before these runs existed and before train_neural.py had --aux-target / --part-context.
+# Exploratory (the scores of B1 and B3 on these folds had been read). No pretraining, rotations 2-7,
+# seeds 0 and 1; the baselines are the B1 and B3 runs of the seventh round (runs/v12_xfit).
+#   9b  an auxiliary head on the note states predicts four statistics of the note's part
+#       (b3_auxpart, b1_inst_auxpart) or, as the control, of the whole window (b3_auxscore)
+#   9c  two more input fields, relative to the previous note of the same part (b3_ctx, b1_inst_ctx)
+#       or, as the control, of a pseudo-random group of the same size (b3_ctxshuf)
+# 9b comes first: it is the intervention on the encoder; 9c is run if the GPUs allow.
+runs/v16_attr9/f2/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 2
+runs/v16_attr9/f3/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 3
+runs/v16_attr9/f4/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 4
+runs/v16_attr9/f5/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 5
+runs/v16_attr9/f6/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 6
+runs/v16_attr9/f7/b3_auxpart_s0|code_v24|--model b3 --aux-target part --seed 0 --fold 7
+runs/v16_attr9/f2/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 2
+runs/v16_attr9/f3/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 3
+runs/v16_attr9/f4/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 4
+runs/v16_attr9/f5/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 5
+runs/v16_attr9/f6/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 6
+runs/v16_attr9/f7/b3_auxscore_s0|code_v24|--model b3 --aux-target score --seed 0 --fold 7
+runs/v16_attr9/f2/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 2
+runs/v16_attr9/f3/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 3
+runs/v16_attr9/f4/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 4
+runs/v16_attr9/f5/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 5
+runs/v16_attr9/f6/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 6
+runs/v16_attr9/f7/b1_inst_auxpart_s0|code_v24|--model b1_inst --aux-target part --seed 0 --fold 7
+runs/v16_attr9/f2/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 2
+runs/v16_attr9/f3/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 3
+runs/v16_attr9/f4/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 4
+runs/v16_attr9/f5/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 5
+runs/v16_attr9/f6/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 6
+runs/v16_attr9/f7/b3_auxpart_s1|code_v24|--model b3 --aux-target part --seed 1 --fold 7
+runs/v16_attr9/f2/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 2
+runs/v16_attr9/f3/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 3
+runs/v16_attr9/f4/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 4
+runs/v16_attr9/f5/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 5
+runs/v16_attr9/f6/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 6
+runs/v16_attr9/f7/b3_auxscore_s1|code_v24|--model b3 --aux-target score --seed 1 --fold 7
+runs/v16_attr9/f2/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 2
+runs/v16_attr9/f3/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 3
+runs/v16_attr9/f4/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 4
+runs/v16_attr9/f5/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 5
+runs/v16_attr9/f6/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 6
+runs/v16_attr9/f7/b1_inst_auxpart_s1|code_v24|--model b1_inst --aux-target part --seed 1 --fold 7
+runs/v16_attr9/f2/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 2
+runs/v16_attr9/f3/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 3
+runs/v16_attr9/f4/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 4
+runs/v16_attr9/f5/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 5
+runs/v16_attr9/f6/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 6
+runs/v16_attr9/f7/b3_ctx_s0|code_v24|--model b3 --part-context real --seed 0 --fold 7
+runs/v16_attr9/f2/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 2
+runs/v16_attr9/f3/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 3
+runs/v16_attr9/f4/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 4
+runs/v16_attr9/f5/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 5
+runs/v16_attr9/f6/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 6
+runs/v16_attr9/f7/b3_ctxshuf_s0|code_v24|--model b3 --part-context shuffled --seed 0 --fold 7
+runs/v16_attr9/f2/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 2
+runs/v16_attr9/f3/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 3
+runs/v16_attr9/f4/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 4
+runs/v16_attr9/f5/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 5
+runs/v16_attr9/f6/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 6
+runs/v16_attr9/f7/b1_inst_ctx_s0|code_v24|--model b1_inst --part-context real --seed 0 --fold 7
+runs/v16_attr9/f2/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 2
+runs/v16_attr9/f3/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 3
+runs/v16_attr9/f4/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 4
+runs/v16_attr9/f5/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 5
+runs/v16_attr9/f6/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 6
+runs/v16_attr9/f7/b3_ctx_s1|code_v24|--model b3 --part-context real --seed 1 --fold 7
+runs/v16_attr9/f2/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 2
+runs/v16_attr9/f3/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 3
+runs/v16_attr9/f4/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 4
+runs/v16_attr9/f5/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 5
+runs/v16_attr9/f6/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 6
+runs/v16_attr9/f7/b3_ctxshuf_s1|code_v24|--model b3 --part-context shuffled --seed 1 --fold 7
+runs/v16_attr9/f2/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 2
+runs/v16_attr9/f3/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 3
+runs/v16_attr9/f4/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 4
+runs/v16_attr9/f5/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 5
+runs/v16_attr9/f6/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 6
+runs/v16_attr9/f7/b1_inst_ctx_s1|code_v24|--model b1_inst --part-context real --seed 1 --fold 7

@@ -1,0 +1,19 @@
+# Partial sharing (run_queue.sh list): B3 without pretraining with only the lower K encoder layers shared.
+# K = 6 is B3 (runs/v2_sweep_main/b3_s*); nothing shared is the pair of B1 models (runs/v2_sweep_main/b1_*).
+# Prediction written down before the runs: if the cost of sharing arises where the upper layers have to
+# serve both tasks, K = 4 recovers most of the instrument macro-AP that B3 loses against B1.
+runs/v5_mech_nopre/b3_share4_s0|code_v11|--model b3 --shared-layers 4 --seed 0
+runs/v5_mech_nopre/b3_share4_s1|code_v11|--model b3 --shared-layers 4 --seed 1
+runs/v5_mech_nopre/b3_share4_s2|code_v11|--model b3 --shared-layers 4 --seed 2
+runs/v5_mech_nopre/b3_share4_s3|code_v11|--model b3 --shared-layers 4 --seed 3
+runs/v5_mech_nopre/b3_share4_s4|code_v11|--model b3 --shared-layers 4 --seed 4
+runs/v5_mech_nopre/b3_share2_s0|code_v11|--model b3 --shared-layers 2 --seed 0
+runs/v5_mech_nopre/b3_share2_s1|code_v11|--model b3 --shared-layers 2 --seed 1
+runs/v5_mech_nopre/b3_share2_s2|code_v11|--model b3 --shared-layers 2 --seed 2
+runs/v5_mech_nopre/b3_share2_s3|code_v11|--model b3 --shared-layers 2 --seed 3
+runs/v5_mech_nopre/b3_share2_s4|code_v11|--model b3 --shared-layers 2 --seed 4
+runs/v5_mech_nopre/b3_share5_s0|code_v11|--model b3 --shared-layers 5 --seed 0
+runs/v5_mech_nopre/b3_share5_s1|code_v11|--model b3 --shared-layers 5 --seed 1
+runs/v5_mech_nopre/b3_share5_s2|code_v11|--model b3 --shared-layers 5 --seed 2
+runs/v5_mech_nopre/b3_share5_s3|code_v11|--model b3 --shared-layers 5 --seed 3
+runs/v5_mech_nopre/b3_share5_s4|code_v11|--model b3 --shared-layers 5 --seed 4

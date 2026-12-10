@@ -1,0 +1,82 @@
+
+GENRE | all genre-labelled | train=34360 test=4292
+  tag               test n   prior AP  logreg AP     hgb AP  logreg F1     hgb F1
+  classical           3157      0.736      0.929      0.967      0.876      0.909
+  folk                 566      0.132      0.449      0.560      0.523      0.568
+  soundtrack           258      0.060      0.352      0.454      0.380      0.482
+  rock                 146      0.034      0.300      0.336      0.381      0.382
+  pop                  118      0.027      0.211      0.274      0.283      0.373
+  electronic            44      0.010      0.104      0.169      0.137      0.147
+  jazz                  34      0.008      0.092      0.190      0.183      0.233
+  rbfunksoul            55      0.013      0.127      0.109      0.197      0.172
+  religiousmusic        24      0.006      0.014      0.029      0.026      0.018
+  worldmusic            22      0.005      0.052      0.139      0.063      0.099
+  MACRO AP                      0.103      0.263      0.323
+    prior   macro-AP 0.103  (95% CI 0.102-0.104)   macro-F1 0.140   micro-F1 0.187
+    logreg  macro-AP 0.263  (95% CI 0.252-0.289)   macro-F1 0.305   micro-F1 0.653
+    hgb     macro-AP 0.323  (95% CI 0.304-0.357)   macro-F1 0.338   micro-F1 0.654
+
+INSTRUMENT | all scores | train=61926 test=7631
+  tag               test n   prior AP  logreg AP     hgb AP  logreg F1     hgb F1
+  piano               5643      0.739      0.927      0.984      0.881      0.932
+  ensemble_voice       887      0.116      0.402      0.685      0.494      0.641
+  pipe                 809      0.106      0.595      0.779      0.580      0.704
+  brass                670      0.088      0.684      0.756      0.619      0.675
+  strings              608      0.080      0.441      0.572      0.406      0.554
+  reed                 668      0.088      0.601      0.716      0.577      0.653
+  drums                531      0.070      0.926      0.973      0.860      0.930
+  synth_pad            314      0.041      0.782      0.948      0.836      0.923
+  guitar               335      0.044      0.336      0.632      0.418      0.570
+  organ                277      0.036      0.147      0.549      0.251      0.503
+  bass                 280      0.037      0.503      0.730      0.550      0.648
+  chromatic_perc       211      0.028      0.561      0.616      0.537      0.584
+  MACRO AP                      0.123      0.575      0.745
+    prior   macro-AP 0.123  (95% CI 0.120-0.125)   macro-F1 0.184   micro-F1 0.219
+    logreg  macro-AP 0.575  (95% CI 0.562-0.594)   macro-F1 0.584   micro-F1 0.697
+    hgb     macro-AP 0.745  (95% CI 0.730-0.760)   macro-F1 0.693   micro-F1 0.799
+
+INSTRUMENT | multi-instrument (>=2 labels) | train=61926 test=1729
+  tag               test n   prior AP  logreg AP     hgb AP  logreg F1     hgb F1
+  piano               1214      0.702      0.872      0.953      0.846      0.880
+  ensemble_voice       364      0.211      0.360      0.523      0.436      0.545
+  pipe                 556      0.322      0.727      0.842      0.692      0.768
+  brass                513      0.297      0.804      0.840      0.707      0.738
+  strings              453      0.262      0.571      0.664      0.509      0.608
+  reed                 547      0.316      0.722      0.796      0.662      0.716
+  drums                487      0.282      0.935      0.975      0.880      0.935
+  synth_pad            312      0.180      0.827      0.958      0.884      0.941
+  guitar               233      0.135      0.403      0.599      0.449      0.535
+  organ                201      0.116      0.165      0.485      0.260      0.459
+  bass                 259      0.150      0.548      0.766      0.588      0.682
+  chromatic_perc       197      0.114      0.600      0.649      0.553      0.598
+  MACRO AP                      0.257      0.628      0.754
+    prior   macro-AP 0.257  (95% CI 0.251-0.266)   macro-F1 0.389   micro-F1 0.409
+    logreg  macro-AP 0.628  (95% CI 0.616-0.646)   macro-F1 0.622   micro-F1 0.653
+    hgb     macro-AP 0.754  (95% CI 0.739-0.769)   macro-F1 0.700   micro-F1 0.742
+
+INSTRUMENT | piano label not doubtful | train=61926 test=4667
+  tag               test n   prior AP  logreg AP     hgb AP  logreg F1     hgb F1
+  piano               2679      0.574      0.868      0.976      0.830      0.916
+  ensemble_voice       788      0.169      0.460      0.751      0.543      0.692
+  pipe                 655      0.140      0.602      0.778      0.570      0.693
+  brass                609      0.130      0.696      0.765      0.620      0.680
+  strings              503      0.108      0.428      0.566      0.403      0.564
+  reed                 620      0.133      0.637      0.744      0.575      0.671
+  drums                452      0.097      0.935      0.974      0.870      0.935
+  synth_pad            304      0.065      0.823      0.976      0.869      0.945
+  guitar               302      0.065      0.350      0.643      0.420      0.576
+  organ                159      0.034      0.095      0.612      0.184      0.595
+  bass                 248      0.053      0.539      0.757      0.585      0.655
+  chromatic_perc       163      0.035      0.578      0.616      0.528      0.581
+  MACRO AP                      0.134      0.584      0.763
+    prior   macro-AP 0.134  (95% CI 0.130-0.138)   macro-F1 0.215   micro-F1 0.236
+    logreg  macro-AP 0.584  (95% CI 0.571-0.602)   macro-F1 0.583   micro-F1 0.643
+    hgb     macro-AP 0.763  (95% CI 0.749-0.779)   macro-F1 0.708   micro-F1 0.773
+
+GENRE: top logistic-regression features: log_length_q, log_n_notes, dur_mean, trk_pitch_mean_min, trk_pitch_mean_avg, chord_ge4, dur_ge_2.4, chord_mean, log_chord_max, chord_1
+
+INSTRUMENT: top logistic-regression features: log_n_notes, log_n_tracks, log_length_q, trk_pitch_mean_avg, log_chord_max, trk_mono_min, trk_pitch_mean_min, trk_mono_avg, pitch_mean, trk_range_min
+
+real	6m56.936s
+user	18m38.557s
+sys	1m11.174s

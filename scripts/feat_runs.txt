@@ -1,0 +1,74 @@
+# feat1 (fork of the report work): score-level contrastive pretraining, downstream runs.
+# <output folder>|<code folder>|<train_neural.py arguments>. train_neural.py is the unmodified one of code_v17;
+# recipe of the main table (lr 3e-4, 20 epochs). The encoder starts from one of three checkpoints:
+#   con  runs/f1_pretrain_con/pretrain.pt   v3 + 10 epochs of pretrain_views.py (masked notes + two-excerpt contrastive loss)
+#   ctl  runs/f1_pretrain_ctl/pretrain.pt   v3 + 10 epochs of pretrain_views.py --con-weight 0 (same batches, masked notes only)
+#   v3   runs/v3_pretrain/pretrain.pt       the masked-note pretraining of the main tables
+#   fz_<ckpt>_<task>   single-task model, encoder frozen (attention pooling and linear head trained)   con, ctl, v3
+#   ft_<ckpt>_<task>   single-task model, fine-tuned (v3: runs/v3_sweep_main/b1_<task>)                con, ctl
+#   b3_<ckpt>          joint model B3, fine-tuned (v3: runs/v3_sweep_main/b3)                          con, ctl
+
+runs/f1_feat/fz_con_genre_s0|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/fz_ctl_genre_s0|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/fz_v3_genre_s0|code_feat1|--model b1_genre --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/fz_con_inst_s0|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/fz_ctl_inst_s0|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/fz_v3_inst_s0|code_feat1|--model b1_inst --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/f1_feat/ft_con_genre_s0|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 0
+runs/f1_feat/ft_ctl_genre_s0|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 0
+runs/f1_feat/ft_con_inst_s0|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 0
+runs/f1_feat/ft_ctl_inst_s0|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 0
+runs/f1_feat/b3_con_s0|code_feat1|--model b3 --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 0
+runs/f1_feat/b3_ctl_s0|code_feat1|--model b3 --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 0
+
+runs/f1_feat/fz_con_genre_s1|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/fz_ctl_genre_s1|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/fz_v3_genre_s1|code_feat1|--model b1_genre --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/fz_con_inst_s1|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/fz_ctl_inst_s1|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/fz_v3_inst_s1|code_feat1|--model b1_inst --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/f1_feat/ft_con_genre_s1|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 1
+runs/f1_feat/ft_ctl_genre_s1|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 1
+runs/f1_feat/ft_con_inst_s1|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 1
+runs/f1_feat/ft_ctl_inst_s1|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 1
+runs/f1_feat/b3_con_s1|code_feat1|--model b3 --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 1
+runs/f1_feat/b3_ctl_s1|code_feat1|--model b3 --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 1
+
+runs/f1_feat/fz_con_genre_s2|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/fz_ctl_genre_s2|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/fz_v3_genre_s2|code_feat1|--model b1_genre --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/fz_con_inst_s2|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/fz_ctl_inst_s2|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/fz_v3_inst_s2|code_feat1|--model b1_inst --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/f1_feat/ft_con_genre_s2|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 2
+runs/f1_feat/ft_ctl_genre_s2|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 2
+runs/f1_feat/ft_con_inst_s2|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 2
+runs/f1_feat/ft_ctl_inst_s2|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 2
+runs/f1_feat/b3_con_s2|code_feat1|--model b3 --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 2
+runs/f1_feat/b3_ctl_s2|code_feat1|--model b3 --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 2
+
+runs/f1_feat/fz_con_genre_s3|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/fz_ctl_genre_s3|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/fz_v3_genre_s3|code_feat1|--model b1_genre --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/fz_con_inst_s3|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/fz_ctl_inst_s3|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/fz_v3_inst_s3|code_feat1|--model b1_inst --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/f1_feat/ft_con_genre_s3|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 3
+runs/f1_feat/ft_ctl_genre_s3|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 3
+runs/f1_feat/ft_con_inst_s3|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 3
+runs/f1_feat/ft_ctl_inst_s3|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 3
+runs/f1_feat/b3_con_s3|code_feat1|--model b3 --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 3
+runs/f1_feat/b3_ctl_s3|code_feat1|--model b3 --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 3
+
+runs/f1_feat/fz_con_genre_s4|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/fz_ctl_genre_s4|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/fz_v3_genre_s4|code_feat1|--model b1_genre --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/fz_con_inst_s4|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/fz_ctl_inst_s4|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/fz_v3_inst_s4|code_feat1|--model b1_inst --init runs/v3_pretrain/pretrain.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/f1_feat/ft_con_genre_s4|code_feat1|--model b1_genre --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 4
+runs/f1_feat/ft_ctl_genre_s4|code_feat1|--model b1_genre --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 4
+runs/f1_feat/ft_con_inst_s4|code_feat1|--model b1_inst --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 4
+runs/f1_feat/ft_ctl_inst_s4|code_feat1|--model b1_inst --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 4
+runs/f1_feat/b3_con_s4|code_feat1|--model b3 --init runs/f1_pretrain_con/pretrain.pt --lr 3e-4 --seed 4
+runs/f1_feat/b3_ctl_s4|code_feat1|--model b3 --init runs/f1_pretrain_ctl/pretrain.pt --lr 3e-4 --seed 4

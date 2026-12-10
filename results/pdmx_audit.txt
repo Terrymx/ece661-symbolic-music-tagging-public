@@ -1,0 +1,388 @@
+Loaded 254077 rows from data/pdmx_metadata/PDMX.csv
+  subset flag rated       :   14182  (  5.6%)
+  subset flag dedup       :  102635  ( 40.4%)
+  subset flag no_conflict :  222856  ( 87.7%)
+  subset flag valid       :  254035  (100.0%)
+
+==============================================================================
+SUBSET: all   (N = 254077)
+==============================================================================
+scores with >=1 genre label :   82801  ( 32.6%)
+scores with free-text tags  :   20637  (  8.1%)
+genre-labelled scores with >1 genre: 2727 (  3.3%)
+
+Genre label counts (multi-label; share of genre-labelled scores):
+  classical            64586   78.0%
+  folk                 11076   13.4%
+  soundtrack            3461    4.2%
+  rock                  1668    2.0%
+  pop                   1544    1.9%
+  jazz                   647    0.8%
+  electronic             581    0.7%
+  rbfunksoul             494    0.6%
+  religiousmusic         460    0.6%
+  worldmusic             337    0.4%
+  hiphop                 220    0.3%
+  metal                  149    0.2%
+  experimental           126    0.2%
+  country                122    0.1%
+  newage                  59    0.1%
+  comedy                  43    0.1%
+  disco                   39    0.0%
+  reggaeska               18    0.0%
+  blues                   16    0.0%
+  darkwave                 3    0.0%
+  genres with >= 1000 scores: 5
+  genres with >=  500 scores: 7
+  genres with >=  200 scores: 11
+  genres with >=  100 scores: 14
+
+Instrument-family prevalence from MIDI programs (share of all scores):
+  piano               223003   87.8%
+  ensemble_voice       14974    5.9%
+  pipe                 11085    4.4%
+  strings              10967    4.3%
+  reed                  9939    3.9%
+  brass                 9372    3.7%
+  organ                 4529    1.8%
+  guitar                4446    1.7%
+  synth_pad             4041    1.6%
+  bass                  3254    1.3%
+  chromatic_perc        2598    1.0%
+  synth_lead             521    0.2%
+  synth_fx               413    0.2%
+  ethnic                 324    0.1%
+  percussive             227    0.1%
+  sfx                     47    0.0%
+  other                    1    0.0%
+  piano-family only          : 207156 ( 81.5%)
+  every track is program 0   : 205789 ( 81.0%)   <- program 0 is also the default when no instrument was set
+  exactly one family         : 230971 ( 90.9%)
+  two or more families       : 23106 (  9.1%)
+
+Number of tracks:
+    1 tracks  188113   74.0%
+    2 tracks   33455   13.2%
+    3 tracks    6185    2.4%
+    4 tracks   10489    4.1%
+    5 tracks    5939    2.3%
+   6+ tracks    9896    3.9%
+
+Leakage groups among genre-labelled scores (unique group ids):
+  best_path                  groups=  27603  largest=[1189, 529, 526, 309, 236]
+  best_arrangement           groups=  45485  largest=[1038, 526, 236, 231, 182]
+  best_unique_arrangement    groups=  63614  largest=[1007, 504, 191, 177, 171]
+
+Length of genre-labelled scores (10% / 50% / 90% / 99%):
+  n_tokens      119      311     1927     9398
+  n_notes       112      271     1438     7696
+  bars           13       25       93      323
+
+==============================================================================
+SUBSET: no_license_conflict AND all_valid   (N = 222820)
+==============================================================================
+scores with >=1 genre label :   58473  ( 26.2%)
+scores with free-text tags  :   14447  (  6.5%)
+genre-labelled scores with >1 genre: 2322 (  4.0%)
+
+Genre label counts (multi-label; share of genre-labelled scores):
+  classical            42355   72.4%
+  folk                  9975   17.1%
+  soundtrack            3012    5.2%
+  rock                  1478    2.5%
+  pop                   1307    2.2%
+  electronic             518    0.9%
+  jazz                   496    0.8%
+  rbfunksoul             431    0.7%
+  religiousmusic         340    0.6%
+  worldmusic             295    0.5%
+  hiphop                 198    0.3%
+  metal                  129    0.2%
+  country                115    0.2%
+  experimental           103    0.2%
+  newage                  49    0.1%
+  comedy                  33    0.1%
+  disco                   32    0.1%
+  reggaeska               17    0.0%
+  blues                   13    0.0%
+  darkwave                 3    0.0%
+  genres with >= 1000 scores: 5
+  genres with >=  500 scores: 6
+  genres with >=  200 scores: 10
+  genres with >=  100 scores: 14
+
+Instrument-family prevalence from MIDI programs (share of all scores):
+  piano               197396   88.6%
+  ensemble_voice       12106    5.4%
+  pipe                  9334    4.2%
+  strings               8097    3.6%
+  brass                 7792    3.5%
+  reed                  7380    3.3%
+  synth_pad             3912    1.8%
+  organ                 3623    1.6%
+  guitar                3435    1.5%
+  bass                  2810    1.3%
+  chromatic_perc        2181    1.0%
+  synth_lead             404    0.2%
+  synth_fx               347    0.2%
+  ethnic                 258    0.1%
+  percussive             190    0.1%
+  sfx                     39    0.0%
+  other                    1    0.0%
+  piano-family only          : 184657 ( 82.9%)
+  every track is program 0   : 183767 ( 82.5%)   <- program 0 is also the default when no instrument was set
+  exactly one family         : 204220 ( 91.7%)
+  two or more families       : 18600 (  8.3%)
+
+Number of tracks:
+    1 tracks  182845   82.1%
+    2 tracks   14580    6.5%
+    3 tracks    4384    2.0%
+    4 tracks    8306    3.7%
+    5 tracks    4978    2.2%
+   6+ tracks    7727    3.5%
+
+Leakage groups among genre-labelled scores (unique group ids):
+  best_path                  groups=  20759  largest=[1188, 526, 467, 264, 236]
+  best_arrangement           groups=  32131  largest=[1037, 526, 236, 231, 182]
+  best_unique_arrangement    groups=  43583  largest=[1007, 504, 191, 177, 171]
+
+Length of genre-labelled scores (10% / 50% / 90% / 99%):
+  n_tokens      112      302     2001     9759
+  n_notes       102      275     1500     7983
+  bars           15       32       97      339
+
+==============================================================================
+SUBSET: no_license_conflict AND all_valid AND deduplicated   (N = 77321)
+==============================================================================
+scores with >=1 genre label :   42942  ( 55.5%)
+scores with free-text tags  :   13445  ( 17.4%)
+genre-labelled scores with >1 genre: 2142 (  5.0%)
+
+Genre label counts (multi-label; share of genre-labelled scores):
+  classical            32376   75.4%
+  folk                  4766   11.1%
+  soundtrack            2776    6.5%
+  rock                  1414    3.3%
+  pop                   1262    2.9%
+  electronic             484    1.1%
+  jazz                   463    1.1%
+  rbfunksoul             417    1.0%
+  religiousmusic         282    0.7%
+  worldmusic             272    0.6%
+  hiphop                 197    0.5%
+  metal                  122    0.3%
+  country                110    0.3%
+  experimental           100    0.2%
+  newage                  47    0.1%
+  comedy                  33    0.1%
+  disco                   32    0.1%
+  reggaeska               17    0.0%
+  blues                   11    0.0%
+  darkwave                 3    0.0%
+  genres with >= 1000 scores: 5
+  genres with >=  500 scores: 5
+  genres with >=  200 scores: 10
+  genres with >=  100 scores: 14
+
+Instrument-family prevalence from MIDI programs (share of all scores):
+  piano                54523   70.5%
+  ensemble_voice       11365   14.7%
+  pipe                  8536   11.0%
+  brass                 7623    9.9%
+  strings               7357    9.5%
+  reed                  7158    9.3%
+  synth_pad             3719    4.8%
+  guitar                3333    4.3%
+  organ                 3298    4.3%
+  bass                  2766    3.6%
+  chromatic_perc        2150    2.8%
+  synth_lead             404    0.5%
+  synth_fx               343    0.4%
+  ethnic                 256    0.3%
+  percussive             190    0.2%
+  sfx                     38    0.0%
+  other                    1    0.0%
+  piano-family only          : 42196 ( 54.6%)
+  every track is program 0   : 41409 ( 53.6%)   <- program 0 is also the default when no instrument was set
+  exactly one family         : 59300 ( 76.7%)
+  two or more families       : 18021 ( 23.3%)
+
+Number of tracks:
+    1 tracks   42411   54.9%
+    2 tracks   10958   14.2%
+    3 tracks    3936    5.1%
+    4 tracks    7655    9.9%
+    5 tracks    4748    6.1%
+   6+ tracks    7613    9.8%
+
+Leakage groups among genre-labelled scores (unique group ids):
+  best_path                  groups=  20660  largest=[171, 151, 83, 79, 75]
+  best_arrangement           groups=  31924  largest=[24, 21, 19, 18, 18]
+  best_unique_arrangement    groups=  42942  largest=[1, 1, 1, 1, 1]
+
+Length of genre-labelled scores (10% / 50% / 90% / 99%):
+  n_tokens      128      365     2418    11378
+  n_notes       118      325     1815     9515
+  bars           15       32      109      386
+
+==============================================================================
+SUBSET: ... AND rated   (N = 10266)
+==============================================================================
+scores with >=1 genre label :    7158  ( 69.7%)
+scores with free-text tags  :    5421  ( 52.8%)
+genre-labelled scores with >1 genre: 1142 ( 16.0%)
+
+Genre label counts (multi-label; share of genre-labelled scores):
+  classical             3595   50.2%
+  soundtrack            1423   19.9%
+  rock                   762   10.6%
+  pop                    688    9.6%
+  folk                   561    7.8%
+  jazz                   294    4.1%
+  electronic             231    3.2%
+  rbfunksoul             209    2.9%
+  worldmusic             157    2.2%
+  religiousmusic         103    1.4%
+  hiphop                  94    1.3%
+  country                 69    1.0%
+  metal                   62    0.9%
+  newage                  28    0.4%
+  experimental            24    0.3%
+  disco                   18    0.3%
+  comedy                  17    0.2%
+  blues                    9    0.1%
+  reggaeska                9    0.1%
+  darkwave                 2    0.0%
+  genres with >= 1000 scores: 2
+  genres with >=  500 scores: 5
+  genres with >=  200 scores: 8
+  genres with >=  100 scores: 10
+
+Instrument-family prevalence from MIDI programs (share of all scores):
+  piano                 6418   62.5%
+  strings               1973   19.2%
+  reed                  1861   18.1%
+  ensemble_voice        1843   18.0%
+  brass                 1755   17.1%
+  pipe                  1564   15.2%
+  guitar                 991    9.7%
+  bass                   742    7.2%
+  organ                  456    4.4%
+  chromatic_perc         453    4.4%
+  synth_pad              116    1.1%
+  synth_lead             102    1.0%
+  synth_fx                66    0.6%
+  ethnic                  48    0.5%
+  percussive              43    0.4%
+  sfx                      7    0.1%
+  piano-family only          : 4163 ( 40.6%)
+  every track is program 0   : 4011 ( 39.1%)   <- program 0 is also the default when no instrument was set
+  exactly one family         : 6973 ( 67.9%)
+  two or more families       : 3293 ( 32.1%)
+
+Number of tracks:
+    1 tracks    4848   47.2%
+    2 tracks    1517   14.8%
+    3 tracks     591    5.8%
+    4 tracks    1003    9.8%
+    5 tracks     545    5.3%
+   6+ tracks    1762   17.2%
+
+Leakage groups among genre-labelled scores (unique group ids):
+  best_path                  groups=   3962  largest=[75, 72, 40, 37, 34]
+  best_arrangement           groups=   6167  largest=[16, 15, 15, 15, 14]
+  best_unique_arrangement    groups=   7158  largest=[1, 1, 1, 1, 1]
+
+Length of genre-labelled scores (10% / 50% / 90% / 99%):
+  n_tokens      231     1128     5844    22639
+  n_notes       192      956     4815    18789
+  bars           24       68      183      716
+
+==============================================================================
+SUBSET: ... AND >= 2 instrument families (multi-instrument)   (N = 18021)
+==============================================================================
+scores with >=1 genre label :   10573  ( 58.7%)
+scores with free-text tags  :    4588  ( 25.5%)
+genre-labelled scores with >1 genre: 832 (  7.9%)
+
+Genre label counts (multi-label; share of genre-labelled scores):
+  classical             7615   72.0%
+  soundtrack            1026    9.7%
+  folk                   717    6.8%
+  rock                   560    5.3%
+  pop                    475    4.5%
+  rbfunksoul             207    2.0%
+  jazz                   175    1.7%
+  electronic             173    1.6%
+  hiphop                 107    1.0%
+  worldmusic             105    1.0%
+  religiousmusic          74    0.7%
+  experimental            70    0.7%
+  metal                   46    0.4%
+  country                 36    0.3%
+  newage                  17    0.2%
+  comedy                  15    0.1%
+  disco                   15    0.1%
+  reggaeska                9    0.1%
+  blues                    3    0.0%
+  genres with >= 1000 scores: 2
+  genres with >=  500 scores: 4
+  genres with >=  200 scores: 6
+  genres with >=  100 scores: 10
+
+Instrument-family prevalence from MIDI programs (share of all scores):
+  piano                12327   68.4%
+  reed                  5891   32.7%
+  pipe                  5679   31.5%
+  brass                 5677   31.5%
+  ensemble_voice        5513   30.6%
+  strings               5030   27.9%
+  synth_pad             3687   20.5%
+  bass                  2536   14.1%
+  guitar                2331   12.9%
+  organ                 2015   11.2%
+  chromatic_perc        1946   10.8%
+  synth_lead             370    2.1%
+  synth_fx               331    1.8%
+  ethnic                 214    1.2%
+  percussive             176    1.0%
+  sfx                     36    0.2%
+  other                    1    0.0%
+  piano-family only          : 0 (  0.0%)
+  every track is program 0   : 0 (  0.0%)   <- program 0 is also the default when no instrument was set
+  exactly one family         : 0 (  0.0%)
+  two or more families       : 18021 (100.0%)
+
+Number of tracks:
+    2 tracks    5966   33.1%
+    3 tracks    1811   10.0%
+    4 tracks    1795   10.0%
+    5 tracks    2325   12.9%
+   6+ tracks    6124   34.0%
+
+Leakage groups among genre-labelled scores (unique group ids):
+  best_path                  groups=   6774  largest=[44, 36, 32, 29, 29]
+  best_arrangement           groups=   9488  largest=[14, 13, 12, 9, 8]
+  best_unique_arrangement    groups=  10573  largest=[1, 1, 1, 1, 1]
+
+Length of genre-labelled scores (10% / 50% / 90% / 99%):
+  n_tokens      172      926     5187    19463
+  n_notes       162      686     4063    16002
+  bars           15       43      140      421
+
+==============================================================================
+INSTRUMENT-ONLY GENRE BASELINE (train=34332, test=8610, split by best_arrangement)
+==============================================================================
+  genre               test n  prior AP  instr-only AP
+  classical             6462     0.751          0.884
+  folk                   997     0.116          0.200
+  soundtrack             550     0.064          0.210
+  rock                   297     0.034          0.142
+  pop                    265     0.031          0.081
+  electronic              90     0.010          0.041
+  jazz                    75     0.009          0.040
+  rbfunksoul              86     0.010          0.064
+  religiousmusic          55     0.006          0.011
+  worldmusic              72     0.008          0.038
+  MACRO                          0.104          0.171

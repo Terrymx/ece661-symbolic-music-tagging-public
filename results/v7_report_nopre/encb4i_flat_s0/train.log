@@ -1,0 +1,26 @@
+encoder initialised from runs/v5_mech_nopre/b4_inst_s0/best.pt: 88 tensors
+encoder frozen: 5,110,016 parameters fixed, 69,132 trained
+b1_inst seed=0 params=5.18M train=39869 labelled={'inst': 39869} distinct={'inst': 39869} steps/epoch=623 globals=True eval_windows=4
+epoch  1     17s  loss inst=0.5885  val mAP inst=0.5330
+epoch  2     16s  loss inst=0.3835  val mAP inst=0.5964
+epoch  3     16s  loss inst=0.3453  val mAP inst=0.6302
+epoch  4     16s  loss inst=0.3127  val mAP inst=0.6507
+epoch  5     16s  loss inst=0.2902  val mAP inst=0.6623
+epoch  6     16s  loss inst=0.2723  val mAP inst=0.6712
+epoch  7     16s  loss inst=0.2622  val mAP inst=0.6759
+epoch  8     16s  loss inst=0.2558  val mAP inst=0.6776
+epoch  9     16s  loss inst=0.2514  val mAP inst=0.6819
+epoch 10     16s  loss inst=0.2476  val mAP inst=0.6812
+epoch 11     16s  loss inst=0.2444  val mAP inst=0.6840
+epoch 12     16s  loss inst=0.2428  val mAP inst=0.6845
+epoch 13     16s  loss inst=0.2437  val mAP inst=0.6842
+epoch 14     16s  loss inst=0.2424  val mAP inst=0.6857
+epoch 15     16s  loss inst=0.2414  val mAP inst=0.6858
+epoch 16     16s  loss inst=0.2409  val mAP inst=0.6864
+epoch 17     16s  loss inst=0.2395  val mAP inst=0.6864
+epoch 18     16s  loss inst=0.2394  val mAP inst=0.6864
+epoch 19     16s  loss inst=0.2392  val mAP inst=0.6863
+epoch 20     16s  loss inst=0.2398  val mAP inst=0.6863
+BEST inst: epoch 16  val mAP 0.6864  test mAP 0.6895  top5 0.7446  macro-F1 0.6556  micro-F1 0.7396
+encoder unchanged: True
+DONE

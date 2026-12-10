@@ -1,0 +1,55 @@
+04:31:36 start b1_genre_g0.03_s0 on gpu 7
+04:31:36 start b2_g0.03_s0 on gpu 0
+04:31:36 start b3_g0.03_s0 on gpu 5
+04:47:31 end   b1_genre_g0.03_s0 (exit 0)
+04:47:31 start b1_genre_g0.1_s0 on gpu 7
+05:03:57 end   b2_g0.03_s0 (exit 0)
+05:03:57 start b2_g0.1_s0 on gpu 0
+05:04:05 end   b1_genre_g0.1_s0 (exit 0)
+05:04:05 start b3_g0.1_s0 on gpu 7
+05:12:32 end   b3_g0.03_s0 (exit 0)
+05:12:32 start b1_genre_g0.3_s0 on gpu 5
+05:29:23 end   b1_genre_g0.3_s0 (exit 0)
+05:29:23 start b2_g0.3_s0 on gpu 5
+05:35:54 end   b2_g0.1_s0 (exit 0)
+05:35:54 start b3_g0.3_s0 on gpu 0
+05:45:48 end   b3_g0.1_s0 (exit 0)
+05:45:48 start b1_genre_g0.03_s1 on gpu 7
+06:02:29 end   b1_genre_g0.03_s1 (exit 0)
+06:02:29 start b2_g0.03_s1 on gpu 7
+06:06:16 end   b3_g0.3_s0 (exit 0)
+06:06:17 start b3_g0.03_s1 on gpu 0
+06:07:56 end   b2_g0.3_s0 (exit 0)
+06:07:56 start b1_genre_g0.1_s1 on gpu 5
+06:24:09 end   b1_genre_g0.1_s1 (exit 0)
+06:24:09 start b2_g0.1_s1 on gpu 5
+06:39:38 end   b3_g0.03_s1 (exit 0)
+06:39:38 start b3_g0.1_s1 on gpu 0
+06:45:01 end   b2_g0.03_s1 (exit 0)
+06:45:01 start b1_genre_g0.3_s1 on gpu 7
+07:01:24 end   b1_genre_g0.3_s1 (exit 0)
+07:01:24 start b2_g0.3_s1 on gpu 7
+07:05:07 end   b2_g0.1_s1 (exit 0)
+07:05:07 start b3_g0.3_s1 on gpu 5
+07:12:31 end   b3_g0.1_s1 (exit 0)
+07:12:31 start b1_genre_g0.03_s2 on gpu 0
+07:25:14 end   b1_genre_g0.03_s2 (exit 0)
+07:25:14 start b2_g0.03_s2 on gpu 0
+07:31:28 end   b2_g0.3_s1 (exit 0)
+07:31:28 start b3_g0.03_s2 on gpu 7
+07:36:24 end   b3_g0.3_s1 (exit 0)
+07:36:24 start b1_genre_g0.1_s2 on gpu 5
+07:49:24 end   b1_genre_g0.1_s2 (exit 0)
+07:49:25 start b2_g0.1_s2 on gpu 5
+07:57:54 end   b2_g0.03_s2 (exit 0)
+07:57:54 start b3_g0.1_s2 on gpu 0
+08:04:34 end   b3_g0.03_s2 (exit 0)
+08:04:34 start b1_genre_g0.3_s2 on gpu 7
+08:17:39 end   b1_genre_g0.3_s2 (exit 0)
+08:17:39 start b2_g0.3_s2 on gpu 7
+08:21:27 end   b2_g0.1_s2 (exit 0)
+08:21:27 start b3_g0.3_s2 on gpu 5
+08:30:36 end   b3_g0.1_s2 (exit 0)
+08:47:45 end   b2_g0.3_s2 (exit 0)
+08:51:48 end   b3_g0.3_s2 (exit 0)
+08:51:49 SWEEP FINISHED

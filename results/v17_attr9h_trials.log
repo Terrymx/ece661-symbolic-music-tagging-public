@@ -1,0 +1,20 @@
+12-10 13:46:26 9 runs listed in code_v25/trial9h_runs.txt; shared GPUs, limit 8500 MiB per run
+12-10 13:46:26 start runs/v16_check/trial9h_b3_sepopt on gpu 0
+12-10 13:47:08 end   runs/v16_check/trial9h_b3_sepopt (exit 0)
+12-10 13:47:11 start runs/v16_check/trial9h_b3_shufgenre on gpu 1
+12-10 13:47:28 start runs/v16_check/trial9h_b1_inst_enc06 on gpu 0
+12-10 13:47:46 end   runs/v16_check/trial9h_b3_shufgenre (exit 0)
+12-10 13:47:56 start runs/v16_check/trial9_b3_auxpart on gpu 2
+12-10 13:48:01 end   runs/v16_check/trial9h_b1_inst_enc06 (exit 0)
+12-10 13:48:07 start runs/v16_check/trial9_b3_auxscore on gpu 1
+12-10 13:48:21 start runs/v16_check/trial9_b1_inst_auxpart on gpu 0
+12-10 13:48:32 end   runs/v16_check/trial9_b3_auxpart (exit 0)
+12-10 13:48:41 start runs/v16_check/trial9_b3_ctx on gpu 3
+12-10 13:48:43 end   runs/v16_check/trial9_b3_auxscore (exit 0)
+12-10 13:48:53 start runs/v16_check/trial9_b3_ctxshuf on gpu 2
+12-10 13:48:55 end   runs/v16_check/trial9_b1_inst_auxpart (exit 0)
+12-10 13:49:04 start runs/v16_check/trial9_b1_inst_ctx on gpu 1
+12-10 13:49:18 end   runs/v16_check/trial9_b3_ctx (exit 0)
+12-10 13:49:28 end   runs/v16_check/trial9_b3_ctxshuf (exit 0)
+12-10 13:49:38 end   runs/v16_check/trial9_b1_inst_ctx (exit 0)
+12-10 13:52:26 QUEUE FINISHED

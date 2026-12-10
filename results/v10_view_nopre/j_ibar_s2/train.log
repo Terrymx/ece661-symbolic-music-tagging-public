@@ -1,0 +1,25 @@
+read-outs: inst bar, genre bar
+b5 seed=2 params=6.96M train=39869 labelled={'inst': 39869, 'genre': 25582} distinct={'inst': 39869, 'genre': 25582} steps/epoch=623 globals=True eval_windows=4
+epoch  1     67s  loss inst=0.4988 genre=0.4122  val mAP inst=0.5810 genre=0.2447
+epoch  2     67s  loss inst=0.3638 genre=0.3393  val mAP inst=0.6365 genre=0.2512
+epoch  3     68s  loss inst=0.3307 genre=0.3186  val mAP inst=0.6486 genre=0.2768
+epoch  4     67s  loss inst=0.3107 genre=0.3038  val mAP inst=0.6735 genre=0.2704
+epoch  5     68s  loss inst=0.2953 genre=0.2907  val mAP inst=0.6912 genre=0.2892
+epoch  6     68s  loss inst=0.2820 genre=0.2742  val mAP inst=0.6871 genre=0.2863
+epoch  7     64s  loss inst=0.2702 genre=0.2569  val mAP inst=0.6999 genre=0.2886
+epoch  8     65s  loss inst=0.2597 genre=0.2382  val mAP inst=0.7102 genre=0.2859
+epoch  9     69s  loss inst=0.2475 genre=0.2197  val mAP inst=0.7109 genre=0.3004
+epoch 10     67s  loss inst=0.2377 genre=0.1988  val mAP inst=0.7117 genre=0.2786
+epoch 11     68s  loss inst=0.2276 genre=0.1798  val mAP inst=0.7120 genre=0.2812
+epoch 12     67s  loss inst=0.2166 genre=0.1605  val mAP inst=0.7162 genre=0.2842
+epoch 13     68s  loss inst=0.2071 genre=0.1480  val mAP inst=0.7169 genre=0.2853
+epoch 14     68s  loss inst=0.1980 genre=0.1325  val mAP inst=0.7177 genre=0.2837
+epoch 15     68s  loss inst=0.1915 genre=0.1211  val mAP inst=0.7171 genre=0.2794
+epoch 16     68s  loss inst=0.1858 genre=0.1119  val mAP inst=0.7200 genre=0.2731
+epoch 17     68s  loss inst=0.1808 genre=0.1061  val mAP inst=0.7203 genre=0.2718
+epoch 18     66s  loss inst=0.1772 genre=0.1012  val mAP inst=0.7195 genre=0.2696
+epoch 19     66s  loss inst=0.1758 genre=0.0989  val mAP inst=0.7192 genre=0.2708
+epoch 20     68s  loss inst=0.1743 genre=0.0977  val mAP inst=0.7191 genre=0.2702
+BEST inst: epoch 17  val mAP 0.7203  test mAP 0.7189  top5 0.7854  macro-F1 0.6782  micro-F1 0.7649
+BEST genre: epoch 9  val mAP 0.3004  test mAP 0.3055  top5 0.4632  macro-F1 0.3238  micro-F1 0.7223
+DONE

@@ -1,0 +1,282 @@
+12-06 09:19:01 140 runs listed in code_v17/view_runs.txt
+12-06 09:19:02 start runs/v10_view_nopre/g_part_s0 on gpu 4
+12-06 09:19:47 start runs/v10_view_nopre/g_pb_s0 on gpu 5
+12-06 09:20:32 start runs/v10_view_nopre/g_pp_s0 on gpu 6
+12-06 09:21:17 start runs/v10_view_nopre/g_bb_s0 on gpu 7
+12-06 09:33:22 end   runs/v10_view_nopre/g_part_s0 (exit 0)
+12-06 09:33:42 start runs/v10_view_nopre/j_gflat_s0 on gpu 4
+12-06 09:35:03 end   runs/v10_view_nopre/g_pb_s0 (exit 0)
+12-06 09:35:23 start runs/v10_view_nopre/j_gpart_s0 on gpu 5
+12-06 09:35:41 end   runs/v10_view_nopre/g_pp_s0 (exit 0)
+12-06 09:36:01 start runs/v10_view_nopre/j_gpb_s0 on gpu 6
+12-06 09:36:52 end   runs/v10_view_nopre/g_bb_s0 (exit 0)
+12-06 09:37:12 start runs/v10_view_nopre/dual_s0 on gpu 7
+12-06 09:57:50 end   runs/v10_view_nopre/j_gflat_s0 (exit 0)
+12-06 09:58:10 start runs/v10_view_nopre/dual_shared_s0 on gpu 4
+12-06 09:59:49 end   runs/v10_view_nopre/j_gpart_s0 (exit 0)
+12-06 10:00:09 start runs/v10_view_nopre/i_bar_s0 on gpu 5
+12-06 10:01:57 end   runs/v10_view_nopre/j_gpb_s0 (exit 0)
+12-06 10:02:17 start runs/v10_view_nopre/i_pb_s0 on gpu 6
+12-06 10:05:35 end   runs/v10_view_nopre/dual_s0 (exit 0)
+12-06 10:05:56 start runs/v10_view_nopre/j_iflat_s0 on gpu 7
+12-06 10:23:21 end   runs/v10_view_nopre/i_bar_s0 (exit 0)
+12-06 10:23:31 end   runs/v10_view_nopre/dual_shared_s0 (exit 0)
+12-06 10:23:41 start runs/v10_view_nopre/j_ibar_s0 on gpu 5
+12-06 10:23:52 start runs/v10_view_nopre/j_ipb_s0 on gpu 4
+12-06 10:26:21 end   runs/v10_view_nopre/i_pb_s0 (exit 0)
+12-06 10:26:41 start runs/v10_view_pre/g_part_s0 on gpu 6
+12-06 10:30:17 end   runs/v10_view_nopre/j_iflat_s0 (exit 0)
+12-06 10:30:37 start runs/v10_view_pre/g_pb_s0 on gpu 7
+12-06 10:40:57 end   runs/v10_view_pre/g_part_s0 (exit 0)
+12-06 10:41:17 start runs/v10_view_pre/g_pp_s0 on gpu 6
+12-06 10:45:58 end   runs/v10_view_pre/g_pb_s0 (exit 0)
+12-06 10:46:18 start runs/v10_view_pre/g_bb_s0 on gpu 7
+12-06 10:49:11 end   runs/v10_view_nopre/j_ibar_s0 (exit 0)
+12-06 10:49:32 start runs/v10_view_pre/j_gflat_s0 on gpu 5
+12-06 10:49:50 end   runs/v10_view_nopre/j_ipb_s0 (exit 0)
+12-06 10:50:11 start runs/v10_view_pre/j_gpart_s0 on gpu 4
+12-06 10:56:36 end   runs/v10_view_pre/g_pp_s0 (exit 0)
+12-06 10:56:56 start runs/v10_view_pre/j_gpb_s0 on gpu 6
+12-06 11:01:27 end   runs/v10_view_pre/g_bb_s0 (exit 0)
+12-06 11:01:47 start runs/v10_view_pre/dual_s0 on gpu 7
+12-06 11:12:50 end   runs/v10_view_pre/j_gflat_s0 (exit 0)
+12-06 11:13:10 start runs/v10_view_pre/dual_shared_s0 on gpu 5
+12-06 11:14:47 end   runs/v10_view_pre/j_gpart_s0 (exit 0)
+12-06 11:15:08 start runs/v10_view_pre/i_bar_s0 on gpu 4
+12-06 11:22:53 end   runs/v10_view_pre/j_gpb_s0 (exit 0)
+12-06 11:23:13 start runs/v10_view_pre/i_pb_s0 on gpu 6
+12-06 11:29:12 end   runs/v10_view_pre/dual_s0 (exit 0)
+12-06 11:29:32 start runs/v10_view_pre/j_iflat_s0 on gpu 7
+12-06 11:37:58 end   runs/v10_view_pre/i_bar_s0 (exit 0)
+12-06 11:38:19 start runs/v10_view_pre/j_ibar_s0 on gpu 4
+12-06 11:38:33 end   runs/v10_view_pre/dual_shared_s0 (exit 0)
+12-06 11:38:54 start runs/v10_view_pre/j_ipb_s0 on gpu 5
+12-06 11:47:54 end   runs/v10_view_pre/i_pb_s0 (exit 0)
+12-06 11:48:14 start runs/v10_view_nopre/g_part_s1 on gpu 6
+12-06 11:53:37 end   runs/v10_view_pre/j_iflat_s0 (exit 0)
+12-06 11:53:57 start runs/v10_view_nopre/g_pb_s1 on gpu 7
+12-06 12:02:34 end   runs/v10_view_nopre/g_part_s1 (exit 0)
+12-06 12:02:43 end   runs/v10_view_pre/j_ibar_s0 (exit 0)
+12-06 12:02:54 start runs/v10_view_nopre/g_pp_s1 on gpu 6
+12-06 12:03:04 start runs/v10_view_nopre/g_bb_s1 on gpu 4
+12-06 12:04:54 end   runs/v10_view_pre/j_ipb_s0 (exit 0)
+12-06 12:05:14 start runs/v10_view_nopre/j_gflat_s1 on gpu 5
+12-06 12:09:08 end   runs/v10_view_nopre/g_pb_s1 (exit 0)
+12-06 12:09:28 start runs/v10_view_nopre/j_gpart_s1 on gpu 7
+12-06 12:18:10 end   runs/v10_view_nopre/g_pp_s1 (exit 0)
+12-06 12:18:28 end   runs/v10_view_nopre/g_bb_s1 (exit 0)
+12-06 12:18:30 start runs/v10_view_nopre/j_gpb_s1 on gpu 6
+12-06 12:18:48 start runs/v10_view_nopre/dual_s1 on gpu 4
+12-06 12:29:20 end   runs/v10_view_nopre/j_gflat_s1 (exit 0)
+12-06 12:29:41 start runs/v10_view_nopre/dual_shared_s1 on gpu 5
+12-06 12:34:50 end   runs/v10_view_nopre/j_gpart_s1 (exit 0)
+12-06 12:35:10 start runs/v10_view_nopre/i_bar_s1 on gpu 7
+12-06 12:44:31 end   runs/v10_view_nopre/j_gpb_s1 (exit 0)
+12-06 12:44:51 start runs/v10_view_nopre/i_pb_s1 on gpu 6
+12-06 12:45:35 end   runs/v10_view_nopre/dual_s1 (exit 0)
+12-06 12:45:56 start runs/v10_view_nopre/j_iflat_s1 on gpu 4
+12-06 12:55:29 end   runs/v10_view_nopre/dual_shared_s1 (exit 0)
+12-06 12:55:50 start runs/v10_view_nopre/j_ibar_s1 on gpu 5
+12-06 12:57:53 end   runs/v10_view_nopre/i_bar_s1 (exit 0)
+12-06 12:58:13 start runs/v10_view_nopre/j_ipb_s1 on gpu 7
+12-06 13:10:03 end   runs/v10_view_nopre/i_pb_s1 (exit 0)
+12-06 13:10:10 end   runs/v10_view_nopre/j_iflat_s1 (exit 0)
+12-06 13:10:23 start runs/v10_view_pre/g_part_s1 on gpu 6
+12-06 13:10:30 start runs/v10_view_pre/g_pb_s1 on gpu 4
+12-06 13:21:00 end   runs/v10_view_nopre/j_ibar_s1 (exit 0)
+12-06 13:21:20 start runs/v10_view_pre/g_pp_s1 on gpu 5
+12-06 13:24:28 end   runs/v10_view_pre/g_part_s1 (exit 0)
+12-06 13:24:48 start runs/v10_view_pre/g_bb_s1 on gpu 6
+12-06 13:25:42 end   runs/v10_view_pre/g_pb_s1 (exit 0)
+12-06 13:25:55 end   runs/v10_view_nopre/j_ipb_s1 (exit 0)
+12-06 13:26:02 start runs/v10_view_pre/j_gflat_s1 on gpu 4
+12-06 13:26:15 start runs/v10_view_pre/j_gpart_s1 on gpu 7
+12-06 13:36:42 end   runs/v10_view_pre/g_pp_s1 (exit 0)
+12-06 13:37:02 start runs/v10_view_pre/j_gpb_s1 on gpu 5
+12-06 13:40:14 end   runs/v10_view_pre/g_bb_s1 (exit 0)
+12-06 13:40:34 start runs/v10_view_pre/dual_s1 on gpu 6
+12-06 13:48:53 end   runs/v10_view_pre/j_gflat_s1 (exit 0)
+12-06 13:49:14 start runs/v10_view_pre/dual_shared_s1 on gpu 4
+12-06 13:51:21 end   runs/v10_view_pre/j_gpart_s1 (exit 0)
+12-06 13:51:41 start runs/v10_view_pre/i_bar_s1 on gpu 7
+12-06 14:03:37 end   runs/v10_view_pre/j_gpb_s1 (exit 0)
+12-06 14:03:58 start runs/v10_view_pre/i_pb_s1 on gpu 5
+12-06 14:09:12 end   runs/v10_view_pre/dual_s1 (exit 0)
+12-06 14:09:33 start runs/v10_view_pre/j_iflat_s1 on gpu 6
+12-06 14:14:23 end   runs/v10_view_pre/dual_shared_s1 (exit 0)
+12-06 14:14:28 end   runs/v10_view_pre/i_bar_s1 (exit 0)
+12-06 14:14:44 start runs/v10_view_pre/j_ibar_s1 on gpu 4
+12-06 14:14:49 start runs/v10_view_pre/j_ipb_s1 on gpu 7
+12-06 14:27:43 end   runs/v10_view_pre/i_pb_s1 (exit 0)
+12-06 14:28:04 start runs/v10_view_nopre/g_part_s2 on gpu 5
+12-06 14:33:36 end   runs/v10_view_pre/j_iflat_s1 (exit 0)
+12-06 14:33:45 start runs/v10_view_nopre/g_pb_s2 on gpu 2
+12-06 14:40:05 end   runs/v10_view_pre/j_ibar_s1 (exit 0)
+12-06 14:40:26 start runs/v10_view_nopre/g_pp_s2 on gpu 4
+12-06 14:40:56 end   runs/v10_view_pre/j_ipb_s1 (exit 0)
+12-06 14:41:16 start runs/v10_view_nopre/g_bb_s2 on gpu 7
+12-06 14:42:17 end   runs/v10_view_nopre/g_part_s2 (exit 0)
+12-06 14:42:38 start runs/v10_view_nopre/j_gflat_s2 on gpu 5
+12-06 14:49:17 end   runs/v10_view_nopre/g_pb_s2 (exit 0)
+12-06 14:49:37 start runs/v10_view_nopre/j_gpart_s2 on gpu 2
+12-06 14:55:50 end   runs/v10_view_nopre/g_pp_s2 (exit 0)
+12-06 14:56:10 start runs/v10_view_nopre/j_gpb_s2 on gpu 4
+12-06 14:56:49 end   runs/v10_view_nopre/g_bb_s2 (exit 0)
+12-06 14:57:10 start runs/v10_view_nopre/dual_s2 on gpu 7
+12-06 15:06:41 end   runs/v10_view_nopre/j_gflat_s2 (exit 0)
+12-06 15:07:01 start runs/v10_view_nopre/dual_shared_s2 on gpu 5
+12-06 15:14:34 end   runs/v10_view_nopre/j_gpart_s2 (exit 0)
+12-06 15:14:55 start runs/v10_view_nopre/i_bar_s2 on gpu 2
+12-06 15:23:02 end   runs/v10_view_nopre/j_gpb_s2 (exit 0)
+12-06 15:23:23 start runs/v10_view_nopre/i_pb_s2 on gpu 4
+12-06 15:25:12 end   runs/v10_view_nopre/dual_s2 (exit 0)
+12-06 15:25:33 start runs/v10_view_nopre/j_iflat_s2 on gpu 7
+12-06 15:32:30 end   runs/v10_view_nopre/dual_shared_s2 (exit 0)
+12-06 15:32:51 start runs/v10_view_nopre/j_ibar_s2 on gpu 5
+12-06 15:37:44 end   runs/v10_view_nopre/i_bar_s2 (exit 0)
+12-06 15:38:05 start runs/v10_view_nopre/j_ipb_s2 on gpu 2
+12-06 15:48:07 end   runs/v10_view_nopre/i_pb_s2 (exit 0)
+12-06 15:48:28 start runs/v10_view_pre/g_part_s2 on gpu 4
+12-06 15:49:50 end   runs/v10_view_nopre/j_iflat_s2 (exit 0)
+12-06 15:50:11 start runs/v10_view_pre/g_pb_s2 on gpu 7
+12-06 15:58:17 end   runs/v10_view_nopre/j_ibar_s2 (exit 0)
+12-06 15:58:38 start runs/v10_view_pre/g_pp_s2 on gpu 5
+12-06 16:02:42 end   runs/v10_view_pre/g_part_s2 (exit 0)
+12-06 16:03:03 start runs/v10_view_pre/g_bb_s2 on gpu 4
+12-06 16:04:33 end   runs/v10_view_nopre/j_ipb_s2 (exit 0)
+12-06 16:04:54 start runs/v10_view_pre/j_gflat_s2 on gpu 2
+12-06 16:05:16 end   runs/v10_view_pre/g_pb_s2 (exit 0)
+12-06 16:05:37 start runs/v10_view_pre/j_gpart_s2 on gpu 7
+12-06 16:13:51 end   runs/v10_view_pre/g_pp_s2 (exit 0)
+12-06 16:14:11 start runs/v10_view_pre/j_gpb_s2 on gpu 5
+12-06 16:18:26 end   runs/v10_view_pre/g_bb_s2 (exit 0)
+12-06 16:18:47 start runs/v10_view_pre/dual_s2 on gpu 4
+12-06 16:27:53 end   runs/v10_view_pre/j_gflat_s2 (exit 0)
+12-06 16:28:14 start runs/v10_view_pre/dual_shared_s2 on gpu 2
+12-06 16:30:06 end   runs/v10_view_pre/j_gpart_s2 (exit 0)
+12-06 16:30:27 start runs/v10_view_pre/i_bar_s2 on gpu 7
+12-06 16:39:57 end   runs/v10_view_pre/j_gpb_s2 (exit 0)
+12-06 16:40:18 start runs/v10_view_pre/i_pb_s2 on gpu 5
+12-06 16:46:43 end   runs/v10_view_pre/dual_s2 (exit 0)
+12-06 16:47:04 start runs/v10_view_pre/j_iflat_s2 on gpu 4
+12-06 16:53:19 end   runs/v10_view_pre/i_bar_s2 (exit 0)
+12-06 16:53:39 start runs/v10_view_pre/j_ibar_s2 on gpu 7
+12-06 16:54:14 end   runs/v10_view_pre/dual_shared_s2 (exit 0)
+12-06 16:54:35 start runs/v10_view_pre/j_ipb_s2 on gpu 2
+12-06 17:04:54 end   runs/v10_view_pre/i_pb_s2 (exit 0)
+12-06 17:05:14 start runs/v10_view_nopre/g_part_s3 on gpu 5
+12-06 17:10:57 end   runs/v10_view_pre/j_iflat_s2 (exit 0)
+12-06 17:11:17 start runs/v10_view_nopre/g_pb_s3 on gpu 4
+12-06 17:18:42 end   runs/v10_view_pre/j_ibar_s2 (exit 0)
+12-06 17:19:03 start runs/v10_view_nopre/g_pp_s3 on gpu 7
+12-06 17:19:43 end   runs/v10_view_nopre/g_part_s3 (exit 0)
+12-06 17:20:03 start runs/v10_view_nopre/g_bb_s3 on gpu 5
+12-06 17:21:26 end   runs/v10_view_pre/j_ipb_s2 (exit 0)
+12-06 17:21:47 start runs/v10_view_nopre/j_gflat_s3 on gpu 2
+12-06 17:26:45 end   runs/v10_view_nopre/g_pb_s3 (exit 0)
+12-06 17:27:06 start runs/v10_view_nopre/j_gpart_s3 on gpu 4
+12-06 17:34:44 end   runs/v10_view_nopre/g_pp_s3 (exit 0)
+12-06 17:35:05 start runs/v10_view_nopre/j_gpb_s3 on gpu 7
+12-06 17:35:52 end   runs/v10_view_nopre/g_bb_s3 (exit 0)
+12-06 17:36:13 start runs/v10_view_nopre/dual_s3 on gpu 5
+12-06 17:45:30 end   runs/v10_view_nopre/j_gflat_s3 (exit 0)
+12-06 17:45:51 start runs/v10_view_nopre/dual_shared_s3 on gpu 2
+12-06 17:51:00 end   runs/v10_view_nopre/j_gpart_s3 (exit 0)
+12-06 17:51:21 start runs/v10_view_nopre/i_bar_s3 on gpu 4
+12-06 18:02:39 end   runs/v10_view_nopre/j_gpb_s3 (exit 0)
+12-06 18:03:00 start runs/v10_view_nopre/i_pb_s3 on gpu 7
+12-06 18:04:55 end   runs/v10_view_nopre/dual_s3 (exit 0)
+12-06 18:05:16 start runs/v10_view_nopre/j_iflat_s3 on gpu 5
+12-06 18:12:03 end   runs/v10_view_nopre/dual_shared_s3 (exit 0)
+12-06 18:12:23 start runs/v10_view_nopre/j_ibar_s3 on gpu 2
+12-06 18:14:12 end   runs/v10_view_nopre/i_bar_s3 (exit 0)
+12-06 18:14:33 start runs/v10_view_nopre/j_ipb_s3 on gpu 4
+12-06 18:28:02 end   runs/v10_view_nopre/i_pb_s3 (exit 0)
+12-06 18:28:23 start runs/v10_view_pre/g_part_s3 on gpu 7
+12-06 18:29:10 end   runs/v10_view_nopre/j_iflat_s3 (exit 0)
+12-06 18:29:31 start runs/v10_view_pre/g_pb_s3 on gpu 5
+12-06 18:37:42 end   runs/v10_view_nopre/j_ibar_s3 (exit 0)
+12-06 18:38:03 start runs/v10_view_pre/g_pp_s3 on gpu 2
+12-06 18:40:44 end   runs/v10_view_nopre/j_ipb_s3 (exit 0)
+12-06 18:41:05 start runs/v10_view_pre/g_bb_s3 on gpu 4
+12-06 18:42:23 end   runs/v10_view_pre/g_part_s3 (exit 0)
+12-06 18:42:44 start runs/v10_view_pre/j_gflat_s3 on gpu 7
+12-06 18:45:19 end   runs/v10_view_pre/g_pb_s3 (exit 0)
+12-06 18:45:40 start runs/v10_view_pre/j_gpart_s3 on gpu 5
+12-06 18:53:37 end   runs/v10_view_pre/g_pp_s3 (exit 0)
+12-06 18:53:58 start runs/v10_view_pre/j_gpb_s3 on gpu 2
+12-06 18:56:23 end   runs/v10_view_pre/g_bb_s3 (exit 0)
+12-06 18:56:44 start runs/v10_view_pre/dual_s3 on gpu 4
+12-06 19:06:08 end   runs/v10_view_pre/j_gflat_s3 (exit 0)
+12-06 19:06:29 start runs/v10_view_pre/dual_shared_s3 on gpu 7
+12-06 19:10:32 end   runs/v10_view_pre/j_gpart_s3 (exit 0)
+12-06 19:10:53 start runs/v10_view_pre/i_bar_s3 on gpu 5
+12-06 19:21:17 end   runs/v10_view_pre/j_gpb_s3 (exit 0)
+12-06 19:21:38 start runs/v10_view_pre/i_pb_s3 on gpu 2
+12-06 19:23:52 end   runs/v10_view_pre/dual_s3 (exit 0)
+12-06 19:24:13 start runs/v10_view_pre/j_iflat_s3 on gpu 4
+12-06 19:31:54 end   runs/v10_view_pre/dual_shared_s3 (exit 0)
+12-06 19:32:15 start runs/v10_view_pre/j_ibar_s3 on gpu 7
+12-06 19:33:51 end   runs/v10_view_pre/i_bar_s3 (exit 0)
+12-06 19:34:12 start runs/v10_view_pre/j_ipb_s3 on gpu 5
+12-06 19:45:56 end   runs/v10_view_pre/i_pb_s3 (exit 0)
+12-06 19:46:17 start runs/v10_view_nopre/g_part_s4 on gpu 2
+12-06 19:48:04 end   runs/v10_view_pre/j_iflat_s3 (exit 0)
+12-06 19:48:25 start runs/v10_view_nopre/g_pb_s4 on gpu 4
+12-06 19:57:50 end   runs/v10_view_pre/j_ibar_s3 (exit 0)
+12-06 19:58:11 start runs/v10_view_nopre/g_pp_s4 on gpu 7
+12-06 20:00:29 end   runs/v10_view_pre/j_ipb_s3 (exit 0)
+12-06 20:00:44 end   runs/v10_view_nopre/g_part_s4 (exit 0)
+12-06 20:00:50 start runs/v10_view_nopre/g_bb_s4 on gpu 5
+12-06 20:01:05 start runs/v10_view_nopre/j_gflat_s4 on gpu 2
+12-06 20:04:16 end   runs/v10_view_nopre/g_pb_s4 (exit 0)
+12-06 20:04:37 start runs/v10_view_nopre/j_gpart_s4 on gpu 4
+12-06 20:13:58 end   runs/v10_view_nopre/g_pp_s4 (exit 0)
+12-06 20:14:19 start runs/v10_view_nopre/j_gpb_s4 on gpu 7
+12-06 20:16:23 end   runs/v10_view_nopre/g_bb_s4 (exit 0)
+12-06 20:16:44 start runs/v10_view_nopre/dual_s4 on gpu 5
+12-06 20:24:57 end   runs/v10_view_nopre/j_gflat_s4 (exit 0)
+12-06 20:25:18 start runs/v10_view_nopre/dual_shared_s4 on gpu 2
+12-06 20:28:54 end   runs/v10_view_nopre/j_gpart_s4 (exit 0)
+12-06 20:29:16 start runs/v10_view_nopre/i_bar_s4 on gpu 4
+12-06 20:40:48 end   runs/v10_view_nopre/j_gpb_s4 (exit 0)
+12-06 20:41:09 start runs/v10_view_nopre/i_pb_s4 on gpu 7
+12-06 20:44:18 end   runs/v10_view_nopre/dual_s4 (exit 0)
+12-06 20:44:39 start runs/v10_view_nopre/j_iflat_s4 on gpu 5
+12-06 20:50:49 end   runs/v10_view_nopre/dual_shared_s4 (exit 0)
+12-06 20:51:10 start runs/v10_view_nopre/j_ibar_s4 on gpu 2
+12-06 20:52:34 end   runs/v10_view_nopre/i_bar_s4 (exit 0)
+12-06 20:52:56 start runs/v10_view_nopre/j_ipb_s4 on gpu 4
+12-06 21:06:03 end   runs/v10_view_nopre/i_pb_s4 (exit 0)
+12-06 21:06:24 start runs/v10_view_pre/g_part_s4 on gpu 7
+12-06 21:08:56 end   runs/v10_view_nopre/j_iflat_s4 (exit 0)
+12-06 21:09:17 start runs/v10_view_pre/g_pb_s4 on gpu 5
+12-06 21:16:29 end   runs/v10_view_nopre/j_ibar_s4 (exit 0)
+12-06 21:16:50 start runs/v10_view_pre/g_pp_s4 on gpu 2
+12-06 21:20:02 end   runs/v10_view_nopre/j_ipb_s4 (exit 0)
+12-06 21:20:24 start runs/v10_view_pre/g_bb_s4 on gpu 4
+12-06 21:21:09 end   runs/v10_view_pre/g_part_s4 (exit 0)
+12-06 21:21:30 start runs/v10_view_pre/j_gflat_s4 on gpu 7
+12-06 21:24:45 end   runs/v10_view_pre/g_pb_s4 (exit 0)
+12-06 21:25:06 start runs/v10_view_pre/j_gpart_s4 on gpu 5
+12-06 21:32:10 end   runs/v10_view_pre/g_pp_s4 (exit 0)
+12-06 21:32:31 start runs/v10_view_pre/j_gpb_s4 on gpu 2
+12-06 21:35:52 end   runs/v10_view_pre/g_bb_s4 (exit 0)
+12-06 21:36:13 start runs/v10_view_pre/dual_s4 on gpu 4
+12-06 21:45:10 end   runs/v10_view_pre/j_gflat_s4 (exit 0)
+12-06 21:45:31 start runs/v10_view_pre/dual_shared_s4 on gpu 7
+12-06 21:50:10 end   runs/v10_view_pre/j_gpart_s4 (exit 0)
+12-06 21:50:31 start runs/v10_view_pre/i_bar_s4 on gpu 5
+12-06 21:58:46 end   runs/v10_view_pre/j_gpb_s4 (exit 0)
+12-06 21:59:08 start runs/v10_view_pre/i_pb_s4 on gpu 2
+12-06 22:04:15 end   runs/v10_view_pre/dual_s4 (exit 0)
+12-06 22:04:36 start runs/v10_view_pre/j_iflat_s4 on gpu 4
+12-06 22:11:52 end   runs/v10_view_pre/dual_shared_s4 (exit 0)
+12-06 22:12:13 start runs/v10_view_pre/j_ibar_s4 on gpu 7
+12-06 22:13:06 end   runs/v10_view_pre/i_bar_s4 (exit 0)
+12-06 22:13:27 start runs/v10_view_pre/j_ipb_s4 on gpu 5
+12-06 22:24:00 end   runs/v10_view_pre/i_pb_s4 (exit 0)
+12-06 22:28:20 end   runs/v10_view_pre/j_iflat_s4 (exit 0)
+12-06 22:37:47 end   runs/v10_view_pre/j_ibar_s4 (exit 0)
+12-06 22:40:04 end   runs/v10_view_pre/j_ipb_s4 (exit 0)
+12-06 22:40:25 QUEUE FINISHED

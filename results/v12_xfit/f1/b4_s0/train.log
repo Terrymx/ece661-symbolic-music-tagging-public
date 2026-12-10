@@ -1,0 +1,25 @@
+fold 1: train 39750, validation 5107, test 4993 scores
+b4 seed=0 params=6.96M train=39750 labelled={'inst': 39750, 'genre': 25347} distinct={'inst': 39750, 'genre': 25347} steps/epoch=622 globals=True eval_windows=4
+epoch  1    129s  loss inst=0.4738 genre=0.4216  val mAP inst=0.5900 genre=0.2459
+epoch  2    127s  loss inst=0.3499 genre=0.3419  val mAP inst=0.6575 genre=0.2577
+epoch  3     90s  loss inst=0.3162 genre=0.3171  val mAP inst=0.6795 genre=0.2628
+epoch  4     68s  loss inst=0.2978 genre=0.3032  val mAP inst=0.6930 genre=0.2679
+epoch  5     68s  loss inst=0.2828 genre=0.2890  val mAP inst=0.7087 genre=0.2878
+epoch  6     67s  loss inst=0.2705 genre=0.2749  val mAP inst=0.7086 genre=0.2835
+epoch  7     68s  loss inst=0.2582 genre=0.2589  val mAP inst=0.7212 genre=0.2803
+epoch  8     65s  loss inst=0.2484 genre=0.2403  val mAP inst=0.7269 genre=0.2870
+epoch  9     66s  loss inst=0.2379 genre=0.2203  val mAP inst=0.7306 genre=0.2980
+epoch 10     68s  loss inst=0.2268 genre=0.2021  val mAP inst=0.7279 genre=0.2912
+epoch 11     68s  loss inst=0.2172 genre=0.1826  val mAP inst=0.7317 genre=0.2859
+epoch 12     67s  loss inst=0.2063 genre=0.1636  val mAP inst=0.7323 genre=0.2984
+epoch 13     64s  loss inst=0.1971 genre=0.1473  val mAP inst=0.7280 genre=0.2918
+epoch 14     66s  loss inst=0.1891 genre=0.1341  val mAP inst=0.7281 genre=0.2979
+epoch 15     68s  loss inst=0.1808 genre=0.1218  val mAP inst=0.7268 genre=0.2969
+epoch 16     67s  loss inst=0.1758 genre=0.1132  val mAP inst=0.7314 genre=0.2879
+epoch 17     67s  loss inst=0.1708 genre=0.1073  val mAP inst=0.7296 genre=0.2921
+epoch 18    106s  loss inst=0.1673 genre=0.1008  val mAP inst=0.7279 genre=0.2931
+epoch 19    126s  loss inst=0.1658 genre=0.0967  val mAP inst=0.7288 genre=0.2905
+epoch 20    126s  loss inst=0.1652 genre=0.0953  val mAP inst=0.7289 genre=0.2903
+BEST inst: epoch 12  val mAP 0.7323  test mAP 0.7333  top5 0.7982  macro-F1 0.6893  micro-F1 0.7729
+BEST genre: epoch 12  val mAP 0.2984  test mAP 0.2840  top5 0.4244  macro-F1 0.3097  micro-F1 0.7362
+DONE

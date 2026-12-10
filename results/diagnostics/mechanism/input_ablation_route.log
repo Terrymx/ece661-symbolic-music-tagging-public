@@ -1,0 +1,27 @@
+  one_part: fields changed [4]
+  fold_register: fields changed [2]
+  equal_durations: fields changed [3]
+  shuffle_pitch: fields changed [2]
+  shuffle_dur: fields changed [3]
+  shuffle_notes: fields changed [0, 1, 2, 3, 4, 5]
+genre gradient kept out of the whole encoder: b3 seed 0 done  intact=0.543 one_part=0.526 fold_register=0.435 equal_durations=0.464 shuffle_pitch=0.529 shuffle_dur=0.534 shuffle_notes=0.541
+genre gradient kept out of the whole encoder: b3 seed 1 done  intact=0.540 one_part=0.520 fold_register=0.423 equal_durations=0.472 shuffle_pitch=0.533 shuffle_dur=0.532 shuffle_notes=0.542
+genre gradient kept out of the whole encoder: b3 seed 2 done  intact=0.546 one_part=0.508 fold_register=0.437 equal_durations=0.479 shuffle_pitch=0.529 shuffle_dur=0.538 shuffle_notes=0.542
+genre gradient kept out of the whole encoder: b3 seed 3 done  intact=0.538 one_part=0.528 fold_register=0.430 equal_durations=0.475 shuffle_pitch=0.530 shuffle_dur=0.533 shuffle_notes=0.535
+genre gradient kept out of the whole encoder: b3 seed 4 done  intact=0.547 one_part=0.520 fold_register=0.450 equal_durations=0.492 shuffle_pitch=0.531 shuffle_dur=0.541 shuffle_notes=0.546
+kept out of the bottom (embeddings, layers 1-2): b3 seed 0 done  intact=0.567 one_part=0.558 fold_register=0.452 equal_durations=0.481 shuffle_pitch=0.556 shuffle_dur=0.556 shuffle_notes=0.567
+kept out of the bottom (embeddings, layers 1-2): b3 seed 1 done  intact=0.582 one_part=0.565 fold_register=0.476 equal_durations=0.480 shuffle_pitch=0.572 shuffle_dur=0.557 shuffle_notes=0.583
+kept out of the bottom (embeddings, layers 1-2): b3 seed 2 done  intact=0.584 one_part=0.551 fold_register=0.460 equal_durations=0.483 shuffle_pitch=0.571 shuffle_dur=0.557 shuffle_notes=0.583
+kept out of the bottom (embeddings, layers 1-2): b3 seed 3 done  intact=0.569 one_part=0.561 fold_register=0.449 equal_durations=0.483 shuffle_pitch=0.563 shuffle_dur=0.554 shuffle_notes=0.565
+kept out of the bottom (embeddings, layers 1-2): b3 seed 4 done  intact=0.576 one_part=0.567 fold_register=0.459 equal_durations=0.485 shuffle_pitch=0.569 shuffle_dur=0.558 shuffle_notes=0.576
+kept out of the middle (layers 3-4): b3 seed 0 done  intact=0.573 one_part=0.567 fold_register=0.479 equal_durations=0.465 shuffle_pitch=0.561 shuffle_dur=0.550 shuffle_notes=0.573
+kept out of the middle (layers 3-4): b3 seed 1 done  intact=0.573 one_part=0.562 fold_register=0.461 equal_durations=0.473 shuffle_pitch=0.560 shuffle_dur=0.549 shuffle_notes=0.572
+kept out of the middle (layers 3-4): b3 seed 2 done  intact=0.576 one_part=0.568 fold_register=0.475 equal_durations=0.483 shuffle_pitch=0.565 shuffle_dur=0.561 shuffle_notes=0.574
+kept out of the middle (layers 3-4): b3 seed 3 done  intact=0.576 one_part=0.572 fold_register=0.470 equal_durations=0.463 shuffle_pitch=0.565 shuffle_dur=0.544 shuffle_notes=0.575
+kept out of the middle (layers 3-4): b3 seed 4 done  intact=0.589 one_part=0.583 fold_register=0.487 equal_durations=0.483 shuffle_pitch=0.573 shuffle_dur=0.568 shuffle_notes=0.590
+kept out of the top (layers 5-6, final norm): b3 seed 0 done  intact=0.583 one_part=0.578 fold_register=0.483 equal_durations=0.486 shuffle_pitch=0.575 shuffle_dur=0.563 shuffle_notes=0.586
+kept out of the top (layers 5-6, final norm): b3 seed 1 done  intact=0.582 one_part=0.575 fold_register=0.454 equal_durations=0.483 shuffle_pitch=0.569 shuffle_dur=0.557 shuffle_notes=0.582
+kept out of the top (layers 5-6, final norm): b3 seed 2 done  intact=0.576 one_part=0.572 fold_register=0.464 equal_durations=0.482 shuffle_pitch=0.561 shuffle_dur=0.555 shuffle_notes=0.575
+kept out of the top (layers 5-6, final norm): b3 seed 3 done  intact=0.584 one_part=0.583 fold_register=0.467 equal_durations=0.472 shuffle_pitch=0.572 shuffle_dur=0.559 shuffle_notes=0.583
+kept out of the top (layers 5-6, final norm): b3 seed 4 done  intact=0.584 one_part=0.585 fold_register=0.480 equal_durations=0.498 shuffle_pitch=0.570 shuffle_dur=0.567 shuffle_notes=0.584
+wrote runs/diagnostics/mechanism/input_ablation_route.md

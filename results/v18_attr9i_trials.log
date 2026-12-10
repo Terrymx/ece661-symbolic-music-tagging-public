@@ -1,0 +1,6 @@
+12-11 02:26:20 2 runs listed in code_v26/trial9i_runs.txt; shared GPUs, limit 8500 MiB per run, next to jobs of: <another user>
+12-11 02:26:21 start runs/v18_check/trial9i_b3_genrecl on gpu 0
+12-11 02:27:01 end   runs/v18_check/trial9i_b3_genrecl (exit 0)
+12-11 02:27:06 start runs/v18_check/trial9i_b3_genrenocl on gpu 1
+12-11 02:27:47 end   runs/v18_check/trial9i_b3_genrenocl (exit 0)
+12-11 02:32:20 QUEUE FINISHED

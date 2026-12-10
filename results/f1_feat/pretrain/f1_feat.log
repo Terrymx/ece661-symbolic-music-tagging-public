@@ -1,0 +1,122 @@
+12-07 08:18:15 60 runs listed in code_feat1/feat_runs.txt
+12-07 08:19:46 start runs/f1_feat/fz_con_genre_s0 on gpu 2
+12-07 08:21:16 start runs/f1_feat/fz_ctl_genre_s0 on gpu 4
+12-07 08:22:01 start runs/f1_feat/fz_v3_genre_s0 on gpu 5
+12-07 08:23:31 start runs/f1_feat/fz_con_inst_s0 on gpu 7
+12-07 08:25:22 end   runs/f1_feat/fz_con_genre_s0 (exit 0)
+12-07 08:25:43 start runs/f1_feat/fz_ctl_inst_s0 on gpu 2
+12-07 08:26:46 end   runs/f1_feat/fz_ctl_genre_s0 (exit 0)
+12-07 08:27:06 start runs/f1_feat/fz_v3_inst_s0 on gpu 4
+12-07 08:27:43 end   runs/f1_feat/fz_v3_genre_s0 (exit 0)
+12-07 08:28:03 start runs/f1_feat/ft_con_genre_s0 on gpu 5
+12-07 08:31:30 end   runs/f1_feat/fz_con_inst_s0 (exit 0)
+12-07 08:31:50 start runs/f1_feat/ft_ctl_genre_s0 on gpu 7
+12-07 08:33:43 end   runs/f1_feat/fz_ctl_inst_s0 (exit 0)
+12-07 08:34:04 start runs/f1_feat/ft_con_inst_s0 on gpu 2
+12-07 08:35:16 end   runs/f1_feat/fz_v3_inst_s0 (exit 0)
+12-07 08:35:37 start runs/f1_feat/ft_ctl_inst_s0 on gpu 4
+12-07 08:41:14 end   runs/f1_feat/ft_con_genre_s0 (exit 0)
+12-07 08:41:34 start runs/f1_feat/b3_con_s0 on gpu 5
+12-07 08:45:08 end   runs/f1_feat/ft_ctl_genre_s0 (exit 0)
+12-07 08:45:28 start runs/f1_feat/b3_ctl_s0 on gpu 7
+12-07 08:55:26 end   runs/f1_feat/ft_con_inst_s0 (exit 0)
+12-07 08:55:47 start runs/f1_feat/fz_con_genre_s1 on gpu 2
+12-07 08:57:01 end   runs/f1_feat/ft_ctl_inst_s0 (exit 0)
+12-07 08:57:21 start runs/f1_feat/fz_ctl_genre_s1 on gpu 4
+12-07 09:00:47 end   runs/f1_feat/fz_con_genre_s1 (exit 0)
+12-07 09:01:08 start runs/f1_feat/fz_v3_genre_s1 on gpu 2
+12-07 09:02:23 end   runs/f1_feat/fz_ctl_genre_s1 (exit 0)
+12-07 09:02:43 start runs/f1_feat/fz_con_inst_s1 on gpu 4
+12-07 09:03:53 end   runs/f1_feat/b3_con_s0 (exit 0)
+12-07 09:04:14 start runs/f1_feat/fz_ctl_inst_s1 on gpu 5
+12-07 09:06:15 end   runs/f1_feat/fz_v3_genre_s1 (exit 0)
+12-07 09:06:35 start runs/f1_feat/fz_v3_inst_s1 on gpu 2
+12-07 09:07:57 end   runs/f1_feat/b3_ctl_s0 (exit 0)
+12-07 09:08:18 start runs/f1_feat/ft_con_genre_s1 on gpu 7
+12-07 09:10:32 end   runs/f1_feat/fz_con_inst_s1 (exit 0)
+12-07 09:10:53 start runs/f1_feat/ft_ctl_genre_s1 on gpu 4
+12-07 09:12:19 end   runs/f1_feat/fz_ctl_inst_s1 (exit 0)
+12-07 09:12:39 start runs/f1_feat/ft_con_inst_s1 on gpu 5
+12-07 09:14:47 end   runs/f1_feat/fz_v3_inst_s1 (exit 0)
+12-07 09:15:08 start runs/f1_feat/ft_ctl_inst_s1 on gpu 2
+12-07 09:21:46 end   runs/f1_feat/ft_con_genre_s1 (exit 0)
+12-07 09:22:06 start runs/f1_feat/b3_con_s1 on gpu 7
+12-07 09:24:17 end   runs/f1_feat/ft_ctl_genre_s1 (exit 0)
+12-07 09:24:38 start runs/f1_feat/b3_ctl_s1 on gpu 4
+12-07 09:34:03 end   runs/f1_feat/ft_con_inst_s1 (exit 0)
+12-07 09:34:23 start runs/f1_feat/fz_con_genre_s2 on gpu 5
+12-07 09:36:28 end   runs/f1_feat/ft_ctl_inst_s1 (exit 0)
+12-07 09:36:48 start runs/f1_feat/fz_ctl_genre_s2 on gpu 2
+12-07 09:40:18 end   runs/f1_feat/fz_con_genre_s2 (exit 0)
+12-07 09:40:38 start runs/f1_feat/fz_v3_genre_s2 on gpu 5
+12-07 09:42:10 end   runs/f1_feat/fz_ctl_genre_s2 (exit 0)
+12-07 09:42:31 start runs/f1_feat/fz_con_inst_s2 on gpu 2
+12-07 09:44:28 end   runs/f1_feat/b3_con_s1 (exit 0)
+12-07 09:44:48 start runs/f1_feat/fz_ctl_inst_s2 on gpu 7
+12-07 09:45:46 end   runs/f1_feat/fz_v3_genre_s2 (exit 0)
+12-07 09:46:06 start runs/f1_feat/fz_v3_inst_s2 on gpu 5
+12-07 09:47:00 end   runs/f1_feat/b3_ctl_s1 (exit 0)
+12-07 09:47:20 start runs/f1_feat/ft_con_genre_s2 on gpu 4
+12-07 09:50:29 end   runs/f1_feat/fz_con_inst_s2 (exit 0)
+12-07 09:50:50 start runs/f1_feat/ft_ctl_genre_s2 on gpu 2
+12-07 09:52:49 end   runs/f1_feat/fz_ctl_inst_s2 (exit 0)
+12-07 09:53:09 start runs/f1_feat/ft_con_inst_s2 on gpu 7
+12-07 09:54:04 end   runs/f1_feat/fz_v3_inst_s2 (exit 0)
+12-07 09:54:25 start runs/f1_feat/ft_ctl_inst_s2 on gpu 5
+12-07 10:00:45 end   runs/f1_feat/ft_con_genre_s2 (exit 0)
+12-07 10:01:05 start runs/f1_feat/b3_con_s2 on gpu 4
+12-07 10:04:02 end   runs/f1_feat/ft_ctl_genre_s2 (exit 0)
+12-07 10:04:22 start runs/f1_feat/b3_ctl_s2 on gpu 2
+12-07 10:14:32 end   runs/f1_feat/ft_con_inst_s2 (exit 0)
+12-07 10:14:53 start runs/f1_feat/fz_con_genre_s3 on gpu 7
+12-07 10:15:42 end   runs/f1_feat/ft_ctl_inst_s2 (exit 0)
+12-07 10:16:02 start runs/f1_feat/fz_ctl_genre_s3 on gpu 5
+12-07 10:20:24 end   runs/f1_feat/fz_con_genre_s3 (exit 0)
+12-07 10:20:44 start runs/f1_feat/fz_v3_genre_s3 on gpu 7
+12-07 10:21:04 end   runs/f1_feat/fz_ctl_genre_s3 (exit 0)
+12-07 10:21:24 start runs/f1_feat/fz_con_inst_s3 on gpu 5
+12-07 10:23:04 end   runs/f1_feat/b3_con_s2 (exit 0)
+12-07 10:23:24 start runs/f1_feat/fz_ctl_inst_s3 on gpu 4
+12-07 10:26:08 end   runs/f1_feat/fz_v3_genre_s3 (exit 0)
+12-07 10:26:18 end   runs/f1_feat/b3_ctl_s2 (exit 0)
+12-07 10:26:28 start runs/f1_feat/fz_v3_inst_s3 on gpu 7
+12-07 10:26:39 start runs/f1_feat/ft_con_genre_s3 on gpu 2
+12-07 10:29:45 end   runs/f1_feat/fz_con_inst_s3 (exit 0)
+12-07 10:30:05 start runs/f1_feat/ft_ctl_genre_s3 on gpu 5
+12-07 10:31:28 end   runs/f1_feat/fz_ctl_inst_s3 (exit 0)
+12-07 10:31:49 start runs/f1_feat/ft_con_inst_s3 on gpu 4
+12-07 10:34:47 end   runs/f1_feat/fz_v3_inst_s3 (exit 0)
+12-07 10:35:07 start runs/f1_feat/ft_ctl_inst_s3 on gpu 7
+12-07 10:40:03 end   runs/f1_feat/ft_con_genre_s3 (exit 0)
+12-07 10:40:23 start runs/f1_feat/b3_con_s3 on gpu 2
+12-07 10:43:36 end   runs/f1_feat/ft_ctl_genre_s3 (exit 0)
+12-07 10:43:57 start runs/f1_feat/b3_ctl_s3 on gpu 5
+12-07 10:53:07 end   runs/f1_feat/ft_con_inst_s3 (exit 0)
+12-07 10:53:27 start runs/f1_feat/fz_con_genre_s4 on gpu 4
+12-07 10:56:26 end   runs/f1_feat/ft_ctl_inst_s3 (exit 0)
+12-07 10:56:47 start runs/f1_feat/fz_ctl_genre_s4 on gpu 7
+12-07 10:58:54 end   runs/f1_feat/fz_con_genre_s4 (exit 0)
+12-07 10:59:14 start runs/f1_feat/fz_v3_genre_s4 on gpu 4
+12-07 11:02:13 end   runs/f1_feat/fz_ctl_genre_s4 (exit 0)
+12-07 11:02:33 start runs/f1_feat/fz_con_inst_s4 on gpu 7
+12-07 11:02:44 end   runs/f1_feat/b3_con_s3 (exit 0)
+12-07 11:03:04 start runs/f1_feat/fz_ctl_inst_s4 on gpu 2
+12-07 11:04:40 end   runs/f1_feat/fz_v3_genre_s4 (exit 0)
+12-07 11:05:00 start runs/f1_feat/fz_v3_inst_s4 on gpu 4
+12-07 11:06:11 end   runs/f1_feat/b3_ctl_s3 (exit 0)
+12-07 11:06:31 start runs/f1_feat/ft_con_genre_s4 on gpu 5
+12-07 11:10:32 end   runs/f1_feat/fz_con_inst_s4 (exit 0)
+12-07 11:10:52 start runs/f1_feat/ft_ctl_genre_s4 on gpu 7
+12-07 11:11:19 end   runs/f1_feat/fz_ctl_inst_s4 (exit 0)
+12-07 11:11:39 start runs/f1_feat/ft_con_inst_s4 on gpu 2
+12-07 11:13:00 end   runs/f1_feat/fz_v3_inst_s4 (exit 0)
+12-07 11:13:21 start runs/f1_feat/ft_ctl_inst_s4 on gpu 4
+12-07 11:20:01 end   runs/f1_feat/ft_con_genre_s4 (exit 0)
+12-07 11:20:22 start runs/f1_feat/b3_con_s4 on gpu 5
+12-07 11:24:19 end   runs/f1_feat/ft_ctl_genre_s4 (exit 0)
+12-07 11:24:40 start runs/f1_feat/b3_ctl_s4 on gpu 7
+12-07 11:32:54 end   runs/f1_feat/ft_con_inst_s4 (exit 0)
+12-07 11:34:25 end   runs/f1_feat/ft_ctl_inst_s4 (exit 0)
+12-07 11:42:32 end   runs/f1_feat/b3_con_s4 (exit 0)
+12-07 11:47:07 end   runs/f1_feat/b3_ctl_s4 (exit 0)
+12-07 11:47:28 QUEUE FINISHED

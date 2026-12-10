@@ -1,0 +1,47 @@
+dropped 1435 scores shorter than 8 bars
+subset rows: 75886
+parsed with notes: 75875   dropped (unreadable / empty): 11
+dropping scores with a doubtful piano label: unverified=20965 contradicted=5060  ->  kept 49850 of 75875
+work groups: 23334 by best_path -> 21511 after merging identical titles
+  largest groups: [("Crimson Peak - Edith's Theme", 9231), ('Siloam Doxology', 96), ('NA', 83), ('Dido and Aeneas Z.626', 71), ('Canon and Gigue in D major P.37', 70), ('First Came The Hour of Prayer', 68), ('Ballet de muntanya', 66), ('Valse Oubliee', 66)]
+groups larger than 1% of the data, forced into train: [9231]
+
+features: 68 (expected 68)
+split groups: 21511
+  train scores= 39869  with genre= 25582
+  val   scores=  4993  with genre=  3250
+  test  scores=  4988  with genre=  3206
+
+genre vocabulary (>= 200 scores), counts train/val/test among genre-labelled:
+  classical         19437    2613    2503
+  soundtrack         2124     143     247
+  folk               1765     254     198
+  rock               1041     102     150
+  pop                 963      80      94
+  electronic          363      36      33
+  jazz                356      37      38
+  rbfunksoul          299      36      42
+  worldmusic          198      27      28
+  religiousmusic      200       7      13
+  genre-labelled scores whose genres are all outside the vocabulary: 298
+
+instrument vocabulary (>= 500 scores), counts train/val/test and share:
+  piano             22069    2908    2950    56.0%
+  ensemble_voice     7043     938     887    17.8%
+  pipe               5625     631     611    13.8%
+  brass              5475     633     572    13.4%
+  reed               5294     573     572    12.9%
+  strings            5082     558     534    12.4%
+  drums              3856     427     511     9.6%
+  synth_pad          2629     370     366     6.8%
+  guitar             2294     253     306     5.7%
+  bass               2124     234     287     5.3%
+  organ              1617     187     163     3.9%
+  chromatic_perc     1267     150     148     3.1%
+  scores with >= 2 instrument labels: 15278 (30.6%)
+
+how trustworthy is the 'piano' label? (program 0 is also the default)
+  confirmed      27927   56.0%
+  absent         21923   44.0%
+  most common non-piano names on program-0 tracks: [('harpsichord', 190), ('choir pad, bass', 176), ('harp', 122), ('choir pad, unnamed-001', 101), ('bass', 84), ('practice', 81), ('tenor', 79), ('soprano', 78), ('alto', 72), ('organ', 50), ('marimba (grand staff)', 49), ('cembalo', 47), ('soprano i', 45), ('strings', 42), ('voice', 28), ('choir pad, from the cyber hymn', 23), ('string synthesizer', 22), ('pipe organ', 21), ('marimba', 21), ('saw synthesizer', 19), ('ハープシーコード', 18), ('warm synthesizer', 17), ('choir pad, staff-1', 16), ('square synthesizer', 13), ('accomp.', 13)]
+  most common names of percussion-flagged tracks: [('drumset', 1810), ('snare drum', 732), ('bass drum', 383), ('bass drums', 346), ('cymbal', 342), ('tenor drums', 300), ('cymbals', 263), ('concert bass drum', 217), ('drums', 211), ('drumset 5 lines', 208), ('concert snare drum', 190), ('batterie', 163), ('tambourine', 161), ('triangle', 160), ('hand clap', 135), ('schlagzeug', 116), ('percussion 1', 107), ('set de percusión', 99), ('percussion', 98), ('wood blocks', 95)]

@@ -1,0 +1,24 @@
+fold 6: train 39640, validation 5106, test 5104 scores
+b4_genre seed=1 params=6.03M train=25412 labelled={'genre': 25412} distinct={'genre': 25412} steps/epoch=398 globals=True eval_windows=4
+epoch  1     39s  loss genre=0.4225  val mAP genre=0.2583
+epoch  2     38s  loss genre=0.3297  val mAP genre=0.2509
+epoch  3     38s  loss genre=0.3069  val mAP genre=0.2608
+epoch  4     38s  loss genre=0.2942  val mAP genre=0.2816
+epoch  5     37s  loss genre=0.2800  val mAP genre=0.2684
+epoch  6     37s  loss genre=0.2711  val mAP genre=0.2842
+epoch  7     37s  loss genre=0.2578  val mAP genre=0.2891
+epoch  8     38s  loss genre=0.2448  val mAP genre=0.2815
+epoch  9     38s  loss genre=0.2273  val mAP genre=0.2725
+epoch 10     38s  loss genre=0.2109  val mAP genre=0.2694
+epoch 11     37s  loss genre=0.1960  val mAP genre=0.2736
+epoch 12     38s  loss genre=0.1824  val mAP genre=0.2637
+epoch 13     37s  loss genre=0.1670  val mAP genre=0.2683
+epoch 14     37s  loss genre=0.1523  val mAP genre=0.2704
+epoch 15     37s  loss genre=0.1420  val mAP genre=0.2619
+epoch 16     38s  loss genre=0.1332  val mAP genre=0.2644
+epoch 17     38s  loss genre=0.1284  val mAP genre=0.2649
+epoch 18     39s  loss genre=0.1237  val mAP genre=0.2628
+epoch 19     38s  loss genre=0.1208  val mAP genre=0.2632
+epoch 20     38s  loss genre=0.1193  val mAP genre=0.2633
+BEST genre: epoch 7  val mAP 0.2891  test mAP 0.2809  top5 0.4374  macro-F1 0.3072  micro-F1 0.7103
+DONE

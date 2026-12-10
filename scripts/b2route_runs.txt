@@ -1,0 +1,30 @@
+# Third round for the report (run_queue.sh list): the genre gradient kept out of the shared parameters
+# of B2, without and with pretraining. Seeds 0-4; the instrument score is the main metric, the genre
+# scores are listed. The questions, predictions and decision rules were written down before any of
+# these runs existed and before train_neural.py accepted --genre-grad-groups for b2 (PROJECT_LOG.md,
+# entry of 12-05 14:03; the README reports them with the results). In short:
+#   routeenc  the genre loss does not train the encoder (the 5,110,016 parameters that b3_routeall of
+#             the attribution round kept from it); the shared pooling layer is still trained by both
+#             losses. Does the instrument cost of B2 go away?
+#   routeall  control: the genre loss does not train the shared pooling layer either, so nothing the
+#             instrument branch uses is trained by it -> B1's score expected.
+runs/v9_b2route_nopre/b2_routeenc_s0|code_v16|--model b2 --genre-grad-groups enc --seed 0
+runs/v9_b2route_nopre/b2_routeenc_s1|code_v16|--model b2 --genre-grad-groups enc --seed 1
+runs/v9_b2route_nopre/b2_routeenc_s2|code_v16|--model b2 --genre-grad-groups enc --seed 2
+runs/v9_b2route_nopre/b2_routeenc_s3|code_v16|--model b2 --genre-grad-groups enc --seed 3
+runs/v9_b2route_nopre/b2_routeenc_s4|code_v16|--model b2 --genre-grad-groups enc --seed 4
+runs/v9_b2route_pre/b2_routeenc_s0|code_v16|--model b2 --genre-grad-groups enc --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeenc_s1|code_v16|--model b2 --genre-grad-groups enc --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeenc_s2|code_v16|--model b2 --genre-grad-groups enc --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeenc_s3|code_v16|--model b2 --genre-grad-groups enc --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeenc_s4|code_v16|--model b2 --genre-grad-groups enc --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_nopre/b2_routeall_s0|code_v16|--model b2 --genre-grad-groups all --seed 0
+runs/v9_b2route_nopre/b2_routeall_s1|code_v16|--model b2 --genre-grad-groups all --seed 1
+runs/v9_b2route_nopre/b2_routeall_s2|code_v16|--model b2 --genre-grad-groups all --seed 2
+runs/v9_b2route_nopre/b2_routeall_s3|code_v16|--model b2 --genre-grad-groups all --seed 3
+runs/v9_b2route_nopre/b2_routeall_s4|code_v16|--model b2 --genre-grad-groups all --seed 4
+runs/v9_b2route_pre/b2_routeall_s0|code_v16|--model b2 --genre-grad-groups all --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeall_s1|code_v16|--model b2 --genre-grad-groups all --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeall_s2|code_v16|--model b2 --genre-grad-groups all --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeall_s3|code_v16|--model b2 --genre-grad-groups all --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v9_b2route_pre/b2_routeall_s4|code_v16|--model b2 --genre-grad-groups all --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4

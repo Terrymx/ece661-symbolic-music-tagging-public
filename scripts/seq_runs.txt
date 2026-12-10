@@ -1,0 +1,69 @@
+# Fifth round for the report: sequential transfer (train on one task, then fine-tune the encoder on the other).
+# <output folder>|<code folder>|<train_neural.py arguments>. Flat pooling throughout (b1 models); the encoder of the
+# target run starts from the best.pt of the single-task run of the SAME seed and setting (only the encoder is read,
+# pooling and head are new). nopre = no pretraining (sources in runs/v2_sweep_main), pre = pretrained (runs/v3_sweep_main;
+# the chain is pretraining -> source task -> target task). Recipe of the main table (lr 3e-4, 20 epochs).
+#   i2g    instruments -> genre, fine-tuned          g2i    genre -> instruments, fine-tuned
+#   g2g    genre -> genre (second round, control)    i2i    instruments -> instruments (second round, control)
+#   i2gfz  instruments -> genre, encoder frozen      g2ifz  genre -> instruments, encoder frozen
+
+runs/v11_seq_nopre/i2g_s0|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_nopre/g2i_s0|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_nopre/g2g_s0|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_genre_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_nopre/i2i_s0|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_inst_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_nopre/i2gfz_s0|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s0/best.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/v11_seq_nopre/g2ifz_s0|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s0/best.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/v11_seq_pre/i2g_s0|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_pre/g2i_s0|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_pre/g2g_s0|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_genre_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_pre/i2i_s0|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_inst_s0/best.pt --lr 3e-4 --seed 0
+runs/v11_seq_pre/i2gfz_s0|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s0/best.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/v11_seq_pre/g2ifz_s0|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s0/best.pt --freeze-encoder --lr 3e-4 --seed 0
+runs/v11_seq_nopre/i2g_s1|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_nopre/g2i_s1|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_nopre/g2g_s1|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_genre_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_nopre/i2i_s1|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_inst_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_nopre/i2gfz_s1|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s1/best.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/v11_seq_nopre/g2ifz_s1|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s1/best.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/v11_seq_pre/i2g_s1|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_pre/g2i_s1|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_pre/g2g_s1|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_genre_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_pre/i2i_s1|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_inst_s1/best.pt --lr 3e-4 --seed 1
+runs/v11_seq_pre/i2gfz_s1|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s1/best.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/v11_seq_pre/g2ifz_s1|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s1/best.pt --freeze-encoder --lr 3e-4 --seed 1
+runs/v11_seq_nopre/i2g_s2|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_nopre/g2i_s2|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_nopre/g2g_s2|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_genre_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_nopre/i2i_s2|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_inst_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_nopre/i2gfz_s2|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s2/best.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/v11_seq_nopre/g2ifz_s2|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s2/best.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/v11_seq_pre/i2g_s2|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_pre/g2i_s2|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_pre/g2g_s2|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_genre_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_pre/i2i_s2|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_inst_s2/best.pt --lr 3e-4 --seed 2
+runs/v11_seq_pre/i2gfz_s2|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s2/best.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/v11_seq_pre/g2ifz_s2|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s2/best.pt --freeze-encoder --lr 3e-4 --seed 2
+runs/v11_seq_nopre/i2g_s3|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_nopre/g2i_s3|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_nopre/g2g_s3|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_genre_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_nopre/i2i_s3|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_inst_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_nopre/i2gfz_s3|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s3/best.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/v11_seq_nopre/g2ifz_s3|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s3/best.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/v11_seq_pre/i2g_s3|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_pre/g2i_s3|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_pre/g2g_s3|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_genre_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_pre/i2i_s3|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_inst_s3/best.pt --lr 3e-4 --seed 3
+runs/v11_seq_pre/i2gfz_s3|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s3/best.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/v11_seq_pre/g2ifz_s3|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s3/best.pt --freeze-encoder --lr 3e-4 --seed 3
+runs/v11_seq_nopre/i2g_s4|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_nopre/g2i_s4|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_nopre/g2g_s4|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_genre_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_nopre/i2i_s4|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_inst_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_nopre/i2gfz_s4|code_v17|--model b1_genre --init runs/v2_sweep_main/b1_inst_s4/best.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/v11_seq_nopre/g2ifz_s4|code_v17|--model b1_inst --init runs/v2_sweep_main/b1_genre_s4/best.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/v11_seq_pre/i2g_s4|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_pre/g2i_s4|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_pre/g2g_s4|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_genre_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_pre/i2i_s4|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_inst_s4/best.pt --lr 3e-4 --seed 4
+runs/v11_seq_pre/i2gfz_s4|code_v17|--model b1_genre --init runs/v3_sweep_main/b1_inst_s4/best.pt --freeze-encoder --lr 3e-4 --seed 4
+runs/v11_seq_pre/g2ifz_s4|code_v17|--model b1_inst --init runs/v3_sweep_main/b1_genre_s4/best.pt --freeze-encoder --lr 3e-4 --seed 4

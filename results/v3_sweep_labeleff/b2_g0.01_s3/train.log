@@ -1,0 +1,25 @@
+encoder initialised from runs/v3_pretrain/pretrain.pt: 88 tensors
+b2 seed=3 params=5.18M train=65195 labelled={'inst': 65195, 'genre': 25582} distinct={'inst': 39869, 'genre': 256} steps/epoch=1019 globals=True eval_windows=4
+epoch  1     94s  loss inst=0.3804 genre=0.1659  val mAP inst=0.6695 genre=0.1576
+epoch  2     93s  loss inst=0.2053 genre=0.0058  val mAP inst=0.7149 genre=0.1674
+epoch  3     93s  loss inst=0.1752 genre=0.0026  val mAP inst=0.7321 genre=0.1659
+epoch  4     93s  loss inst=0.1597 genre=0.0013  val mAP inst=0.7382 genre=0.1644
+epoch  5     93s  loss inst=0.1483 genre=0.0009  val mAP inst=0.7505 genre=0.1658
+epoch  6     93s  loss inst=0.1383 genre=0.0006  val mAP inst=0.7478 genre=0.1625
+epoch  7     93s  loss inst=0.1289 genre=0.0004  val mAP inst=0.7454 genre=0.1617
+epoch  8     93s  loss inst=0.1195 genre=0.0003  val mAP inst=0.7451 genre=0.1595
+epoch  9     92s  loss inst=0.1098 genre=0.0002  val mAP inst=0.7483 genre=0.1590
+epoch 10     93s  loss inst=0.1004 genre=0.0002  val mAP inst=0.7507 genre=0.1540
+epoch 11     93s  loss inst=0.0911 genre=0.0001  val mAP inst=0.7478 genre=0.1594
+epoch 12     93s  loss inst=0.0830 genre=0.0001  val mAP inst=0.7465 genre=0.1550
+epoch 13     93s  loss inst=0.0757 genre=0.0001  val mAP inst=0.7382 genre=0.1544
+epoch 14     93s  loss inst=0.0682 genre=0.0001  val mAP inst=0.7448 genre=0.1546
+epoch 15     93s  loss inst=0.0632 genre=0.0001  val mAP inst=0.7428 genre=0.1557
+epoch 16     93s  loss inst=0.0587 genre=0.0001  val mAP inst=0.7410 genre=0.1542
+epoch 17     93s  loss inst=0.0554 genre=0.0001  val mAP inst=0.7424 genre=0.1539
+epoch 18     93s  loss inst=0.0534 genre=0.0001  val mAP inst=0.7420 genre=0.1538
+epoch 19     93s  loss inst=0.0516 genre=0.0001  val mAP inst=0.7419 genre=0.1540
+epoch 20     93s  loss inst=0.0509 genre=0.0001  val mAP inst=0.7422 genre=0.1540
+BEST inst: epoch 10  val mAP 0.7507  test mAP 0.7556  top5 0.8000  macro-F1 0.7067  micro-F1 0.7851
+BEST genre: epoch 2  val mAP 0.1674  test mAP 0.1854  top5 0.3235  macro-F1 0.2132  micro-F1 0.5767
+DONE

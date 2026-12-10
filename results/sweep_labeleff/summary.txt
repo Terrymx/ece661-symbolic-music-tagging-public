@@ -1,0 +1,22 @@
+GENRE test macro-AP, 10 genres
+genre labels kept (distinct scores)           3% (767)        10% (2558)        30% (7675)      100% (25582)
+B1 genre only                          0.180±0.012 (3)   0.212±0.008 (3)   0.238±0.005 (3)   0.269±0.013 (3)
+B2 shared pooling                      0.189±0.004 (3)   0.221±0.007 (3)   0.251±0.006 (3)   0.292±0.002 (3)
+B3 task pooling                        0.185±0.007 (3)   0.221±0.017 (3)   0.254±0.002 (3)   0.281±0.004 (3)
+
+GENRE test macro-AP, top-5 genres
+genre labels kept (distinct scores)           3% (767)        10% (2558)        30% (7675)      100% (25582)
+B1 genre only                          0.310±0.008 (3)   0.345±0.006 (3)   0.373±0.008 (3)   0.416±0.011 (3)
+B2 shared pooling                      0.329±0.003 (3)   0.351±0.002 (3)   0.385±0.008 (3)   0.441±0.001 (3)
+B3 task pooling                        0.324±0.011 (3)   0.348±0.010 (3)   0.402±0.003 (3)   0.426±0.017 (3)
+
+INSTRUMENT test macro-AP (instrument labels always complete)
+genre labels kept (distinct scores)           3% (767)        10% (2558)        30% (7675)      100% (25582)
+B2 shared pooling                      0.663±0.008 (3)   0.652±0.006 (3)   0.659±0.003 (3)   0.674±0.003 (3)
+B3 task pooling                        0.659±0.005 (3)   0.662±0.006 (3)   0.666±0.001 (3)   0.684±0.003 (3)
+
+gain of sharing on genre macro-AP (mean over seeds): B2 - B1 and B3 - B1
+      3%   B2-B1 +0.009   B3-B1 +0.005   B3-B2 -0.003
+     10%   B2-B1 +0.009   B3-B1 +0.009   B3-B2 -0.000
+     30%   B2-B1 +0.013   B3-B1 +0.016   B3-B2 +0.003
+    100%   B2-B1 +0.023   B3-B1 +0.012   B3-B2 -0.011

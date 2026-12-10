@@ -1,0 +1,72 @@
+# Report round (run_queue.sh list), a follow-up of the attribution round (attribution_runs.txt).
+# No pretraining, instruments only. The questions, predictions and decision rules were written down
+# before any of these runs existed (PROJECT_LOG.md, entry of 12-04 23:02; the README reports them with
+# the results). In short:
+#   1a  b1_inst / b3 / b3_routebottom, seeds 5-9: does "keeping the genre loss off the embeddings and
+#       layers 1-2 recovers part of the instrument cost" (+0.0088 on seeds 0-4) replicate on new seeds?
+#   1b  b3_only{bottom,middle,top}, seeds 0-4: the genre loss trains ONE block of the shared encoder and
+#       is kept out of the other two. Is training the bottom block alone enough for the cost?
+#   2   encb4_* / encb4i_*: frozen encoder of joint B4 / of the instrument branch of B4 trained alone,
+#       with a newly trained read-out (flat pooling, pooling over parts, over shuffled parts). Read by
+#       the same flat read-out, is the shared encoder behind the unshared one, as B3's is behind B1's?
+# Order: the long runs first.
+runs/v7_report_nopre/b3_routebottom_s5|code_v14|--model b3 --genre-grad-groups emb,1,2 --seed 5
+runs/v7_report_nopre/b3_routebottom_s6|code_v14|--model b3 --genre-grad-groups emb,1,2 --seed 6
+runs/v7_report_nopre/b3_routebottom_s7|code_v14|--model b3 --genre-grad-groups emb,1,2 --seed 7
+runs/v7_report_nopre/b3_routebottom_s8|code_v14|--model b3 --genre-grad-groups emb,1,2 --seed 8
+runs/v7_report_nopre/b3_routebottom_s9|code_v14|--model b3 --genre-grad-groups emb,1,2 --seed 9
+runs/v7_report_nopre/b3_s5|code_v14|--model b3 --seed 5
+runs/v7_report_nopre/b3_s6|code_v14|--model b3 --seed 6
+runs/v7_report_nopre/b3_s7|code_v14|--model b3 --seed 7
+runs/v7_report_nopre/b3_s8|code_v14|--model b3 --seed 8
+runs/v7_report_nopre/b3_s9|code_v14|--model b3 --seed 9
+runs/v7_report_nopre/b1_inst_s5|code_v14|--model b1_inst --seed 5
+runs/v7_report_nopre/b1_inst_s6|code_v14|--model b1_inst --seed 6
+runs/v7_report_nopre/b1_inst_s7|code_v14|--model b1_inst --seed 7
+runs/v7_report_nopre/b1_inst_s8|code_v14|--model b1_inst --seed 8
+runs/v7_report_nopre/b1_inst_s9|code_v14|--model b1_inst --seed 9
+runs/v7_report_nopre/b3_onlybottom_s0|code_v14|--model b3 --genre-grad-groups 3,4,5,6,norm --seed 0
+runs/v7_report_nopre/b3_onlybottom_s1|code_v14|--model b3 --genre-grad-groups 3,4,5,6,norm --seed 1
+runs/v7_report_nopre/b3_onlybottom_s2|code_v14|--model b3 --genre-grad-groups 3,4,5,6,norm --seed 2
+runs/v7_report_nopre/b3_onlybottom_s3|code_v14|--model b3 --genre-grad-groups 3,4,5,6,norm --seed 3
+runs/v7_report_nopre/b3_onlybottom_s4|code_v14|--model b3 --genre-grad-groups 3,4,5,6,norm --seed 4
+runs/v7_report_nopre/b3_onlymiddle_s0|code_v14|--model b3 --genre-grad-groups emb,1,2,5,6,norm --seed 0
+runs/v7_report_nopre/b3_onlymiddle_s1|code_v14|--model b3 --genre-grad-groups emb,1,2,5,6,norm --seed 1
+runs/v7_report_nopre/b3_onlymiddle_s2|code_v14|--model b3 --genre-grad-groups emb,1,2,5,6,norm --seed 2
+runs/v7_report_nopre/b3_onlymiddle_s3|code_v14|--model b3 --genre-grad-groups emb,1,2,5,6,norm --seed 3
+runs/v7_report_nopre/b3_onlymiddle_s4|code_v14|--model b3 --genre-grad-groups emb,1,2,5,6,norm --seed 4
+runs/v7_report_nopre/b3_onlytop_s0|code_v14|--model b3 --genre-grad-groups emb,1,2,3,4 --seed 0
+runs/v7_report_nopre/b3_onlytop_s1|code_v14|--model b3 --genre-grad-groups emb,1,2,3,4 --seed 1
+runs/v7_report_nopre/b3_onlytop_s2|code_v14|--model b3 --genre-grad-groups emb,1,2,3,4 --seed 2
+runs/v7_report_nopre/b3_onlytop_s3|code_v14|--model b3 --genre-grad-groups emb,1,2,3,4 --seed 3
+runs/v7_report_nopre/b3_onlytop_s4|code_v14|--model b3 --genre-grad-groups emb,1,2,3,4 --seed 4
+runs/v7_report_nopre/encb4_flat_s0|code_v14|--model b1_inst --init runs/v4_sweep_nopre/b4_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4_flat_s1|code_v14|--model b1_inst --init runs/v4_sweep_nopre/b4_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4_flat_s2|code_v14|--model b1_inst --init runs/v4_sweep_nopre/b4_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4_flat_s3|code_v14|--model b1_inst --init runs/v4_sweep_nopre/b4_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4_flat_s4|code_v14|--model b1_inst --init runs/v4_sweep_nopre/b4_s4/best.pt --freeze-encoder --seed 4
+runs/v7_report_nopre/encb4_part_s0|code_v14|--model b4_inst --init runs/v4_sweep_nopre/b4_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4_part_s1|code_v14|--model b4_inst --init runs/v4_sweep_nopre/b4_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4_part_s2|code_v14|--model b4_inst --init runs/v4_sweep_nopre/b4_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4_part_s3|code_v14|--model b4_inst --init runs/v4_sweep_nopre/b4_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4_part_s4|code_v14|--model b4_inst --init runs/v4_sweep_nopre/b4_s4/best.pt --freeze-encoder --seed 4
+runs/v7_report_nopre/encb4_shuf_s0|code_v14|--model b4_inst --shuffle-parts --init runs/v4_sweep_nopre/b4_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4_shuf_s1|code_v14|--model b4_inst --shuffle-parts --init runs/v4_sweep_nopre/b4_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4_shuf_s2|code_v14|--model b4_inst --shuffle-parts --init runs/v4_sweep_nopre/b4_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4_shuf_s3|code_v14|--model b4_inst --shuffle-parts --init runs/v4_sweep_nopre/b4_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4_shuf_s4|code_v14|--model b4_inst --shuffle-parts --init runs/v4_sweep_nopre/b4_s4/best.pt --freeze-encoder --seed 4
+runs/v7_report_nopre/encb4i_flat_s0|code_v14|--model b1_inst --init runs/v5_mech_nopre/b4_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4i_flat_s1|code_v14|--model b1_inst --init runs/v5_mech_nopre/b4_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4i_flat_s2|code_v14|--model b1_inst --init runs/v5_mech_nopre/b4_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4i_flat_s3|code_v14|--model b1_inst --init runs/v5_mech_nopre/b4_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4i_flat_s4|code_v14|--model b1_inst --init runs/v5_mech_nopre/b4_inst_s4/best.pt --freeze-encoder --seed 4
+runs/v7_report_nopre/encb4i_part_s0|code_v14|--model b4_inst --init runs/v5_mech_nopre/b4_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4i_part_s1|code_v14|--model b4_inst --init runs/v5_mech_nopre/b4_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4i_part_s2|code_v14|--model b4_inst --init runs/v5_mech_nopre/b4_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4i_part_s3|code_v14|--model b4_inst --init runs/v5_mech_nopre/b4_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4i_part_s4|code_v14|--model b4_inst --init runs/v5_mech_nopre/b4_inst_s4/best.pt --freeze-encoder --seed 4
+runs/v7_report_nopre/encb4i_shuf_s0|code_v14|--model b4_inst --shuffle-parts --init runs/v5_mech_nopre/b4_inst_s0/best.pt --freeze-encoder --seed 0
+runs/v7_report_nopre/encb4i_shuf_s1|code_v14|--model b4_inst --shuffle-parts --init runs/v5_mech_nopre/b4_inst_s1/best.pt --freeze-encoder --seed 1
+runs/v7_report_nopre/encb4i_shuf_s2|code_v14|--model b4_inst --shuffle-parts --init runs/v5_mech_nopre/b4_inst_s2/best.pt --freeze-encoder --seed 2
+runs/v7_report_nopre/encb4i_shuf_s3|code_v14|--model b4_inst --shuffle-parts --init runs/v5_mech_nopre/b4_inst_s3/best.pt --freeze-encoder --seed 3
+runs/v7_report_nopre/encb4i_shuf_s4|code_v14|--model b4_inst --shuffle-parts --init runs/v5_mech_nopre/b4_inst_s4/best.pt --freeze-encoder --seed 4

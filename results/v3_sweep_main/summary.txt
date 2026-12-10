@@ -1,0 +1,40 @@
+test metrics at the best-validation epoch, mean±std (number of seeds)
+
+INST                            macro_ap            macro_f1            micro_f1   params  best ep
+B1 independent           0.760±0.002 (3)     0.713±0.002 (3)     0.794±0.002 (3)    5.18M  9,12,12
+B2 shared pooling        0.749±0.002 (3)     0.699±0.003 (3)     0.783±0.002 (3)    5.18M  9,12,18
+B3 task pooling          0.755±0.005 (3)     0.705±0.004 (3)     0.788±0.004 (3)    5.25M 12,19,12
+
+GENRE                           macro_ap       macro_ap_top5            macro_f1            micro_f1   params  best ep
+B1 independent           0.300±0.003 (3)     0.457±0.004 (3)     0.328±0.003 (3)     0.731±0.009 (3)    5.18M    6,7,8
+B2 shared pooling        0.306±0.011 (3)     0.470±0.014 (3)     0.325±0.009 (3)     0.737±0.006 (3)    5.18M    6,6,7
+B3 task pooling          0.308±0.004 (3)     0.475±0.012 (3)     0.323±0.004 (3)     0.731±0.008 (3)    5.25M    9,6,9
+
+INST per-tag test AP (mean over seeds)
+  tag                  n      B1      B2      B3
+  piano             2950   0.989   0.987   0.988
+  ensemble_voice     887   0.779   0.774   0.771
+  pipe               611   0.816   0.806   0.808
+  brass              572   0.756   0.740   0.749
+  reed               572   0.708   0.687   0.696
+  strings            534   0.593   0.587   0.586
+  drums              511   0.951   0.954   0.952
+  synth_pad          366   0.965   0.964   0.970
+  guitar             306   0.659   0.650   0.660
+  bass               287   0.780   0.770   0.775
+  organ              163   0.498   0.456   0.483
+  chromatic_perc     148   0.626   0.612   0.616
+
+GENRE per-tag test AP (mean over seeds)
+  tag                  n      B1      B2      B3
+  classical         2503   0.976   0.976   0.975
+  soundtrack         247   0.467   0.476   0.501
+  folk               198   0.232   0.245   0.262
+  rock               150   0.366   0.364   0.357
+  pop                 94   0.246   0.290   0.282
+  electronic          33   0.072   0.100   0.085
+  jazz                38   0.168   0.160   0.173
+  rbfunksoul          42   0.186   0.205   0.180
+  worldmusic          28   0.272   0.216   0.237
+  religiousmusic      13   0.015   0.023   0.026
+

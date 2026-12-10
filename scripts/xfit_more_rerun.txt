@@ -1,0 +1,7 @@
+# Second attempt of the three 7d runs that ran out of memory at start-up on 12-07 (server time 23:31-23:33):
+# the hand-over helper had put each of them next to another run on one GPU. No epoch was run and no metric existed.
+# The user agreed to repeat them (12-07). The lines are copied unchanged from xfit_more_runs.txt.
+# Started with run_rerun.sh, each alone on an empty GPU; the failed attempts are kept as <folder>.oom_1207.
+runs/v14_xfit_more/f2/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 2
+runs/v14_xfit_more/f3/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 3
+runs/v14_xfit_more/f4/b1_inst_d180_s0|code_v18|--model b1_inst --d 180 --seed 0 --fold 4

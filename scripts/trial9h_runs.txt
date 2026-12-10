@@ -1,0 +1,12 @@
+# Short trials before the queue of the ninth round (run_queue.sh list): one epoch on 3,000 train scores of
+# fold 2 with the full validation and test pass, so that every new code path runs once on a GPU.
+# Their numbers mean nothing and are not read. First the three configurations of 9h, then the six of 9b / 9c.
+runs/v16_check/trial9h_b3_sepopt|code_v25|--model b3 --sep-opt --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9h_b3_shufgenre|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9h_b1_inst_enc06|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b3_auxpart|code_v24|--model b3 --aux-target part --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b3_auxscore|code_v24|--model b3 --aux-target score --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b1_inst_auxpart|code_v24|--model b1_inst --aux-target part --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b3_ctx|code_v24|--model b3 --part-context real --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b3_ctxshuf|code_v24|--model b3 --part-context shuffled --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v16_check/trial9_b1_inst_ctx|code_v24|--model b1_inst --part-context real --seed 0 --fold 2 --epochs 1 --max-train 3000

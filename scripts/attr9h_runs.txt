@@ -1,0 +1,43 @@
+# Ninth round for the report, 9h (run_queue.sh list): the shared optimiser or what the genre teaches? 36 runs.
+# Question, tests, decision rules and predictions: PROJECT_LOG.md, entries of 12-09 18:06 (proposal) and
+# 12-09 20:14 (details), written before these runs existed. Exploratory (the scores of B1 and B3 on
+# these folds had been read). No pretraining, rotations 2-7, seeds 0 and 1, settings of v12_xfit.
+#   b3_sepopt      B3 with one AdamW per task: own moment statistics of the shared encoder, own clipping
+#   b3_shufgenre   B3 with the genre labels permuted over the train scores
+#   b1_inst_enc06  instrument-only B1 with the learning rate of the encoder x 0.6
+runs/v17_attr9h/f2/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 2
+runs/v17_attr9h/f2/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 2
+runs/v17_attr9h/f2/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 2
+runs/v17_attr9h/f3/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 3
+runs/v17_attr9h/f3/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 3
+runs/v17_attr9h/f3/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 3
+runs/v17_attr9h/f4/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 4
+runs/v17_attr9h/f4/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 4
+runs/v17_attr9h/f4/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 4
+runs/v17_attr9h/f5/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 5
+runs/v17_attr9h/f5/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 5
+runs/v17_attr9h/f5/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 5
+runs/v17_attr9h/f6/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 6
+runs/v17_attr9h/f6/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 6
+runs/v17_attr9h/f6/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 6
+runs/v17_attr9h/f7/b3_sepopt_s0|code_v25|--model b3 --sep-opt --seed 0 --fold 7
+runs/v17_attr9h/f7/b3_shufgenre_s0|code_v25|--model b3 --shuffle-genre-labels --seed 0 --fold 7
+runs/v17_attr9h/f7/b1_inst_enc06_s0|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 0 --fold 7
+runs/v17_attr9h/f2/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 2
+runs/v17_attr9h/f2/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 2
+runs/v17_attr9h/f2/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 2
+runs/v17_attr9h/f3/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 3
+runs/v17_attr9h/f3/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 3
+runs/v17_attr9h/f3/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 3
+runs/v17_attr9h/f4/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 4
+runs/v17_attr9h/f4/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 4
+runs/v17_attr9h/f4/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 4
+runs/v17_attr9h/f5/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 5
+runs/v17_attr9h/f5/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 5
+runs/v17_attr9h/f5/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 5
+runs/v17_attr9h/f6/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 6
+runs/v17_attr9h/f6/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 6
+runs/v17_attr9h/f6/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 6
+runs/v17_attr9h/f7/b3_sepopt_s1|code_v25|--model b3 --sep-opt --seed 1 --fold 7
+runs/v17_attr9h/f7/b3_shufgenre_s1|code_v25|--model b3 --shuffle-genre-labels --seed 1 --fold 7
+runs/v17_attr9h/f7/b1_inst_enc06_s1|code_v25|--model b1_inst --enc-lr-scale 0.6 --seed 1 --fold 7

@@ -1,0 +1,5 @@
+# Short trials before the queue of 9i (run_queue_shared.sh list): one epoch on 3,000 train scores of fold 2 with
+# the full validation and test pass, so that the new code path runs once on a GPU. Their numbers mean nothing
+# and are not read.
+runs/v18_check/trial9i_b3_genrecl|code_v26|--model b3 --genre-keep classical --grad-cos-every 10 --seed 0 --fold 2 --epochs 1 --max-train 3000
+runs/v18_check/trial9i_b3_genrenocl|code_v26|--model b3 --genre-drop classical --grad-cos-every 10 --seed 0 --fold 2 --epochs 1 --max-train 3000

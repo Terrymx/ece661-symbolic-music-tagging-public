@@ -1,0 +1,46 @@
+# Supplement to the seventh round for the report (run_queue.sh list): the two branches of B4 trained
+# alone on the six confirmatory folds of that round, so that its joint B4 can be compared with
+# single-task models that have the same read-outs. No pretraining, recipe of the main table (learning
+# rate 3e-4, 20 epochs), the training code of the seventh round (code_v18, train_neural.py --fold).
+# The question, the predictions and the decision rules were written down before this list existed and
+# before any result of the seventh round had been looked at (PROJECT_LOG.md, entry of 12-07 02:32; the
+# README reports them with the results). Primary test: b4 - b4_genre, genre macro-AP of the top 5
+# genres, paired t-test over the six folds (crossfit_b4s_tests.py). The runs of b4, b3, b1_inst and
+# b1_genre on the same folds are those of xfit_runs.txt.
+# Started behind the first three blocks of xfit_runs.txt, so that it takes no GPU from the primary
+# test of the seventh round:
+#     WAIT_FOR="runs/v12_xfit.log:start runs/v12_xfit/f7/b3_gs03_s0" nohup setsid bash code_v19/run_queue.sh \
+#         code_v19/xfit_b4s_runs.txt "0:1000" ... "7:1000" > runs/v13_xfit_b4s.log 2>&1 &
+# The list is in the order of priority: the queue takes the runs from the top.
+
+# the genre branch alone, seed 0 (the baseline of the primary test)
+runs/v13_xfit_b4s/f2/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 2
+runs/v13_xfit_b4s/f3/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 3
+runs/v13_xfit_b4s/f4/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 4
+runs/v13_xfit_b4s/f5/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 5
+runs/v13_xfit_b4s/f6/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 6
+runs/v13_xfit_b4s/f7/b4_genre_s0|code_v18|--model b4_genre --seed 0 --fold 7
+
+# the instrument branch alone, seed 0
+runs/v13_xfit_b4s/f2/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 2
+runs/v13_xfit_b4s/f3/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 3
+runs/v13_xfit_b4s/f4/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 4
+runs/v13_xfit_b4s/f5/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 5
+runs/v13_xfit_b4s/f6/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 6
+runs/v13_xfit_b4s/f7/b4_inst_s0|code_v18|--model b4_inst --seed 0 --fold 7
+
+# the genre branch alone, seed 1
+runs/v13_xfit_b4s/f2/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 2
+runs/v13_xfit_b4s/f3/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 3
+runs/v13_xfit_b4s/f4/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 4
+runs/v13_xfit_b4s/f5/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 5
+runs/v13_xfit_b4s/f6/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 6
+runs/v13_xfit_b4s/f7/b4_genre_s1|code_v18|--model b4_genre --seed 1 --fold 7
+
+# the instrument branch alone, seed 1
+runs/v13_xfit_b4s/f2/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 2
+runs/v13_xfit_b4s/f3/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 3
+runs/v13_xfit_b4s/f4/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 4
+runs/v13_xfit_b4s/f5/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 5
+runs/v13_xfit_b4s/f6/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 6
+runs/v13_xfit_b4s/f7/b4_inst_s1|code_v18|--model b4_inst --seed 1 --fold 7

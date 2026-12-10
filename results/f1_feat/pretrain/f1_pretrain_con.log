@@ -1,0 +1,14 @@
+masked-note model continued from runs/v3_pretrain/pretrain.pt (epoch 40)
+two-excerpt pretraining  params=5.30M  train=194340  val=2000  steps/epoch=3037  con_weight=1  tau=0.1
+epoch  0      0s  val loss 1.2537  val acc delta=0.956 sub=0.980 pitch=0.796 dur=0.932 part=0.952  excerpts: mlm 1.3440 con 4.0701 hit 0.172
+epoch  1    199s  train mlm 1.4599 con 0.7953 hit 0.837  val loss 1.3191  val acc delta=0.953 sub=0.978 pitch=0.788 dur=0.928 part=0.950  excerpts: mlm 1.3374 con 0.7600 hit 0.866
+epoch  2    198s  train mlm 1.4569 con 0.4375 hit 0.920  val loss 1.3237  val acc delta=0.953 sub=0.978 pitch=0.787 dur=0.927 part=0.950  excerpts: mlm 1.3304 con 0.6133 hit 0.899
+epoch  3    201s  train mlm 1.4555 con 0.3087 hit 0.954  val loss 1.3035  val acc delta=0.953 sub=0.978 pitch=0.789 dur=0.928 part=0.950  excerpts: mlm 1.3050 con 0.4960 hit 0.938
+epoch  4    197s  train mlm 1.4427 con 0.2542 hit 0.965  val loss 1.3046  val acc delta=0.954 sub=0.978 pitch=0.789 dur=0.928 part=0.950  excerpts: mlm 1.3041 con 0.4665 hit 0.936
+epoch  5    203s  train mlm 1.4281 con 0.2312 hit 0.969  val loss 1.2960  val acc delta=0.954 sub=0.978 pitch=0.789 dur=0.928 part=0.950  excerpts: mlm 1.2884 con 0.4434 hit 0.942
+epoch  6    205s  train mlm 1.4175 con 0.2143 hit 0.972  val loss 1.2992  val acc delta=0.954 sub=0.979 pitch=0.790 dur=0.929 part=0.951  excerpts: mlm 1.2932 con 0.4072 hit 0.946
+epoch  7    205s  train mlm 1.4100 con 0.2010 hit 0.974  val loss 1.2911  val acc delta=0.954 sub=0.979 pitch=0.790 dur=0.930 part=0.951  excerpts: mlm 1.2835 con 0.3947 hit 0.950
+epoch  8    204s  train mlm 1.4039 con 0.1928 hit 0.975  val loss 1.2887  val acc delta=0.954 sub=0.979 pitch=0.791 dur=0.929 part=0.951  excerpts: mlm 1.2790 con 0.3840 hit 0.950
+epoch  9    183s  train mlm 1.4001 con 0.1894 hit 0.976  val loss 1.2833  val acc delta=0.954 sub=0.979 pitch=0.792 dur=0.930 part=0.951  excerpts: mlm 1.2746 con 0.3792 hit 0.950
+epoch 10    185s  train mlm 1.3975 con 0.1872 hit 0.976  val loss 1.2813  val acc delta=0.954 sub=0.979 pitch=0.791 dur=0.930 part=0.951  excerpts: mlm 1.2740 con 0.3781 hit 0.950
+DONE

@@ -1,0 +1,26 @@
+encoder initialised from runs/v3_pretrain/pretrain.pt: 88 tensors
+read-outs: inst part+bar, genre part+bar (part and bar read-outs shared by both tasks)
+b5 seed=3 params=6.97M train=39869 labelled={'inst': 39869, 'genre': 25582} distinct={'inst': 39869, 'genre': 25582} steps/epoch=623 globals=True eval_windows=4
+epoch  1     71s  loss inst=0.4484 genre=0.3952  val mAP inst=0.6527 genre=0.2455
+epoch  2     70s  loss inst=0.3046 genre=0.3136  val mAP inst=0.7097 genre=0.2934
+epoch  3     69s  loss inst=0.2783 genre=0.2856  val mAP inst=0.7260 genre=0.2870
+epoch  4     70s  loss inst=0.2628 genre=0.2644  val mAP inst=0.7376 genre=0.2988
+epoch  5     70s  loss inst=0.2515 genre=0.2476  val mAP inst=0.7511 genre=0.3042
+epoch  6     69s  loss inst=0.2401 genre=0.2268  val mAP inst=0.7574 genre=0.2891
+epoch  7     69s  loss inst=0.2290 genre=0.2059  val mAP inst=0.7504 genre=0.2942
+epoch  8     69s  loss inst=0.2203 genre=0.1840  val mAP inst=0.7599 genre=0.3045
+epoch  9     68s  loss inst=0.2103 genre=0.1684  val mAP inst=0.7633 genre=0.3018
+epoch 10     68s  loss inst=0.2010 genre=0.1486  val mAP inst=0.7651 genre=0.3031
+epoch 11     65s  loss inst=0.1926 genre=0.1333  val mAP inst=0.7628 genre=0.2914
+epoch 12     66s  loss inst=0.1849 genre=0.1192  val mAP inst=0.7631 genre=0.3039
+epoch 13     69s  loss inst=0.1770 genre=0.1064  val mAP inst=0.7650 genre=0.2964
+epoch 14     69s  loss inst=0.1682 genre=0.0945  val mAP inst=0.7617 genre=0.2970
+epoch 15     68s  loss inst=0.1639 genre=0.0870  val mAP inst=0.7660 genre=0.2905
+epoch 16     69s  loss inst=0.1583 genre=0.0795  val mAP inst=0.7653 genre=0.2922
+epoch 17     69s  loss inst=0.1539 genre=0.0731  val mAP inst=0.7653 genre=0.2904
+epoch 18     69s  loss inst=0.1512 genre=0.0717  val mAP inst=0.7650 genre=0.2925
+epoch 19     69s  loss inst=0.1500 genre=0.0691  val mAP inst=0.7653 genre=0.2915
+epoch 20     70s  loss inst=0.1487 genre=0.0692  val mAP inst=0.7653 genre=0.2914
+BEST inst: epoch 15  val mAP 0.7660  test mAP 0.7565  top5 0.8123  macro-F1 0.7123  micro-F1 0.7937
+BEST genre: epoch 8  val mAP 0.3045  test mAP 0.3027  top5 0.4736  macro-F1 0.3394  micro-F1 0.7600
+DONE

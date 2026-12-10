@@ -1,0 +1,75 @@
+# Eighth round for the report (run_queue.sh list): supplements to the attribution, 58 runs.
+# Questions, predictions and decision rules: PROJECT_LOG.md, entry of 12-07 21:43, written before
+# these runs existed and before train_neural.py had --inst-grad-groups / --shuffle-inst-labels.
+# All families are exploratory (the scores of B1 / B2 / B3 / B4 on these folds had been read).
+#   8c  where the genre gain of B3 comes from: b3_instblock (the instrument loss does not train the
+#       shared encoder) and b3_shufinst (instrument labels permuted over the train scores)
+#   8d  b4_routeall: B4 with the genre gradient kept out of the shared encoder
+#   8e  b2_gs03: B2 with the genre gradient on the encoder x 0.3 (new folds, no pretraining), and
+#       b2_gs03 / b3_gs03 after pretraining on the stored split (seeds 0-4)
+# No pretraining and rotations 2-7 unless a line has --init. In the order of priority.
+
+
+# seed 0
+runs/v15_attr8/f2/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 2
+runs/v15_attr8/f3/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 3
+runs/v15_attr8/f4/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 4
+runs/v15_attr8/f5/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 5
+runs/v15_attr8/f6/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 6
+runs/v15_attr8/f7/b4_routeall_s0|code_v23|--model b4 --genre-grad-groups all --seed 0 --fold 7
+runs/v15_attr8/f2/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 2
+runs/v15_attr8/f3/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 3
+runs/v15_attr8/f4/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 4
+runs/v15_attr8/f5/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 5
+runs/v15_attr8/f6/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 6
+runs/v15_attr8/f7/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --fold 7
+runs/v15_attr8/f2/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 2
+runs/v15_attr8/f3/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 3
+runs/v15_attr8/f4/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 4
+runs/v15_attr8/f5/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 5
+runs/v15_attr8/f6/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 6
+runs/v15_attr8/f7/b3_instblock_s0|code_v23|--model b3 --inst-grad-groups all --seed 0 --fold 7
+runs/v15_attr8/f2/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 2
+runs/v15_attr8/f3/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 3
+runs/v15_attr8/f4/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 4
+runs/v15_attr8/f5/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 5
+runs/v15_attr8/f6/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 6
+runs/v15_attr8/f7/b3_shufinst_s0|code_v23|--model b3 --shuffle-inst-labels --seed 0 --fold 7
+
+# seed 1
+runs/v15_attr8/f2/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 2
+runs/v15_attr8/f3/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 3
+runs/v15_attr8/f4/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 4
+runs/v15_attr8/f5/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 5
+runs/v15_attr8/f6/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 6
+runs/v15_attr8/f7/b4_routeall_s1|code_v23|--model b4 --genre-grad-groups all --seed 1 --fold 7
+runs/v15_attr8/f2/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 2
+runs/v15_attr8/f3/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 3
+runs/v15_attr8/f4/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 4
+runs/v15_attr8/f5/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 5
+runs/v15_attr8/f6/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 6
+runs/v15_attr8/f7/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --fold 7
+runs/v15_attr8/f2/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 2
+runs/v15_attr8/f3/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 3
+runs/v15_attr8/f4/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 4
+runs/v15_attr8/f5/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 5
+runs/v15_attr8/f6/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 6
+runs/v15_attr8/f7/b3_instblock_s1|code_v23|--model b3 --inst-grad-groups all --seed 1 --fold 7
+runs/v15_attr8/f2/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 2
+runs/v15_attr8/f3/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 3
+runs/v15_attr8/f4/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 4
+runs/v15_attr8/f5/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 5
+runs/v15_attr8/f6/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 6
+runs/v15_attr8/f7/b3_shufinst_s1|code_v23|--model b3 --shuffle-inst-labels --seed 1 --fold 7
+
+# pretrained, stored split
+runs/v15_attr8_pre/b2_gs03_s0|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b2_gs03_s1|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b2_gs03_s2|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b2_gs03_s3|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b2_gs03_s4|code_v23|--model b2 --genre-grad-groups enc --genre-grad-scale 0.3 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b3_gs03_s0|code_v23|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b3_gs03_s1|code_v23|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b3_gs03_s2|code_v23|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b3_gs03_s3|code_v23|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v15_attr8_pre/b3_gs03_s4|code_v23|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4

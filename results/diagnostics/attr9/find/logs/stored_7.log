@@ -1,0 +1,8 @@
+stored: fold -1; parts 0 4015, 1 1195, 2 3963; scores 0 4000, 1 1000, 2 2000
+stored/input_fields: written
+stored/b1_genre_s0: written
+stored/b1_genre_s1: written
+stored/random_s0: written
+stored/random_s1: written
+stored/random_s2: written
+stored: DONE

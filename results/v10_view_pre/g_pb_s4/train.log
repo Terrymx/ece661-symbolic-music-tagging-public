@@ -1,0 +1,25 @@
+encoder initialised from runs/v3_pretrain/pretrain.pt: 88 tensors
+read-outs: genre part+bar
+b5_genre seed=4 params=6.96M train=25582 labelled={'genre': 25582} distinct={'genre': 25582} steps/epoch=400 globals=True eval_windows=4
+epoch  1     41s  loss genre=0.4002  val mAP genre=0.2550
+epoch  2     40s  loss genre=0.2986  val mAP genre=0.2650
+epoch  3     39s  loss genre=0.2761  val mAP genre=0.2830
+epoch  4     40s  loss genre=0.2583  val mAP genre=0.2857
+epoch  5     41s  loss genre=0.2394  val mAP genre=0.2884
+epoch  6     41s  loss genre=0.2219  val mAP genre=0.2996
+epoch  7     41s  loss genre=0.2058  val mAP genre=0.3060
+epoch  8     41s  loss genre=0.1873  val mAP genre=0.2916
+epoch  9     41s  loss genre=0.1693  val mAP genre=0.2909
+epoch 10     41s  loss genre=0.1543  val mAP genre=0.2874
+epoch 11     41s  loss genre=0.1385  val mAP genre=0.2916
+epoch 12     40s  loss genre=0.1259  val mAP genre=0.2796
+epoch 13     40s  loss genre=0.1119  val mAP genre=0.2900
+epoch 14     41s  loss genre=0.1021  val mAP genre=0.2837
+epoch 15     41s  loss genre=0.0921  val mAP genre=0.2858
+epoch 16     41s  loss genre=0.0865  val mAP genre=0.2852
+epoch 17     40s  loss genre=0.0818  val mAP genre=0.2806
+epoch 18     41s  loss genre=0.0775  val mAP genre=0.2834
+epoch 19     41s  loss genre=0.0771  val mAP genre=0.2820
+epoch 20     39s  loss genre=0.0762  val mAP genre=0.2814
+BEST genre: epoch 7  val mAP 0.3060  test mAP 0.3040  top5 0.4678  macro-F1 0.3353  micro-F1 0.7600
+DONE

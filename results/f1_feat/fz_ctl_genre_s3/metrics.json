@@ -1,0 +1,316 @@
+{
+ "config": {
+  "model": "b1_genre",
+  "inst_view": null,
+  "genre_view": null,
+  "shared_views": false,
+  "data": "data/processed",
+  "out": "runs/f1_feat/fz_ctl_genre_s3",
+  "seed": 3,
+  "epochs": 20,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "warmup": 500,
+  "d": 256,
+  "layers": 6,
+  "heads": 4,
+  "drop": 0.1,
+  "max_len": 1024,
+  "eval_windows": 4,
+  "no_globals": false,
+  "genre_weight": 1.0,
+  "genre_frac": 1.0,
+  "inst_frac": 1.0,
+  "mimic_genre_frac": 1.0,
+  "mimic_inst_frac": 1.0,
+  "shuffle_groups": false,
+  "shared_layers": 0,
+  "shuffle_parts": false,
+  "shuffle_bars": false,
+  "grad_cos_every": 0,
+  "genre_grad_groups": "",
+  "genre_grad_scale": 0.0,
+  "genre_grad_epochs": "",
+  "pcgrad": false,
+  "drop_input": "",
+  "max_train": 0,
+  "init": "runs/f1_pretrain_ctl/pretrain.pt",
+  "freeze_encoder": true
+ },
+ "n_params": 5178634,
+ "n_trained": 68618,
+ "n_train": 25582,
+ "n_train_labelled": {
+  "genre": 25582
+ },
+ "n_distinct_labelled": {
+  "genre": 25582
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_sec": 10.7,
+   "loss": {
+    "genre": 0.5538834635168314
+   },
+   "val_macro_ap": {
+    "genre": 0.17244538889038152
+   }
+  },
+  {
+   "epoch": 2,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.36845783846452834
+   },
+   "val_macro_ap": {
+    "genre": 0.19716101532179203
+   }
+  },
+  {
+   "epoch": 3,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.3424449745193124
+   },
+   "val_macro_ap": {
+    "genre": 0.21011166363185008
+   }
+  },
+  {
+   "epoch": 4,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.3302216632477939
+   },
+   "val_macro_ap": {
+    "genre": 0.22078115349856361
+   }
+  },
+  {
+   "epoch": 5,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.32315610837191344
+   },
+   "val_macro_ap": {
+    "genre": 0.225321491730711
+   }
+  },
+  {
+   "epoch": 6,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.3173920396901667
+   },
+   "val_macro_ap": {
+    "genre": 0.22914165832850877
+   }
+  },
+  {
+   "epoch": 7,
+   "train_sec": 9.5,
+   "loss": {
+    "genre": 0.314125951314345
+   },
+   "val_macro_ap": {
+    "genre": 0.2243128983785263
+   }
+  },
+  {
+   "epoch": 8,
+   "train_sec": 9.5,
+   "loss": {
+    "genre": 0.31039744179695844
+   },
+   "val_macro_ap": {
+    "genre": 0.2288322036771962
+   }
+  },
+  {
+   "epoch": 9,
+   "train_sec": 9.5,
+   "loss": {
+    "genre": 0.3081220405828208
+   },
+   "val_macro_ap": {
+    "genre": 0.22563459746582698
+   }
+  },
+  {
+   "epoch": 10,
+   "train_sec": 9.4,
+   "loss": {
+    "genre": 0.3046193757466972
+   },
+   "val_macro_ap": {
+    "genre": 0.22945378293356522
+   }
+  },
+  {
+   "epoch": 11,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.3036873087566346
+   },
+   "val_macro_ap": {
+    "genre": 0.22835365671800667
+   }
+  },
+  {
+   "epoch": 12,
+   "train_sec": 9.7,
+   "loss": {
+    "genre": 0.30200550140812993
+   },
+   "val_macro_ap": {
+    "genre": 0.22749576201891802
+   }
+  },
+  {
+   "epoch": 13,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.2991022195946425
+   },
+   "val_macro_ap": {
+    "genre": 0.22902762534944623
+   }
+  },
+  {
+   "epoch": 14,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.29823956040665506
+   },
+   "val_macro_ap": {
+    "genre": 0.22768802452866152
+   }
+  },
+  {
+   "epoch": 15,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.29773268478922543
+   },
+   "val_macro_ap": {
+    "genre": 0.22713607249980566
+   }
+  },
+  {
+   "epoch": 16,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.29634233539924026
+   },
+   "val_macro_ap": {
+    "genre": 0.22789631686772333
+   }
+  },
+  {
+   "epoch": 17,
+   "train_sec": 9.4,
+   "loss": {
+    "genre": 0.2962384168431163
+   },
+   "val_macro_ap": {
+    "genre": 0.22781340228362296
+   }
+  },
+  {
+   "epoch": 18,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.2958679883554578
+   },
+   "val_macro_ap": {
+    "genre": 0.22773862455490895
+   }
+  },
+  {
+   "epoch": 19,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.2955871065333486
+   },
+   "val_macro_ap": {
+    "genre": 0.22773646419398622
+   }
+  },
+  {
+   "epoch": 20,
+   "train_sec": 9.6,
+   "loss": {
+    "genre": 0.2946306896582246
+   },
+   "val_macro_ap": {
+    "genre": 0.22761728636191436
+   }
+  }
+ ],
+ "best": {
+  "genre": {
+   "epoch": 10,
+   "val_macro_ap": 0.22945378293356522,
+   "test": {
+    "macro_ap": 0.2413156354463478,
+    "macro_ap_top5": 0.37244156283752056,
+    "macro_f1": 0.28389215169996007,
+    "micro_f1": 0.6787685514534527,
+    "per_tag": {
+     "classical": {
+      "support": 2503,
+      "ap": 0.9566423833062119,
+      "f1": 0.9195668986852281
+     },
+     "soundtrack": {
+      "support": 247,
+      "ap": 0.334071369524089,
+      "f1": 0.40358744394618834
+     },
+     "folk": {
+      "support": 198,
+      "ap": 0.15808337253267263,
+      "f1": 0.2292358803986711
+     },
+     "rock": {
+      "support": 150,
+      "ap": 0.26173119957001995,
+      "f1": 0.362962962962963
+     },
+     "pop": {
+      "support": 94,
+      "ap": 0.15167948925460922,
+      "f1": 0.2587601078167116
+     },
+     "electronic": {
+      "support": 33,
+      "ap": 0.07852573755896472,
+      "f1": 0.10638297872340426
+     },
+     "jazz": {
+      "support": 38,
+      "ap": 0.15555047441887154,
+      "f1": 0.15789473684210525
+     },
+     "rbfunksoul": {
+      "support": 42,
+      "ap": 0.18428763830498415,
+      "f1": 0.23157894736842105
+     },
+     "worldmusic": {
+      "support": 28,
+      "ap": 0.10891543106863923,
+      "f1": 0.14492753623188406
+     },
+     "religiousmusic": {
+      "support": 13,
+      "ap": 0.023669258924416237,
+      "f1": 0.024024024024024024
+     }
+    }
+   }
+  }
+ }
+}

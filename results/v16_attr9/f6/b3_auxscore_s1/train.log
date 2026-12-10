@@ -1,0 +1,26 @@
+fold 6: train 39640, validation 5106, test 5104 scores
+auxiliary target: statistics of the score, weight 0.5; mean [61.03, 9.855, 2.089, 1.478], sd [5.772, 3.48, 0.512, 0.648]
+b3 seed=1 params=5.25M train=39640 labelled={'inst': 39640, 'genre': 25412} distinct={'inst': 39640, 'genre': 25412} steps/epoch=620 globals=True eval_windows=4
+epoch  1    139s  loss inst=0.5621 genre=0.4495  val mAP inst=0.4834 genre=0.2232  aux loss 0.3808
+epoch  2    138s  loss inst=0.4005 genre=0.3579  val mAP inst=0.6181 genre=0.2658  aux loss 0.0963
+epoch  3    138s  loss inst=0.3446 genre=0.3276  val mAP inst=0.6615 genre=0.2739  aux loss 0.0644
+epoch  4    138s  loss inst=0.3213 genre=0.3111  val mAP inst=0.6855 genre=0.2800  aux loss 0.0532
+epoch  5    138s  loss inst=0.3064 genre=0.2982  val mAP inst=0.7038 genre=0.2718  aux loss 0.0468
+epoch  6    138s  loss inst=0.2951 genre=0.2884  val mAP inst=0.7152 genre=0.2738  aux loss 0.0414
+epoch  7    138s  loss inst=0.2860 genre=0.2768  val mAP inst=0.7203 genre=0.2856  aux loss 0.0384
+epoch  8    138s  loss inst=0.2779 genre=0.2643  val mAP inst=0.7180 genre=0.2796  aux loss 0.0345
+epoch  9    138s  loss inst=0.2701 genre=0.2515  val mAP inst=0.7275 genre=0.2867  aux loss 0.0322
+epoch 10    138s  loss inst=0.2624 genre=0.2393  val mAP inst=0.7289 genre=0.3033  aux loss 0.0307
+epoch 11    138s  loss inst=0.2557 genre=0.2269  val mAP inst=0.7290 genre=0.2931  aux loss 0.0289
+epoch 12    138s  loss inst=0.2474 genre=0.2130  val mAP inst=0.7319 genre=0.2973  aux loss 0.0275
+epoch 13    138s  loss inst=0.2423 genre=0.1987  val mAP inst=0.7317 genre=0.2877  aux loss 0.0266
+epoch 14    138s  loss inst=0.2366 genre=0.1865  val mAP inst=0.7320 genre=0.2931  aux loss 0.0253
+epoch 15    138s  loss inst=0.2317 genre=0.1772  val mAP inst=0.7342 genre=0.2886  aux loss 0.0248
+epoch 16    138s  loss inst=0.2287 genre=0.1689  val mAP inst=0.7299 genre=0.2924  aux loss 0.0242
+epoch 17    138s  loss inst=0.2245 genre=0.1638  val mAP inst=0.7327 genre=0.2881  aux loss 0.0238
+epoch 18    138s  loss inst=0.2229 genre=0.1578  val mAP inst=0.7336 genre=0.2894  aux loss 0.0235
+epoch 19    138s  loss inst=0.2219 genre=0.1562  val mAP inst=0.7337 genre=0.2902  aux loss 0.0234
+epoch 20    138s  loss inst=0.2208 genre=0.1560  val mAP inst=0.7335 genre=0.2914  aux loss 0.0233
+BEST inst: epoch 15  val mAP 0.7342  test mAP 0.7099  top5 0.7771  macro-F1 0.6646  micro-F1 0.7598
+BEST genre: epoch 10  val mAP 0.3033  test mAP 0.2941  top5 0.4703  macro-F1 0.3078  micro-F1 0.7299
+DONE

@@ -1,0 +1,3 @@
+counts: {'stored': {'pos_small': 1455, 'pos_large': 4465, 'neg': 51949, 'with_genre': 38064}, 'f2': {'pos_small': 1446, 'pos_large': 4604, 'neg': 53291, 'with_genre': 40968}, 'f3': {'pos_small': 1460, 'pos_large': 4559, 'neg': 53188, 'with_genre': 41700}, 'f4': {'pos_small': 1389, 'pos_large': 4570, 'neg': 53324, 'with_genre': 38976}, 'f5': {'pos_small': 1490, 'pos_large': 4512, 'neg': 53099, 'with_genre': 38724}, 'f6': {'pos_small': 1404, 'pos_large': 4580, 'neg': 53254, 'with_genre': 39036}, 'f7': {'pos_small': 1482, 'pos_large': 4568, 'neg': 53163, 'with_genre': 39612}}
+every run's saved predictions reproduce its macro-AP; written runs/diagnostics/attr9/find/9f.json
+DONE

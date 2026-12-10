@@ -1,0 +1,30 @@
+# Second round for the report (run_queue.sh list): how strongly the genre loss trains the shared
+# encoder, and PCGrad. No pretraining, B3, seeds 0-4; both tasks are read. The questions, predictions
+# and decision rules were written down before any of these runs existed and before --pcgrad was written
+# (PROJECT_LOG.md, entry of 12-05 10:56; the README reports them with the results). In short:
+#   1  b3_gs{01,03,3}: the gradient of the genre loss is multiplied by 0.1 / 0.3 / 3 on the whole shared
+#      encoder (factor 0 is b3_routeall of the attribution round, factor 1 is B3). How do the two scores
+#      move with the factor, and is there a factor with no detectable instrument cost and a genre score
+#      not below the single-task model's?
+#   2  b3_pcgrad: PCGrad on the shared encoder. Does removing the opposing components of the two task
+#      gradients bring the instrument score back?
+runs/v8_dose_nopre/b3_gs01_s0|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.1 --seed 0
+runs/v8_dose_nopre/b3_gs01_s1|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.1 --seed 1
+runs/v8_dose_nopre/b3_gs01_s2|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.1 --seed 2
+runs/v8_dose_nopre/b3_gs01_s3|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.1 --seed 3
+runs/v8_dose_nopre/b3_gs01_s4|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.1 --seed 4
+runs/v8_dose_nopre/b3_gs03_s0|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 0
+runs/v8_dose_nopre/b3_gs03_s1|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 1
+runs/v8_dose_nopre/b3_gs03_s2|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 2
+runs/v8_dose_nopre/b3_gs03_s3|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 3
+runs/v8_dose_nopre/b3_gs03_s4|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 0.3 --seed 4
+runs/v8_dose_nopre/b3_gs3_s0|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 3 --seed 0
+runs/v8_dose_nopre/b3_gs3_s1|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 3 --seed 1
+runs/v8_dose_nopre/b3_gs3_s2|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 3 --seed 2
+runs/v8_dose_nopre/b3_gs3_s3|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 3 --seed 3
+runs/v8_dose_nopre/b3_gs3_s4|code_v15|--model b3 --genre-grad-groups all --genre-grad-scale 3 --seed 4
+runs/v8_dose_nopre/b3_pcgrad_s0|code_v15|--model b3 --pcgrad --seed 0
+runs/v8_dose_nopre/b3_pcgrad_s1|code_v15|--model b3 --pcgrad --seed 1
+runs/v8_dose_nopre/b3_pcgrad_s2|code_v15|--model b3 --pcgrad --seed 2
+runs/v8_dose_nopre/b3_pcgrad_s3|code_v15|--model b3 --pcgrad --seed 3
+runs/v8_dose_nopre/b3_pcgrad_s4|code_v15|--model b3 --pcgrad --seed 4

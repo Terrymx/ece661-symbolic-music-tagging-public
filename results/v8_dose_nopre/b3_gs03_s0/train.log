@@ -1,0 +1,25 @@
+genre gradient x 0.3 on embeddings, layer 1, layer 2, layer 3, layer 4, layer 5, layer 6, final norm (5,110,016 parameters), epochs 1-20
+b3 seed=0 params=5.25M train=39869 labelled={'inst': 39869, 'genre': 25582} distinct={'inst': 39869, 'genre': 25582} steps/epoch=623 globals=True eval_windows=4
+epoch  1     99s  loss inst=0.5304 genre=0.4428  val mAP inst=0.5763 genre=0.2036
+epoch  2     99s  loss inst=0.3616 genre=0.3540  val mAP inst=0.6424 genre=0.2338
+epoch  3    100s  loss inst=0.3254 genre=0.3295  val mAP inst=0.6709 genre=0.2532
+epoch  4     99s  loss inst=0.3049 genre=0.3155  val mAP inst=0.6764 genre=0.2665
+epoch  5     99s  loss inst=0.2919 genre=0.3042  val mAP inst=0.6878 genre=0.2608
+epoch  6     99s  loss inst=0.2790 genre=0.2966  val mAP inst=0.6992 genre=0.2633
+epoch  7     99s  loss inst=0.2690 genre=0.2863  val mAP inst=0.7055 genre=0.2668
+epoch  8     99s  loss inst=0.2582 genre=0.2792  val mAP inst=0.7092 genre=0.2751
+epoch  9     99s  loss inst=0.2487 genre=0.2684  val mAP inst=0.7189 genre=0.2845
+epoch 10     99s  loss inst=0.2393 genre=0.2597  val mAP inst=0.7190 genre=0.2707
+epoch 11     99s  loss inst=0.2283 genre=0.2507  val mAP inst=0.7221 genre=0.2739
+epoch 12     99s  loss inst=0.2204 genre=0.2406  val mAP inst=0.7201 genre=0.2719
+epoch 13     98s  loss inst=0.2114 genre=0.2340  val mAP inst=0.7248 genre=0.2694
+epoch 14     97s  loss inst=0.2028 genre=0.2267  val mAP inst=0.7261 genre=0.2630
+epoch 15     98s  loss inst=0.1960 genre=0.2208  val mAP inst=0.7246 genre=0.2654
+epoch 16     99s  loss inst=0.1905 genre=0.2129  val mAP inst=0.7239 genre=0.2676
+epoch 17     99s  loss inst=0.1858 genre=0.2108  val mAP inst=0.7252 genre=0.2686
+epoch 18     99s  loss inst=0.1826 genre=0.2084  val mAP inst=0.7235 genre=0.2688
+epoch 19     99s  loss inst=0.1816 genre=0.2066  val mAP inst=0.7241 genre=0.2686
+epoch 20     99s  loss inst=0.1806 genre=0.2060  val mAP inst=0.7241 genre=0.2691
+BEST inst: epoch 14  val mAP 0.7261  test mAP 0.7242  top5 0.7763  macro-F1 0.6786  micro-F1 0.7647
+BEST genre: epoch 9  val mAP 0.2845  test mAP 0.2812  top5 0.4356  macro-F1 0.2994  micro-F1 0.7094
+DONE

@@ -1,0 +1,20 @@
+masked-note model continued from runs/v3_pretrain/pretrain.pt (epoch 40)
+two-excerpt pretraining  params=5.30M  train=194340  val=2000  steps/epoch=3037  con_weight=1  tau=0.1
+Traceback (most recent call last):
+  File "/path/to/project/code_feat1/pretrain_views.py", line 258, in <module>
+    main()
+  File "/path/to/project/code_feat1/pretrain_views.py", line 228, in main
+    report(0, 0.0, ([], [], []))
+  File "/path/to/project/code_feat1/pretrain_views.py", line 206, in report
+    vloss, vacc = evaluate(model.mlm, data, va, a, device, amp)              # as pretrain_mlm.py: full first windows
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/envs/ece661-project/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/project/code_feat1/pretrain_mlm.py", line 91, in evaluate
+    x, pad, g = data.collate([(int(i), 0) for i in chunk], False, None, device)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/project/code_feat1/train_neural.py", line 498, in collate
+    if self.bar is not None:   # sixth column: bar index counted from the first note of the window
+       ^^^^^^^^
+AttributeError: 'Corpus' object has no attribute 'bar'

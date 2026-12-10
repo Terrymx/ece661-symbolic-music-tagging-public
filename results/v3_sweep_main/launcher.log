@@ -1,0 +1,25 @@
+05:10:06 start b3_s0 on gpu 7
+05:10:06 start b2_s0 on gpu 5
+05:10:06 start b1_genre_s0 on gpu 0
+05:23:07 end   b1_genre_s0 (exit 0)
+05:23:07 start b1_inst_s0 on gpu 0
+05:31:33 end   b2_s0 (exit 0)
+05:31:33 start b3_s1 on gpu 5
+05:32:00 end   b3_s0 (exit 0)
+05:32:00 start b2_s1 on gpu 7
+05:44:34 end   b1_inst_s0 (exit 0)
+05:44:34 start b1_genre_s1 on gpu 0
+05:53:35 end   b3_s1 (exit 0)
+05:53:35 start b1_inst_s1 on gpu 5
+05:53:52 end   b2_s1 (exit 0)
+05:53:52 start b3_s2 on gpu 7
+05:57:53 end   b1_genre_s1 (exit 0)
+05:57:53 start b2_s2 on gpu 0
+06:14:47 end   b1_inst_s1 (exit 0)
+06:14:47 start b1_genre_s2 on gpu 5
+06:16:08 end   b3_s2 (exit 0)
+06:16:08 start b1_inst_s2 on gpu 7
+06:19:58 end   b2_s2 (exit 0)
+06:27:58 end   b1_genre_s2 (exit 0)
+06:37:26 end   b1_inst_s2 (exit 0)
+06:37:26 SWEEP FINISHED

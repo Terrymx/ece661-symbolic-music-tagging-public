@@ -1,0 +1,6 @@
+12-07 04:29:00 found 'QUEUE FINISHED' in runs/v11_seq.log
+12-07 04:29:30 free cards: 2 4 5 7; checks on card 2
+12-07 04:29:39 cuda ok: batch (128, 1024, 5)  peak memory 9161 MiB  step 0.34s  mlm 2.535 con 3.222 hit 0.508
+12-07 04:29:39 pretraining: con on card 2, ctl on card 4
+12-07 04:29:49 gate (a) runs/f1_pretrain_con.log: epoch 0 val loss missing
+12-07 04:29:49 ABORT: gate (a) failed for runs/f1_pretrain_con.log

@@ -1,0 +1,2 @@
+encoders: {'f2': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'f3': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'f4': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'f5': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'f6': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'f7': {'b1_inst': 2, 'b3_routeall': 1, 'b3': 2, 'random': 1}, 'stored': {'b1_genre': 5, 'b1_inst': 5, 'b3_gs01': 5, 'b3_gs03': 5, 'b3_gs3': 5, 'b3_routeall': 5, 'b3': 5, 'input_fields': 1, 'random': 5}}
+COLLECTED

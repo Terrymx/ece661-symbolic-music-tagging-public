@@ -1,0 +1,25 @@
+fold 2: train 39637, validation 5106, test 5107 scores
+auxiliary target: statistics of the part, weight 0.5; mean [60.724, 5.127, 2.076, 0.29], sd [10.593, 2.679, 0.56, 0.741]
+b1_inst seed=0 params=5.18M train=39637 labelled={'inst': 39637} distinct={'inst': 39637} steps/epoch=620 globals=True eval_windows=4
+epoch  1    135s  loss inst=0.5301  val mAP inst=0.5635  aux loss 0.4225
+epoch  2    134s  loss inst=0.3616  val mAP inst=0.6324  aux loss 0.1653
+epoch  3    134s  loss inst=0.3224  val mAP inst=0.6827  aux loss 0.0903
+epoch  4    134s  loss inst=0.3012  val mAP inst=0.6979  aux loss 0.0699
+epoch  5    135s  loss inst=0.2870  val mAP inst=0.7186  aux loss 0.0611
+epoch  6    134s  loss inst=0.2749  val mAP inst=0.7329  aux loss 0.0544
+epoch  7    134s  loss inst=0.2641  val mAP inst=0.7449  aux loss 0.0495
+epoch  8    135s  loss inst=0.2537  val mAP inst=0.7499  aux loss 0.0449
+epoch  9    134s  loss inst=0.2453  val mAP inst=0.7520  aux loss 0.0422
+epoch 10    135s  loss inst=0.2366  val mAP inst=0.7572  aux loss 0.0397
+epoch 11    135s  loss inst=0.2272  val mAP inst=0.7613  aux loss 0.0379
+epoch 12    135s  loss inst=0.2197  val mAP inst=0.7622  aux loss 0.0362
+epoch 13    135s  loss inst=0.2117  val mAP inst=0.7610  aux loss 0.0346
+epoch 14    135s  loss inst=0.2048  val mAP inst=0.7615  aux loss 0.0331
+epoch 15    134s  loss inst=0.1978  val mAP inst=0.7588  aux loss 0.0323
+epoch 16    134s  loss inst=0.1927  val mAP inst=0.7632  aux loss 0.0315
+epoch 17    134s  loss inst=0.1881  val mAP inst=0.7594  aux loss 0.0311
+epoch 18    134s  loss inst=0.1847  val mAP inst=0.7615  aux loss 0.0305
+epoch 19    134s  loss inst=0.1829  val mAP inst=0.7619  aux loss 0.0304
+epoch 20    134s  loss inst=0.1818  val mAP inst=0.7618  aux loss 0.0303
+BEST inst: epoch 16  val mAP 0.7632  test mAP 0.7621  top5 0.8114  macro-F1 0.7060  micro-F1 0.7887
+DONE

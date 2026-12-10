@@ -1,0 +1,1390 @@
+{
+ "n_test": 4988,
+ "n_groups": 2737,
+ "n_boot": 10000,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_holm": 46,
+ "max_abs_recompute_error": 1.040268260421584e-09,
+ "results": [
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, no pretraining (v2)",
+   "metric": "Instrument macro-AP",
+   "diff": -0.020016553067013776,
+   "test": {
+    "lo": -0.024518772040018046,
+    "hi": -0.015039943496379915,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": -0.026325246188003488,
+    "hi": -0.013301415364081338,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, no pretraining (v2)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.006007011663344108,
+   "test": {
+    "lo": -0.005562605654869255,
+    "hi": 0.017350981132505695,
+    "p": 0.31356864313568644
+   },
+   "test_seed": {
+    "lo": -0.011248132863218713,
+    "hi": 0.022492859743020493,
+    "p": 0.48475152484751527,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, no pretraining (v2)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.015289042853572521,
+   "test": {
+    "lo": 0.003908548704524087,
+    "hi": 0.026179027753808603,
+    "p": 0.0103989601039896
+   },
+   "test_seed": {
+    "lo": -0.0009369005838104986,
+    "hi": 0.03125495370823186,
+    "p": 0.06479352064793521
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, no pretraining (v2)",
+   "metric": "Instrument macro-AP",
+   "diff": -0.01665376044737399,
+   "test": {
+    "lo": -0.021322368461223942,
+    "hi": -0.01184789884641303,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": -0.023727279760908757,
+    "hi": -0.009469673445786699,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, no pretraining (v2)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.005890453433588683,
+   "test": {
+    "lo": -0.005339327564277204,
+    "hi": 0.01785716287266847,
+    "p": 0.27717228277172284
+   },
+   "test_seed": {
+    "lo": -0.009637858269510033,
+    "hi": 0.02231616038132606,
+    "p": 0.42975702429757023,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, no pretraining (v2)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.014976944046423524,
+   "test": {
+    "lo": 0.0033467693507403017,
+    "hi": 0.026770140135091672,
+    "p": 0.008799120087991202
+   },
+   "test_seed": {
+    "lo": -0.0018347442502373787,
+    "hi": 0.03300508173855658,
+    "p": 0.08499150084991501
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, no pretraining (v2)",
+   "metric": "Instrument macro-AP",
+   "diff": 0.0033627926196397873,
+   "test": {
+    "lo": -0.0006689541087787881,
+    "hi": 0.007312079197376886,
+    "p": 0.10278972102789721
+   },
+   "test_seed": {
+    "lo": -0.00347776169080207,
+    "hi": 0.009834872852950536,
+    "p": 0.3311668833116688,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, no pretraining (v2)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": -0.00011655822975542574,
+   "test": {
+    "lo": -0.008683534324660265,
+    "hi": 0.009663557714279644,
+    "p": 0.958904109589041
+   },
+   "test_seed": {
+    "lo": -0.014745065495009277,
+    "hi": 0.016134365303419756,
+    "p": 0.9705029497050295,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, no pretraining (v2)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.0003120988071489972,
+   "test": {
+    "lo": -0.009558937851030888,
+    "hi": 0.009488227999559019,
+    "p": 0.9613038696130387
+   },
+   "test_seed": {
+    "lo": -0.015155276675810974,
+    "hi": 0.016074485788054264,
+    "p": 0.9795020497950205
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, pretrained (v3)",
+   "metric": "Instrument macro-AP",
+   "diff": -0.010693632036658185,
+   "test": {
+    "lo": -0.01518105186130767,
+    "hi": -0.006221472281387589,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": -0.016574972307878924,
+    "hi": -0.004814450824161774,
+    "p": 0.0007999200079992001,
+    "p_holm": 0.031996800319968
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, pretrained (v3)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.013763449771344749,
+   "test": {
+    "lo": 0.0011231117380191488,
+    "hi": 0.02547356102468254,
+    "p": 0.029997000299970003
+   },
+   "test_seed": {
+    "lo": -0.004037794950837529,
+    "hi": 0.030560559605615892,
+    "p": 0.1307869213078692,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B2 \u2212 B1, pretrained (v3)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.011128739902673157,
+   "test": {
+    "lo": 0.00021850799899506563,
+    "hi": 0.021144567039229213,
+    "p": 0.045795420457954206
+   },
+   "test_seed": {
+    "lo": -0.00428641053120506,
+    "hi": 0.02724780752365495,
+    "p": 0.16618338166183383
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, pretrained (v3)",
+   "metric": "Instrument macro-AP",
+   "diff": -0.005519758222223725,
+   "test": {
+    "lo": -0.010175462157593228,
+    "hi": -0.0011071271315397332,
+    "p": 0.015398460153984602
+   },
+   "test_seed": {
+    "lo": -0.012006415734909324,
+    "hi": 0.00043739509689204813,
+    "p": 0.066993300669933,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, pretrained (v3)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.014762666822880743,
+   "test": {
+    "lo": 0.0008905859306961102,
+    "hi": 0.028050080949943334,
+    "p": 0.034996500349965
+   },
+   "test_seed": {
+    "lo": -0.004344246475318286,
+    "hi": 0.03330259066861901,
+    "p": 0.1255874412558744,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B1, pretrained (v3)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.010708606419902067,
+   "test": {
+    "lo": 0.00046058394879379004,
+    "hi": 0.020999148965293424,
+    "p": 0.039396060393960604
+   },
+   "test_seed": {
+    "lo": -0.0041763120368653595,
+    "hi": 0.025908012861389055,
+    "p": 0.15198480151984803
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, pretrained (v3)",
+   "metric": "Instrument macro-AP",
+   "diff": 0.00517387381443446,
+   "test": {
+    "lo": 0.0012873974548430036,
+    "hi": 0.008893184246018473,
+    "p": 0.007599240075992401
+   },
+   "test_seed": {
+    "lo": -0.0006577441646818281,
+    "hi": 0.010914549737888787,
+    "p": 0.0847915208479152,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, pretrained (v3)",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.0009992170515359944,
+   "test": {
+    "lo": -0.0083228765543216,
+    "hi": 0.010691492279089256,
+    "p": 0.7829217078292171
+   },
+   "test_seed": {
+    "lo": -0.01738048610573574,
+    "hi": 0.01878788429024778,
+    "p": 0.8615138486151385,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, all labels",
+   "comparison": "B3 \u2212 B2, pretrained (v3)",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.0004201334827710901,
+   "test": {
+    "lo": -0.0086015525580778,
+    "hi": 0.008674968594399821,
+    "p": 0.9565043495650435
+   },
+   "test_seed": {
+    "lo": -0.015674842656896802,
+    "hi": 0.015145248783398096,
+    "p": 0.9961003899610039
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Instrument macro-AP",
+   "diff": 0.031695373082552436,
+   "test": {
+    "lo": 0.02442566238091049,
+    "hi": 0.038891331593712684,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.02328033053840713,
+    "hi": 0.03983147565199572,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.02086112105305471,
+   "test": {
+    "lo": 0.003332884049986926,
+    "hi": 0.038738087448937794,
+    "p": 0.019198080191980802
+   },
+   "test_seed": {
+    "lo": 0.0007911312812354992,
+    "hi": 0.04126286695359515,
+    "p": 0.043195680431956804,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.01583151585420267,
+   "test": {
+    "lo": 0.001321223413603633,
+    "hi": 0.02978839437757386,
+    "p": 0.032996700329967
+   },
+   "test_seed": {
+    "lo": -0.0025096662250858838,
+    "hi": 0.03324261870186179,
+    "p": 0.09299070092990701
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Instrument macro-AP",
+   "diff": 0.04101829411290803,
+   "test": {
+    "lo": 0.03383015883321372,
+    "hi": 0.04780846940469176,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.032830902687032856,
+    "hi": 0.04884154367582257,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.02861755916105535,
+   "test": {
+    "lo": 0.013705656964913744,
+    "hi": 0.04378056610976386,
+    "p": 0.0007999200079992001
+   },
+   "test_seed": {
+    "lo": 0.008314572129627313,
+    "hi": 0.04942785740928027,
+    "p": 0.006399360063993601,
+    "p_holm": 0.23677632236776325
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.011671212903303307,
+   "test": {
+    "lo": -2.863881459916065e-05,
+    "hi": 0.022691109516374378,
+    "p": 0.050794920507949204
+   },
+   "test_seed": {
+    "lo": -0.005225783252930999,
+    "hi": 0.027809145247034216,
+    "p": 0.1775822417758224
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Instrument macro-AP",
+   "diff": 0.0428293753077027,
+   "test": {
+    "lo": 0.035337656184489655,
+    "hi": 0.04975464907663607,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.03353376329018413,
+    "hi": 0.05143341438171537,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.02973333444234677,
+   "test": {
+    "lo": 0.014550083647604099,
+    "hi": 0.044709864185046695,
+    "p": 0.00039996000399960006
+   },
+   "test_seed": {
+    "lo": 0.009244526802262508,
+    "hi": 0.05045070848902378,
+    "p": 0.004399560043995601,
+    "p_holm": 0.16718328167183283
+   }
+  },
+  {
+   "section": "Pretraining, all labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.011563178227681215,
+   "test": {
+    "lo": -0.0017744504332345644,
+    "hi": 0.02434610238151588,
+    "p": 0.0903909609039096
+   },
+   "test_seed": {
+    "lo": -0.007385239824475266,
+    "hi": 0.029178589912799396,
+    "p": 0.22577742225777422
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.011200849361645837,
+   "test": {
+    "lo": 0.003080718560810796,
+    "hi": 0.02004458636734163,
+    "p": 0.007799220077992201
+   },
+   "test_seed": {
+    "lo": -0.006806772303899566,
+    "hi": 0.029232466066434322,
+    "p": 0.21477852214778523,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.004739594729873703,
+   "test": {
+    "lo": -0.002441318821279694,
+    "hi": 0.011539336681885545,
+    "p": 0.18418158184181582
+   },
+   "test_seed": {
+    "lo": -0.008372737116634608,
+    "hi": 0.017452361319902975,
+    "p": 0.4363563643635636
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.012689088606868681,
+   "test": {
+    "lo": 0.00470100483510194,
+    "hi": 0.021549661871595755,
+    "p": 0.0027997200279972004
+   },
+   "test_seed": {
+    "lo": -0.00521921792126619,
+    "hi": 0.030386584195345626,
+    "p": 0.1511848815118488,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.008058897008958121,
+   "test": {
+    "lo": 0.0005277676999350483,
+    "hi": 0.015362552432371359,
+    "p": 0.0397960203979602
+   },
+   "test_seed": {
+    "lo": -0.00524352781722805,
+    "hi": 0.02079804785602302,
+    "p": 0.21277872212778723
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.0189664595269301,
+   "test": {
+    "lo": 0.010103802507788591,
+    "hi": 0.028547129789277724,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.00032532689990593294,
+    "hi": 0.0388529382690694,
+    "p": 0.04559544045595441,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.011482735136408684,
+   "test": {
+    "lo": 0.004217399088921619,
+    "hi": 0.01993689631422374,
+    "p": 0.0025997400259974
+   },
+   "test_seed": {
+    "lo": -0.0019552314531293413,
+    "hi": 0.02610785384210305,
+    "p": 0.08559144085591441
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.0213580731178018,
+   "test": {
+    "lo": 0.011809880602928863,
+    "hi": 0.031128300390726192,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.0029140361443355067,
+    "hi": 0.040799311027598276,
+    "p": 0.024997500249975,
+    "p_holm": 0.8749125087491251
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.008394176030108419,
+   "test": {
+    "lo": 0.00021603598419165032,
+    "hi": 0.016036191575670104,
+    "p": 0.0453954604539546
+   },
+   "test_seed": {
+    "lo": -0.006048687720683067,
+    "hi": 0.02216675999149932,
+    "p": 0.23817618238176183
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.010676720553229435,
+   "test": {
+    "lo": -0.001098590251800517,
+    "hi": 0.02278129069409849,
+    "p": 0.0775922407759224
+   },
+   "test_seed": {
+    "lo": -0.007674553471801052,
+    "hi": 0.03067373231087685,
+    "p": 0.25717428257174285,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.0066648082048717805,
+   "test": {
+    "lo": -0.002955822317753627,
+    "hi": 0.015828272512569127,
+    "p": 0.1715828417158284
+   },
+   "test_seed": {
+    "lo": -0.008582793301974916,
+    "hi": 0.020784142412129385,
+    "p": 0.36376362363763626
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.008877047773412472,
+   "test": {
+    "lo": -0.002778093647185005,
+    "hi": 0.019695164345087578,
+    "p": 0.1341865813418658
+   },
+   "test_seed": {
+    "lo": -0.00939703457945955,
+    "hi": 0.026550361637604027,
+    "p": 0.32796720327967205,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.00539661682219536,
+   "test": {
+    "lo": -0.004844361908653658,
+    "hi": 0.015393577476780204,
+    "p": 0.290970902909709
+   },
+   "test_seed": {
+    "lo": -0.011222677077319517,
+    "hi": 0.024216898064402668,
+    "p": 0.515948405159484
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.005806049838254945,
+   "test": {
+    "lo": -0.004772207509765992,
+    "hi": 0.015662244430541195,
+    "p": 0.28877112288771123
+   },
+   "test_seed": {
+    "lo": -0.01564895452715635,
+    "hi": 0.02560576615409263,
+    "p": 0.5857414258574143,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, no pretraining (v2)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.0004162465856465958,
+   "test": {
+    "lo": -0.010744336853212048,
+    "hi": 0.007525447697771421,
+    "p": 0.8115188481151885
+   },
+   "test_seed": {
+    "lo": -0.01713095810894605,
+    "hi": 0.015014920481118528,
+    "p": 0.8723127687231277
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.009032212066331868,
+   "test": {
+    "lo": -0.0028653397158772548,
+    "hi": 0.020554861149915463,
+    "p": 0.13998600139986
+   },
+   "test_seed": {
+    "lo": -0.014770051032425804,
+    "hi": 0.032830675282801085,
+    "p": 0.45795420457954206,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, no pretraining (v2)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.006128186598642893,
+   "test": {
+    "lo": -0.005069150451669089,
+    "hi": 0.01592841647801133,
+    "p": 0.30616938306169383
+   },
+   "test_seed": {
+    "lo": -0.013645844033141364,
+    "hi": 0.02521383497969434,
+    "p": 0.5661433856614339
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.004743460456823889,
+   "test": {
+    "lo": -0.003155423051444819,
+    "hi": 0.012850617091267287,
+    "p": 0.22677732226777322
+   },
+   "test_seed": {
+    "lo": -0.008007846359994644,
+    "hi": 0.017464713748869758,
+    "p": 0.418958104189581,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.0019822196913059364,
+   "test": {
+    "lo": -0.004762865818083658,
+    "hi": 0.009208448162168113,
+    "p": 0.5549445055494451
+   },
+   "test_seed": {
+    "lo": -0.010656526955078752,
+    "hi": 0.014670642376401102,
+    "p": 0.706929307069293
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.006129809232957695,
+   "test": {
+    "lo": -0.0007767152697877601,
+    "hi": 0.013341656215404805,
+    "p": 0.07979202079792021
+   },
+   "test_seed": {
+    "lo": -0.007168259001044254,
+    "hi": 0.019383812661337253,
+    "p": 0.33796620337966204,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 1% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.0032997988344778406,
+   "test": {
+    "lo": -0.0028888117365209747,
+    "hi": 0.008690337513599634,
+    "p": 0.291970802919708
+   },
+   "test_seed": {
+    "lo": -0.011592931166943187,
+    "hi": 0.018085488978709936,
+    "p": 0.6641335866413358
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": -0.005995593645683139,
+   "test": {
+    "lo": -0.015268244290527023,
+    "hi": 0.002742025584552136,
+    "p": 0.1685831416858314
+   },
+   "test_seed": {
+    "lo": -0.020999059593536797,
+    "hi": 0.008475212803962986,
+    "p": 0.38376162383761625,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.005178779726466326,
+   "test": {
+    "lo": -0.012913448439666107,
+    "hi": 0.0022533938656479385,
+    "p": 0.1645835416458354
+   },
+   "test_seed": {
+    "lo": -0.01949981399349403,
+    "hi": 0.009043452582433158,
+    "p": 0.43975602439756023
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": -0.0047372620646777275,
+   "test": {
+    "lo": -0.013771885256481443,
+    "hi": 0.0036548497586011823,
+    "p": 0.2585741425857414
+   },
+   "test_seed": {
+    "lo": -0.02302782190154114,
+    "hi": 0.012661097076810571,
+    "p": 0.5729427057294271,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 3% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.005993712493425674,
+   "test": {
+    "lo": -0.014142785130692257,
+    "hi": 0.0014332161919330504,
+    "p": 0.11458854114588542
+   },
+   "test_seed": {
+    "lo": -0.022150213999201168,
+    "hi": 0.009690227194551728,
+    "p": 0.41075892410758924
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.007559684363658115,
+   "test": {
+    "lo": -0.0033222643832950633,
+    "hi": 0.018047317825025853,
+    "p": 0.1805819418058194
+   },
+   "test_seed": {
+    "lo": -0.011219888485363566,
+    "hi": 0.026328571957625755,
+    "p": 0.4293570642935706,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.010104269530182564,
+   "test": {
+    "lo": 0.0007004572236570598,
+    "hi": 0.01873574908024067,
+    "p": 0.036196380361963806
+   },
+   "test_seed": {
+    "lo": -0.005337767194483278,
+    "hi": 0.025939843612363043,
+    "p": 0.1917808219178082
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.002360783409569134,
+   "test": {
+    "lo": -0.008113956486663357,
+    "hi": 0.01266509699254648,
+    "p": 0.6679332066793321
+   },
+   "test_seed": {
+    "lo": -0.016481977197168162,
+    "hi": 0.021703381772927417,
+    "p": 0.8081191880811919,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 10% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.0009232072322473694,
+   "test": {
+    "lo": -0.010153610769833128,
+    "hi": 0.008496763792243936,
+    "p": 0.8811118888111189
+   },
+   "test_seed": {
+    "lo": -0.01674331018650276,
+    "hi": 0.014623127192848953,
+    "p": 0.9411058894110589
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": -0.0014460680522176972,
+   "test": {
+    "lo": -0.015418537175271616,
+    "hi": 0.012486478937177565,
+    "p": 0.8311168883111689
+   },
+   "test_seed": {
+    "lo": -0.022571542241324585,
+    "hi": 0.019365601687937908,
+    "p": 0.8919108089191081,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, pretrained (v3)",
+   "comparison": "B2 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.002773261976010022,
+   "test": {
+    "lo": -0.007940073387056535,
+    "hi": 0.01498840856847153,
+    "p": 0.6155384461553844
+   },
+   "test_seed": {
+    "lo": -0.01670494844852294,
+    "hi": 0.02382695197436274,
+    "p": 0.7801219878012199
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": -0.008626970989771998,
+   "test": {
+    "lo": -0.019635616709294697,
+    "hi": 0.002349371876821316,
+    "p": 0.12738726127387262
+   },
+   "test_seed": {
+    "lo": -0.029079759708726366,
+    "hi": 0.011106341827445953,
+    "p": 0.38096190380961903,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Sharing, 30% of genre labels, pretrained (v3)",
+   "comparison": "B3 \u2212 B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": -0.0011929047096632117,
+   "test": {
+    "lo": -0.011656536652472554,
+    "hi": 0.008093960625560245,
+    "p": 0.7163283671632836
+   },
+   "test_seed": {
+    "lo": -0.021103457720814834,
+    "hi": 0.017627708148337664,
+    "p": 0.8321167883211679
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.020686197984219556,
+   "test": {
+    "lo": 0.011377398002297194,
+    "hi": 0.02988225186271537,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.002485410836075712,
+    "hi": 0.03845061356362252,
+    "p": 0.025597440255974404,
+    "p_holm": 0.8749125087491251
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.013879475245539868,
+   "test": {
+    "lo": 0.007351715920446754,
+    "hi": 0.021119076905272708,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.0007849152698077757,
+    "hi": 0.027319352634018166,
+    "p": 0.037396260373962605
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.014228809079397609,
+   "test": {
+    "lo": 0.0047558126711818504,
+    "hi": 0.02332170647715896,
+    "p": 0.0029997000299970002
+   },
+   "test_seed": {
+    "lo": 9.944849277249998e-05,
+    "hi": 0.02795938926177452,
+    "p": 0.04839516048395161,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.011122100206972102,
+   "test": {
+    "lo": 0.004843435574629222,
+    "hi": 0.018599993615122434,
+    "p": 0.0017998200179982
+   },
+   "test_seed": {
+    "lo": -0.0007719058368376113,
+    "hi": 0.02473488549464367,
+    "p": 0.0643935606439356
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.01412691861030857,
+   "test": {
+    "lo": 0.004917995031215988,
+    "hi": 0.023086926139904186,
+    "p": 0.0023997600239976003
+   },
+   "test_seed": {
+    "lo": -0.0004344130232956987,
+    "hi": 0.028709225240036135,
+    "p": 0.05799420057994201,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 1% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.009120377071059588,
+   "test": {
+    "lo": 0.002992267423965743,
+    "hi": 0.015524597112985813,
+    "p": 0.0045995400459954
+   },
+   "test_seed": {
+    "lo": -0.005253236710146905,
+    "hi": 0.02441354887721018,
+    "p": 0.21137886211378862
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.03683606659910044,
+   "test": {
+    "lo": 0.026878384332809622,
+    "hi": 0.048394108308457605,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.018729681505703255,
+    "hi": 0.056939453251532636,
+    "p": 0.00019998000199980003,
+    "p_holm": 0.009199080091990802
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.02288740308341969,
+   "test": {
+    "lo": 0.015479227073773581,
+    "hi": 0.03343793868763447,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.009135514658765805,
+    "hi": 0.0396085741202868,
+    "p": 0.0025997400259974
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.011874013426487195,
+   "test": {
+    "lo": 0.0014868598242313376,
+    "hi": 0.022805535386586293,
+    "p": 0.026997300269973004
+   },
+   "test_seed": {
+    "lo": -0.003795743440025976,
+    "hi": 0.02894233479741682,
+    "p": 0.13938606139386062,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.006225888220544679,
+   "test": {
+    "lo": -0.0010396962594699,
+    "hi": 0.015129666042760224,
+    "p": 0.09099090090990901
+   },
+   "test_seed": {
+    "lo": -0.006857838059540724,
+    "hi": 0.02154277849028608,
+    "p": 0.32936706329367066
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.010740731416620908,
+   "test": {
+    "lo": 0.0009403281458995234,
+    "hi": 0.02110887607259263,
+    "p": 0.0337966203379662
+   },
+   "test_seed": {
+    "lo": -0.008385936771528447,
+    "hi": 0.029633981045272755,
+    "p": 0.26177382261773824,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 3% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.008499514559885596,
+   "test": {
+    "lo": 0.0016172949399871873,
+    "hi": 0.01862717099912159,
+    "p": 0.019598040195980403
+   },
+   "test_seed": {
+    "lo": -0.005750765374617238,
+    "hi": 0.026063996233578704,
+    "p": 0.20617938206179381
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.027326075453395327,
+   "test": {
+    "lo": 0.015099916259088337,
+    "hi": 0.04087662322092175,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.009236506920425543,
+    "hi": 0.046824390947315164,
+    "p": 0.0033996600339966003,
+    "p_holm": 0.13258674132586742
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.020082499608940735,
+   "test": {
+    "lo": 0.00978650234653919,
+    "hi": 0.03153736973391945,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.00542284091272148,
+    "hi": 0.03678964209654866,
+    "p": 0.009799020097990201
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.024209039263824006,
+   "test": {
+    "lo": 0.012635526400687092,
+    "hi": 0.03645076452477762,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.00453020997196223,
+    "hi": 0.044291680690267246,
+    "p": 0.019198080191980802,
+    "p_holm": 0.6911308869113089
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.023521960934251518,
+   "test": {
+    "lo": 0.013458519547985224,
+    "hi": 0.03483340252232609,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.008020567371138258,
+    "hi": 0.04094293479989694,
+    "p": 0.004399560043995601
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.02080981108955199,
+   "test": {
+    "lo": 0.00917512172480847,
+    "hi": 0.03448129996104616,
+    "p": 0.00019998000199980003
+   },
+   "test_seed": {
+    "lo": 0.0011947081366382674,
+    "hi": 0.043027565599760446,
+    "p": 0.039196080391960805,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 10% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.013762675554498005,
+   "test": {
+    "lo": 0.003838145124076941,
+    "hi": 0.02547750162253031,
+    "p": 0.0065993400659934
+   },
+   "test_seed": {
+    "lo": -0.005533643208286905,
+    "hi": 0.032576356034630785,
+    "p": 0.13838616138386162
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.017851724626434085,
+   "test": {
+    "lo": 0.0028936653349783885,
+    "hi": 0.032342698422904985,
+    "p": 0.017798220177982202
+   },
+   "test_seed": {
+    "lo": -0.006011178505201437,
+    "hi": 0.04205201706581746,
+    "p": 0.1401859814018598,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B1",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.008027965990989372,
+   "test": {
+    "lo": -0.0047692334605045385,
+    "hi": 0.020029420939048716,
+    "p": 0.22817718228177183
+   },
+   "test_seed": {
+    "lo": -0.013746873644652814,
+    "hi": 0.029363383990961358,
+    "p": 0.45855414458554145
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.010599606735961442,
+   "test": {
+    "lo": -0.0044165046308650745,
+    "hi": 0.026322617454626697,
+    "p": 0.1723827617238276
+   },
+   "test_seed": {
+    "lo": -0.009574699893587172,
+    "hi": 0.03275424328136142,
+    "p": 0.31356864313568644,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B2",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.01121747455264599,
+   "test": {
+    "lo": 0.0006684789616459312,
+    "hi": 0.02420686656828573,
+    "p": 0.0375962403759624
+   },
+   "test_seed": {
+    "lo": -0.004923210520484805,
+    "hi": 0.0305690167633457,
+    "p": 0.1713828617138286
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (top 5)",
+   "diff": 0.00019254157033021801,
+   "test": {
+    "lo": -0.012838780676071745,
+    "hi": 0.012979363592513104,
+    "p": 0.9659034096590341
+   },
+   "test_seed": {
+    "lo": -0.022427610215974,
+    "hi": 0.023323575237621907,
+    "p": 0.9943005699430058,
+    "p_holm": 1.0
+   }
+  },
+  {
+   "section": "Pretraining, 30% of genre labels",
+   "comparison": "pretrained \u2212 not, B3",
+   "metric": "Genre macro-AP (all 10)",
+   "diff": 0.0007068746826832673,
+   "test": {
+    "lo": -0.011615015014426173,
+    "hi": 0.012136250727353134,
+    "p": 0.9219078092190781
+   },
+   "test_seed": {
+    "lo": -0.020330914900879193,
+    "hi": 0.019285044186559228,
+    "p": 0.9445055494450555
+   }
+  }
+ ]
+}

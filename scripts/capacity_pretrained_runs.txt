@@ -1,0 +1,11 @@
+# Capacity control with pretraining: 3-layer independent models from a 3-layer pretrained encoder (runs/v3_pretrain_L3)
+runs/v3_sweep_capacity/b1_inst_L3_s0|code_v3|--model b1_inst --layers 3 --seed 0 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_L3_s0|code_v3|--model b1_genre --layers 3 --seed 0 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_L3_s1|code_v3|--model b1_inst --layers 3 --seed 1 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_L3_s1|code_v3|--model b1_genre --layers 3 --seed 1 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_L3_s2|code_v3|--model b1_inst --layers 3 --seed 2 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_L3_s2|code_v3|--model b1_genre --layers 3 --seed 2 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_L3_s3|code_v3|--model b1_inst --layers 3 --seed 3 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_L3_s3|code_v3|--model b1_genre --layers 3 --seed 3 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_inst_L3_s4|code_v3|--model b1_inst --layers 3 --seed 4 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4
+runs/v3_sweep_capacity/b1_genre_L3_s4|code_v3|--model b1_genre --layers 3 --seed 4 --init runs/v3_pretrain_L3/pretrain.pt --lr 3e-4

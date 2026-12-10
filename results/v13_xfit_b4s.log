@@ -1,0 +1,8 @@
+12-07 18:02:39 24 runs listed in code_v19/xfit_b4s_runs.txt
+12-07 20:00:00 start runs/v13_xfit_b4s/f6/b4_genre_s1 on gpu 7
+12-07 20:14:20 end   runs/v13_xfit_b4s/f6/b4_genre_s1 (exit 0)
+12-07 20:14:40 start runs/v13_xfit_b4s/f2/b4_inst_s1 on gpu 7
+12-07 20:37:32 end   runs/v13_xfit_b4s/f2/b4_inst_s1 (exit 0)
+12-07 20:37:53 start runs/v13_xfit_b4s/f6/b4_inst_s1 on gpu 7
+12-07 21:01:02 end   runs/v13_xfit_b4s/f6/b4_inst_s1 (exit 0)
+12-07 21:01:22 QUEUE FINISHED

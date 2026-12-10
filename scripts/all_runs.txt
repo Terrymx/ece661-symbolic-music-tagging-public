@@ -1,0 +1,127 @@
+# Everything still to run, in priority order (2026-12-01). <output folder>|<code folder>|<train_neural.py arguments>
+# Folders that already exist are skipped, so this list can overlap with run_extra_seeds.sh and followup_runs.txt.
+# 1. B4, remaining seeds
+runs/v4_sweep_main/b4_s1|code_v4|--model b4 --seed 1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_main/b4_s2|code_v4|--model b4 --seed 2 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_main/b4_s3|code_v4|--model b4 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v4_sweep_main/b4_s4|code_v4|--model b4 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+# 2. extra seeds 3 and 4 (same runs and order as run_extra_seeds.sh)
+runs/v3_sweep_main/b3_s3|code_v3|--model b3 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b3_s3|code_v2|--model b3 --seed 3
+runs/v3_sweep_main/b2_s3|code_v3|--model b2 --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b2_s3|code_v2|--model b2 --seed 3
+runs/v3_sweep_main/b1_genre_s3|code_v3|--model b1_genre --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b1_genre_s3|code_v2|--model b1_genre --seed 3
+runs/v3_sweep_main/b1_inst_s3|code_v3|--model b1_inst --seed 3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b1_inst_s3|code_v2|--model b1_inst --seed 3
+runs/v3_sweep_main/b3_s4|code_v3|--model b3 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b3_s4|code_v2|--model b3 --seed 4
+runs/v3_sweep_main/b2_s4|code_v3|--model b2 --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b2_s4|code_v2|--model b2 --seed 4
+runs/v3_sweep_main/b1_genre_s4|code_v3|--model b1_genre --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b1_genre_s4|code_v2|--model b1_genre --seed 4
+runs/v3_sweep_main/b1_inst_s4|code_v3|--model b1_inst --seed 4 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_main/b1_inst_s4|code_v2|--model b1_inst --seed 4
+runs/v3_sweep_labeleff/b1_genre_g0.03_s3|code_v3|--model b1_genre --seed 3 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.03_s3|code_v2|--model b1_genre --seed 3 --genre-frac 0.03
+runs/v3_sweep_labeleff/b2_g0.03_s3|code_v3|--model b2 --seed 3 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.03_s3|code_v2|--model b2 --seed 3 --genre-frac 0.03
+runs/v3_sweep_labeleff/b3_g0.03_s3|code_v3|--model b3 --seed 3 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.03_s3|code_v2|--model b3 --seed 3 --genre-frac 0.03
+runs/v3_sweep_labeleff/b1_genre_g0.03_s4|code_v3|--model b1_genre --seed 4 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.03_s4|code_v2|--model b1_genre --seed 4 --genre-frac 0.03
+runs/v3_sweep_labeleff/b2_g0.03_s4|code_v3|--model b2 --seed 4 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.03_s4|code_v2|--model b2 --seed 4 --genre-frac 0.03
+runs/v3_sweep_labeleff/b3_g0.03_s4|code_v3|--model b3 --seed 4 --genre-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.03_s4|code_v2|--model b3 --seed 4 --genre-frac 0.03
+runs/v3_sweep_labeleff/b1_genre_g0.1_s3|code_v3|--model b1_genre --seed 3 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.1_s3|code_v2|--model b1_genre --seed 3 --genre-frac 0.1
+runs/v3_sweep_labeleff/b2_g0.1_s3|code_v3|--model b2 --seed 3 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.1_s3|code_v2|--model b2 --seed 3 --genre-frac 0.1
+runs/v3_sweep_labeleff/b3_g0.1_s3|code_v3|--model b3 --seed 3 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.1_s3|code_v2|--model b3 --seed 3 --genre-frac 0.1
+runs/v3_sweep_labeleff/b1_genre_g0.1_s4|code_v3|--model b1_genre --seed 4 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.1_s4|code_v2|--model b1_genre --seed 4 --genre-frac 0.1
+runs/v3_sweep_labeleff/b2_g0.1_s4|code_v3|--model b2 --seed 4 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.1_s4|code_v2|--model b2 --seed 4 --genre-frac 0.1
+runs/v3_sweep_labeleff/b3_g0.1_s4|code_v3|--model b3 --seed 4 --genre-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.1_s4|code_v2|--model b3 --seed 4 --genre-frac 0.1
+runs/v3_sweep_labeleff/b1_genre_g0.3_s3|code_v3|--model b1_genre --seed 3 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.3_s3|code_v2|--model b1_genre --seed 3 --genre-frac 0.3
+runs/v3_sweep_labeleff/b2_g0.3_s3|code_v3|--model b2 --seed 3 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.3_s3|code_v2|--model b2 --seed 3 --genre-frac 0.3
+runs/v3_sweep_labeleff/b3_g0.3_s3|code_v3|--model b3 --seed 3 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.3_s3|code_v2|--model b3 --seed 3 --genre-frac 0.3
+runs/v3_sweep_labeleff/b1_genre_g0.3_s4|code_v3|--model b1_genre --seed 4 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.3_s4|code_v2|--model b1_genre --seed 4 --genre-frac 0.3
+runs/v3_sweep_labeleff/b2_g0.3_s4|code_v3|--model b2 --seed 4 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.3_s4|code_v2|--model b2 --seed 4 --genre-frac 0.3
+runs/v3_sweep_labeleff/b3_g0.3_s4|code_v3|--model b3 --seed 4 --genre-frac 0.3 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.3_s4|code_v2|--model b3 --seed 4 --genre-frac 0.3
+# 3. follow-up runs (same as followup_runs.txt)
+runs/v3_sweep_labeleff/b1_genre_g0.01_s0|code_v3|--model b1_genre --seed 0 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.01_s0|code_v2|--model b1_genre --seed 0 --genre-frac 0.01
+runs/v3_sweep_labeleff/b2_g0.01_s0|code_v3|--model b2 --seed 0 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.01_s0|code_v2|--model b2 --seed 0 --genre-frac 0.01
+runs/v3_sweep_labeleff/b3_g0.01_s0|code_v3|--model b3 --seed 0 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.01_s0|code_v2|--model b3 --seed 0 --genre-frac 0.01
+runs/v3_sweep_labeleff/b1_genre_g0.01_s1|code_v3|--model b1_genre --seed 1 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.01_s1|code_v2|--model b1_genre --seed 1 --genre-frac 0.01
+runs/v3_sweep_labeleff/b2_g0.01_s1|code_v3|--model b2 --seed 1 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.01_s1|code_v2|--model b2 --seed 1 --genre-frac 0.01
+runs/v3_sweep_labeleff/b3_g0.01_s1|code_v3|--model b3 --seed 1 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.01_s1|code_v2|--model b3 --seed 1 --genre-frac 0.01
+runs/v3_sweep_labeleff/b1_genre_g0.01_s2|code_v3|--model b1_genre --seed 2 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.01_s2|code_v2|--model b1_genre --seed 2 --genre-frac 0.01
+runs/v3_sweep_labeleff/b2_g0.01_s2|code_v3|--model b2 --seed 2 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.01_s2|code_v2|--model b2 --seed 2 --genre-frac 0.01
+runs/v3_sweep_labeleff/b3_g0.01_s2|code_v3|--model b3 --seed 2 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.01_s2|code_v2|--model b3 --seed 2 --genre-frac 0.01
+runs/v3_sweep_labeleff/b1_genre_g0.01_s3|code_v3|--model b1_genre --seed 3 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.01_s3|code_v2|--model b1_genre --seed 3 --genre-frac 0.01
+runs/v3_sweep_labeleff/b2_g0.01_s3|code_v3|--model b2 --seed 3 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.01_s3|code_v2|--model b2 --seed 3 --genre-frac 0.01
+runs/v3_sweep_labeleff/b3_g0.01_s3|code_v3|--model b3 --seed 3 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.01_s3|code_v2|--model b3 --seed 3 --genre-frac 0.01
+runs/v3_sweep_labeleff/b1_genre_g0.01_s4|code_v3|--model b1_genre --seed 4 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b1_genre_g0.01_s4|code_v2|--model b1_genre --seed 4 --genre-frac 0.01
+runs/v3_sweep_labeleff/b2_g0.01_s4|code_v3|--model b2 --seed 4 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b2_g0.01_s4|code_v2|--model b2 --seed 4 --genre-frac 0.01
+runs/v3_sweep_labeleff/b3_g0.01_s4|code_v3|--model b3 --seed 4 --genre-frac 0.01 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_labeleff/b3_g0.01_s4|code_v2|--model b3 --seed 4 --genre-frac 0.01
+runs/v3_sweep_insteff/b1_inst_i0.03_s0|code_v4|--model b1_inst --seed 0 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.03_s0|code_v4|--model b1_inst --seed 0 --inst-frac 0.03
+runs/v3_sweep_insteff/b2_i0.03_s0|code_v4|--model b2 --seed 0 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.03_s0|code_v4|--model b2 --seed 0 --inst-frac 0.03
+runs/v3_sweep_insteff/b3_i0.03_s0|code_v4|--model b3 --seed 0 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.03_s0|code_v4|--model b3 --seed 0 --inst-frac 0.03
+runs/v3_sweep_insteff/b1_inst_i0.03_s1|code_v4|--model b1_inst --seed 1 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.03_s1|code_v4|--model b1_inst --seed 1 --inst-frac 0.03
+runs/v3_sweep_insteff/b2_i0.03_s1|code_v4|--model b2 --seed 1 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.03_s1|code_v4|--model b2 --seed 1 --inst-frac 0.03
+runs/v3_sweep_insteff/b3_i0.03_s1|code_v4|--model b3 --seed 1 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.03_s1|code_v4|--model b3 --seed 1 --inst-frac 0.03
+runs/v3_sweep_insteff/b1_inst_i0.03_s2|code_v4|--model b1_inst --seed 2 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.03_s2|code_v4|--model b1_inst --seed 2 --inst-frac 0.03
+runs/v3_sweep_insteff/b2_i0.03_s2|code_v4|--model b2 --seed 2 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.03_s2|code_v4|--model b2 --seed 2 --inst-frac 0.03
+runs/v3_sweep_insteff/b3_i0.03_s2|code_v4|--model b3 --seed 2 --inst-frac 0.03 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.03_s2|code_v4|--model b3 --seed 2 --inst-frac 0.03
+runs/v3_sweep_insteff/b1_inst_i0.1_s0|code_v4|--model b1_inst --seed 0 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.1_s0|code_v4|--model b1_inst --seed 0 --inst-frac 0.1
+runs/v3_sweep_insteff/b2_i0.1_s0|code_v4|--model b2 --seed 0 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.1_s0|code_v4|--model b2 --seed 0 --inst-frac 0.1
+runs/v3_sweep_insteff/b3_i0.1_s0|code_v4|--model b3 --seed 0 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.1_s0|code_v4|--model b3 --seed 0 --inst-frac 0.1
+runs/v3_sweep_insteff/b1_inst_i0.1_s1|code_v4|--model b1_inst --seed 1 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.1_s1|code_v4|--model b1_inst --seed 1 --inst-frac 0.1
+runs/v3_sweep_insteff/b2_i0.1_s1|code_v4|--model b2 --seed 1 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.1_s1|code_v4|--model b2 --seed 1 --inst-frac 0.1
+runs/v3_sweep_insteff/b3_i0.1_s1|code_v4|--model b3 --seed 1 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.1_s1|code_v4|--model b3 --seed 1 --inst-frac 0.1
+runs/v3_sweep_insteff/b1_inst_i0.1_s2|code_v4|--model b1_inst --seed 2 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b1_inst_i0.1_s2|code_v4|--model b1_inst --seed 2 --inst-frac 0.1
+runs/v3_sweep_insteff/b2_i0.1_s2|code_v4|--model b2 --seed 2 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b2_i0.1_s2|code_v4|--model b2 --seed 2 --inst-frac 0.1
+runs/v3_sweep_insteff/b3_i0.1_s2|code_v4|--model b3 --seed 2 --inst-frac 0.1 --init runs/v3_pretrain/pretrain.pt --lr 3e-4
+runs/v2_sweep_insteff/b3_i0.1_s2|code_v4|--model b3 --seed 2 --inst-frac 0.1
